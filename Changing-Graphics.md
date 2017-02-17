@@ -131,6 +131,8 @@ It is also possible to set a `customDrawSize`. This will change the size of the 
         <customDrawSize>(1.5, 1.5)</customDrawSize>
 ```
 
+##Result XML
+
 At the end, the xml I just created looks like this.
 
 ```xml
