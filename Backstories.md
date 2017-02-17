@@ -115,7 +115,7 @@ This will disable every worktype that is not listed in here.
     </workAllows>
 ```
 
-#Resulting Backstory XML
+##Resulting Backstory XML
 
 ```xml
 <AlienRace.BackstoryDef>
