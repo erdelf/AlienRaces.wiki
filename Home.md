@@ -1,4 +1,6 @@
-![AlienRace](http://i.imgur.com/Ks3joZF.png)
+<p align="center">
+<img src="http://i.imgur.com/PFoExyT.png" width="400" height="400">
+</p>
 ***
 
 
