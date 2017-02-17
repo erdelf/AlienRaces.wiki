@@ -81,6 +81,48 @@ Per default it is empty and will therefore be ignored. If the list is not empty,
         </alienbodytypes>
 ```
 
+To automatically generate a custom skin or hair color, the following options will generate a weighted list for the game to choose from
+
+```xml
+        <alienskincolorgen Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>RGBA(1.0,1.0,1.0,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.7,0.6,0.6,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.5,0.3,0.0,1)</only>
+                </li>
+            </options>
+        </alienskincolorgen>
+        <alienhaircolorgen Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.51,0.77,0.86,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.70,0.65,0.82,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.61,0.75,0.91,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.79,0.86,0.96,1)</only>
+                </li>
+            </options>
+        </alienhaircolorgen>
+```
+
+
 Next is `UseGenderedHeads`. This basically just says if males and females should have different heads. If that is set to false, the head path of course changes and doesn't include gender anymore.
 
 It is also possible to set a `customDrawSize`. This will change the size of the pawn beeing drawn with (1.0, 1.0) beeing default values.
@@ -110,6 +152,42 @@ At the end, the xml I just created looks like this.
             <li>Hulk</li>
             <li>Thin</li>
         </alienbodytypes>
+        <alienskincolorgen Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>RGBA(1.0,1.0,1.0,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.7,0.6,0.6,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.5,0.3,0.0,1)</only>
+                </li>
+            </options>
+        </alienskincolorgen>
+        <alienhaircolorgen Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.51,0.77,0.86,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.70,0.65,0.82,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.61,0.75,0.91,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.79,0.86,0.96,1)</only>
+                </li>
+            </options>
+        </alienhaircolorgen>
         <customDrawSize>(1.5, 1.5)</customDrawSize>
     </alienPartGenerator>
 </AlienRace.ThingDef_AlienRace>
