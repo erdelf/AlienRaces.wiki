@@ -6,3 +6,4 @@
 4 [[Non Graphic Settings | Non-Graphic-Settings]]  
 5 [[Backstories | Backstories]]  
 6 [[PawnKindDefs | PawnKindDefs]]
+7 [[Example XML | Example-xml]]
