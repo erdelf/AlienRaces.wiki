@@ -1,0 +1,57 @@
+#PawnKindDefs
+##Preparation
+
+To assign a race to a PawnKindDef, you just have to assign the race tag.
+
+```xml
+<PawnKindDef>
+    <defName>ExampleAlienKind</defName>
+    <label>Example Alien </label>
+    <race>ExampleAlien</race>
+</PawnKindDef>
+```
+
+##Injecting PawnKindDefs
+
+Now, to inject the races in any meaningful way outside of general factions, you use the race thingdef again.
+First, we have slave and refugee kind settings. The chance determines how high the probability of choosing one of the kindDefs listed in this entry is.
+
+```xml
+    <alienslavekinds>
+        <li>
+            <kindDefs>
+                <li>ExampleAlienKind</li>
+            </kindDefs>
+            <chance>10.0</chance>
+        </li>
+    </alienslavekinds>
+
+    <alienrefugeekinds>
+        <li>
+            <kindDefs>
+                <li>ExampleAlienKind</li>
+            </kindDefs>
+            <chance>10.0</chance>
+        </li>
+    </alienrefugeekinds>
+```
+
+Of course you can also insert kindDefs into the starting pawns of the player that get rolled at the beginning. Similar settings are used here, with the addition of a factionDef that determines for which kind of factiontype your pawn is.
+
+```xml
+    <startingColonists>
+        <li>
+            <pawnKindEntries>
+                <li>
+                    <kindDefs>
+                        <li>ExampleAlienKind</li>
+                    </kindDefs>
+                    <chance>10.0</chance>
+                </li>
+            </pawnKindEntries>
+            <factionDefs>
+                <li>PlayerColony</li> 
+            </factionDefs>
+        </li>
+    </startingColonists>
+```
