@@ -13,7 +13,7 @@ To assign a race to a PawnKindDef, you just have to assign the race tag.
 
 ##Injecting PawnKindDefs
 
-Now, to inject the races in any meaningful way outside of general factions, you use the race thingdef again.
+Now, to inject the races in any meaningful way outside of general factions, you use the race thingDef again.
 First, we have slave and refugee kind settings. The chance determines how high the probability of choosing one of the kindDefs listed in this entry is.
 
 ```xml
