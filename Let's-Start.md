@@ -10,3 +10,6 @@ If you made animals before, most of that stays the same.
 </AlienRace.ThingDef_AlienRace>
 ```
 *From the parameters of the default ThingDef the statBases and especially the raceProperties will be of interest to you.*
+
+### General guideline
+* If you don't want to change something from the human default, don't touch it.
