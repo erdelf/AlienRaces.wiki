@@ -8,10 +8,25 @@ Starting with immunity to age related problems like Carcinoma, bad back, frail e
     <ImmuneToAge>true</ImmuneToAge>
 ```
 
-It is also possible to force traits on the race. Optionally, with a specified chance.
+It is also possible to force traits on the race. Optionally, with a specified chance and gender commonality.  
+*Note: Be aware that the gender commonality fires as a second chance after the normal chance is set. That means a 50% chance and a male commonality of 50% will result in a 25% chance for males to get it.*
+
 
 ```xml
     <ForcedRaceTraitEntries>
+        <li>
+            <defname>NaturalMood</defname>
+            <degree>2</degree>
+            <chance>50</chance>
+            <commonalityMale>50</commonalityMale>
+            <commonalityFemale>20</commanilityMale>
+        </li>
+        <li>
+            <defname>Nerves</defname>
+            <degree>2</degree>
+            <chance>50</chance>
+            <commonalityMale>50</commonalityMale>
+        </li>
         <li>
             <defname>Beauty</defname>
             <degree>2</degree>
@@ -26,6 +41,7 @@ It is also possible to force traits on the race. Optionally, with a specified ch
         </li>
     </ForcedRaceTraitEntries>
 ```
+
 
 Since not all races think the same way about all thinks, it is also possible to block specific thoughts from appearing.
 
