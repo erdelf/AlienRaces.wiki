@@ -11,7 +11,9 @@ Here are the defs I created through the tutorial
     <DessicatedGraphicLocation>TestPawn/Dessicated/</DessicatedGraphicLocation>
     <SkullGraphicLocation>TestPawn/Skull/</SkullGraphicLocation>
     <GetsGreyAt>50</GetsGreyAt>
-
+    <hairTags>
+        <li>exampleTagHair</li>
+    </hairTags>
     <alienPartGenerator>
         <aliencrowntypes>
             <li>Test_Whatever</li>
