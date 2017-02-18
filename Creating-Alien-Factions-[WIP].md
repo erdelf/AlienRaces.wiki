@@ -42,7 +42,7 @@ I'm going to set our aliens to neolithic.
 ```xml
 <techLevel>neolithic</techLevel>
 ```
-Following this is backstory category. Just choose the same category you did in `<AlienRace.ThingDef_AlienRace>` to avoid confliction. For our example we will code this:
+Following this is backstory category. *Note: This will be overwritten by `<backstoryCategory>` under `<AlienRace.ThingDef_AlienRace>`.* For our example we will code this:
 ```xml
 <backstoryCategory>ExampleAlienBackstory</backstoryCategory>
 ```
