@@ -36,6 +36,15 @@ If you want you can even define that your people don't want hair at all
 ```
 This value has a default value of true, so you don't need to set it, if you want hair.
 
+It is also possible to set custom hairTags. Set the respective tags in your HairDefs.
+
+*Note: this will overwrite faction hairTags*
+```xml
+    <hairTags>
+        <li>exampleTagHair</li>
+    </hairTags>
+```
+
 
 After setting this the alien-related part of the xml looks like this
 
