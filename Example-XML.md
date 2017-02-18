@@ -64,6 +64,19 @@ Here are the defs I created through the tutorial
     <ImmuneToAge>true</ImmuneToAge>
     <ForcedRaceTraitEntries>
         <li>
+            <defname>NaturalMood</defname>
+            <degree>2</degree>
+            <chance>50</chance>
+            <commonalityMale>50</commonalityMale>
+            <commonalityFemale>20</commanilityMale>
+        </li>
+        <li>
+            <defname>Nerves</defname>
+            <degree>2</degree>
+            <chance>50</chance>
+            <commonalityMale>50</commonalityMale>
+        </li>
+        <li>
             <defname>Beauty</defname>
             <degree>2</degree>
             <chance>50</chance>
