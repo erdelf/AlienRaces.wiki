@@ -51,6 +51,16 @@ Since not all races think the same way about all thinks, it is also possible to 
     </cannotReceiveThoughts>
 ```
 
+Some races would also react differently to a humanlike beeing butchered than humans. You can assign your custom thoughts here, with seperation when the butcherer is of the same race as the corpse. Here are the default values
+
+```xml
+        <butcherThoughtSame>ButcheredHumanlikeCorpse</butcherThoughtSame>
+        <butcherKnowThoughtSame>KnowButcheredHumanlikeCorpse</butcherKnowThoughtSame>
+        <butcherThoughtDifferent>ButcheredHumanlikeCorpse</butcherThoughtDifferent>
+        <butcherKnowThoughtDifferent>KnowButcheredHumanlikeCorpse</butcherKnowThoughtDifferent>
+```
+
+
 In case the alienRace doesn't have equal gender distribution, you can set that as well.
 ```xml
     <MaleGenderProbability>0.3</MaleGenderProbability>    
@@ -151,6 +161,10 @@ If you want you can even restrict your race to only use the race restricted appa
     <cannotReceiveThoughts>
       <li>Pain</li>
     </cannotReceiveThoughts>
+    <butcherThoughtSame>ButcheredHumanlikeCorpse</butcherThoughtSame>
+    <butcherKnowThoughtSame>KnowButcheredHumanlikeCorpse</butcherKnowThoughtSame>
+    <butcherThoughtDifferent>ButcheredHumanlikeCorpse</butcherThoughtDifferent>
+    <butcherKnowThoughtDifferent>KnowButcheredHumanlikeCorpse</butcherKnowThoughtDifferent>
     <MaleGenderProbability>0.3</MaleGenderProbability>    
     <raceRestrictedApparel>
         <li>Apparel_TestArmor</li>
