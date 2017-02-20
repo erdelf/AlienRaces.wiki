@@ -93,6 +93,10 @@ Here are the defs I created through the tutorial
     <cannotReceiveThoughts>
       <li>Pain</li>
     </cannotReceiveThoughts>
+    <butcherThoughtSame>ButcheredHumanlikeCorpse</butcherThoughtSame>
+    <butcherKnowThoughtSame>KnowButcheredHumanlikeCorpse</butcherKnowThoughtSame>
+    <butcherThoughtDifferent>ButcheredHumanlikeCorpse</butcherThoughtDifferent>
+    <butcherKnowThoughtDifferent>KnowButcheredHumanlikeCorpse</butcherKnowThoughtDifferent>
     <MaleGenderProbability>0.3</MaleGenderProbability>    
     <raceRestrictedApparel>
         <li>Apparel_TestArmor</li>
