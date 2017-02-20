@@ -134,10 +134,11 @@ To automatically generate a custom skin or hair color, the following options wil
 
 Next is `UseGenderedHeads`. This basically just says if males and females should have different heads. If that is set to false, the head path of course changes and doesn't include gender anymore.
 
-It is also possible to set a `customDrawSize`. This will change the size of the pawn beeing drawn with (1.0, 1.0) beeing default values.
+It is also possible to set a `customDrawSize`. This will change the size of the pawn beeing drawn, with (1.0, 1.0) beeing default values. There is also a seperate value for portrait draw size.
 
 ```xml
         <customDrawSize>(1.5, 1.5)</customDrawSize>
+        <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
 ```
 
 ##Result XML
@@ -200,6 +201,7 @@ At the end, the xml I just created looks like this.
             </options>
         </alienhaircolorgen>
         <customDrawSize>(1.5, 1.5)</customDrawSize>
+        <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
     </alienPartGenerator>
 </AlienRace.ThingDef_AlienRace>
 ```
