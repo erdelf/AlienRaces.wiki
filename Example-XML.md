@@ -59,6 +59,7 @@ Here are the defs I created through the tutorial
             </options>
         </alienhaircolorgen>
         <customDrawSize>(1.5, 1.5)</customDrawSize>
+        <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
     </alienPartGenerator>
 
     <ImmuneToAge>true</ImmuneToAge>
