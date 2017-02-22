@@ -123,10 +123,10 @@ Here are the defs I created through the tutorial
                 <lifeStageDefs>
                     <li>HumanlikeAdult</li>
                 </lifeStageDefs>
-                <NakedBodyGraphicLocation>TestPawn/BaseAdult/</NakedBodyGraphicLocation>
-                <NakedHeadGraphicLocation>TestPawn/HeadAdults/</NakedHeadGraphicLocation>
-                <DessicatedGraphicLocation>TestPawn/Dessicated/</DessicatedGraphicLocation>
-                <SkullGraphicLocation>TestPawn/Skull/</SkullGraphicLocation>
+                <body>TestPawn/BaseAdult/</NakedBodyGraphicLocation>
+                <head>TestPawn/HeadAdults/</NakedHeadGraphicLocation>
+                <skeleton>TestPawn/Dessicated/</DessicatedGraphicLocation>
+                <skull>TestPawn/Skull/</SkullGraphicLocation>
             </li>
         </graphicPaths>
         <hairSettings>
