@@ -1,7 +1,6 @@
 Here are the defs I created through the tutorial
 
 ```xml
-
 <ThingDef Name="BasePawn" Abstract="True">
     <thingClass>Pawn</thingClass>
     <category>Pawn</category>
@@ -33,138 +32,192 @@ Here are the defs I created through the tutorial
     <defName>ExampleAlien</defName>
     <label>Alien for example</label>
     <description>This alien is really special.. because it is used as an example</description>
-    
-    <NakedBodyGraphicLocation>TestPawn/Base/</NakedBodyGraphicLocation>
-    <NakedHeadGraphicLocation>TestPawn/Head/</NakedHeadGraphicLocation>
-    <DessicatedGraphicLocation>TestPawn/Dessicated/</DessicatedGraphicLocation>
-    <SkullGraphicLocation>TestPawn/Skull/</SkullGraphicLocation>
-    <GetsGreyAt>50</GetsGreyAt>
-    <hairTags>
-        <li>exampleTagHair</li>
-    </hairTags>
-    <alienPartGenerator>
-        <aliencrowntypes>
-            <li>Test_Whatever</li>
-        </aliencrowntypes>
-        <alienbodytypes>
-            <li>Hulk</li>
-            <li>Thin</li>
-        </alienbodytypes>
-        <alienskincolorgen Class="ColorGenerator_Options">
-            <options>
+    <alienRace>
+        <generalSettings>
+            <MaleGenderProbability>0.3</MaleGenderProbability>
+            <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
+            <ImmuneToAge>true</ImmuneToAge>
+            <ForcedRaceTraitEntries>
                 <li>
-                    <weight>10</weight>
-                    <only>RGBA(1.0,1.0,1.0,1)</only>
+                    <defname>NaturalMood</defname>
+                    <degree>2</degree>
+                    <chance>50</chance>
+                    <commonalityMale>50</commonalityMale>
+                    <commonalityFemale>20</commanilityMale>
                 </li>
                 <li>
-                    <weight>5</weight>
-                    <only>RGBA(0.7,0.6,0.6,1)</only>
+                    <defname>Nerves</defname>
+                    <degree>2</degree>
+                    <chance>50</chance>
+                    <commonalityMale>50</commonalityMale>
                 </li>
                 <li>
-                    <weight>5</weight>
-                    <only>RGBA(0.5,0.3,0.0,1)</only>
-                </li>
-            </options>
-        </alienskincolorgen>
-        <alienhaircolorgen Class="ColorGenerator_Options">
-            <options>
-                <li>
-                    <weight>5</weight>
-                    <only>RGBA(0.51,0.77,0.86,1)</only>
+                    <defname>Beauty</defname>
+                    <degree>2</degree>
+                    <chance>50</chance>
                 </li>
                 <li>
-                    <weight>5</weight>
-                    <only>RGBA(0.70,0.65,0.82,1)</only>
+                    <defname>Gay</defname>
+                    <chance>50</chance>
                 </li>
                 <li>
-                    <weight>5</weight>
-                    <only>RGBA(0.61,0.75,0.91,1)</only>
+                    <defname>Psychopath</defname>
                 </li>
-                <li>
-                    <weight>5</weight>
-                    <only>RGBA(0.79,0.86,0.96,1)</only>
-                </li>
-            </options>
-        </alienhaircolorgen>
-        <customDrawSize>(1.5, 1.5)</customDrawSize>
-        <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
-    </alienPartGenerator>
-
-    <ImmuneToAge>true</ImmuneToAge>
-    <ForcedRaceTraitEntries>
-        <li>
-            <defname>NaturalMood</defname>
-            <degree>2</degree>
-            <chance>50</chance>
-            <commonalityMale>50</commonalityMale>
-            <commonalityFemale>20</commanilityMale>
-        </li>
-        <li>
-            <defname>Nerves</defname>
-            <degree>2</degree>
-            <chance>50</chance>
-            <commonalityMale>50</commonalityMale>
-        </li>
-        <li>
-            <defname>Beauty</defname>
-            <degree>2</degree>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defname>Gay</defname>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defname>Psychopath</defname>
-        </li>
-	</ForcedRaceTraitEntries>
-    <cannotReceiveThoughts>
-      <li>Pain</li>
-    </cannotReceiveThoughts>
-    <butcherThoughtSame>ButcheredHumanlikeCorpse</butcherThoughtSame>
-    <butcherKnowThoughtSame>KnowButcheredHumanlikeCorpse</butcherKnowThoughtSame>
-    <butcherThoughtDifferent>ButcheredHumanlikeCorpse</butcherThoughtDifferent>
-    <butcherKnowThoughtDifferent>KnowButcheredHumanlikeCorpse</butcherKnowThoughtDifferent>
-    <MaleGenderProbability>0.3</MaleGenderProbability>    
-    <raceRestrictedApparel>
-        <li>Apparel_TestArmor</li>
-    </raceRestrictedApparel>
-    <onlyUseRacerestrictedApparel>true</onlyUseRacerestrictedApparel>
-    <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
-    
-    <alienslavekinds>
-        <li>
-            <kindDefs>
-                <li>ExampleAlienKind</li>
-            </kindDefs>
-            <chance>10.0</chance>
-        </li>
-    </alienslavekinds>
-
-    <alienrefugeekinds>
-        <li>
-            <kindDefs>
-                <li>ExampleAlienKind</li>
-            </kindDefs>
-            <chance>10.0</chance>
-        </li>
-    </alienrefugeekinds>
-
-    <startingColonists>
-        <li>
-            <pawnKindEntries>
+            </ForcedRaceTraitEntries>
+            <alienPartGenerator>
+                <aliencrowntypes>
+                    <li>Test_Whatever</li>
+                </aliencrowntypes>
+                <alienbodytypes>
+                    <li>Hulk</li>
+                    <li>Thin</li>
+                </alienbodytypes>
+                <alienskincolorgen Class="ColorGenerator_Options">
+                    <options>
+                        <li>
+                            <weight>10</weight>
+                            <only>RGBA(1.0,1.0,1.0,1)</only>
+                        </li>
+                        <li>
+                            <weight>5</weight>
+                            <only>RGBA(0.7,0.6,0.6,1)</only>
+                        </li>
+                        <li>
+                            <weight>5</weight>
+                            <only>RGBA(0.5,0.3,0.0,1)</only>
+                        </li>
+                    </options>
+                </alienskincolorgen>
+                <alienhaircolorgen Class="ColorGenerator_Options">
+                    <options>
+                        <li>
+                            <weight>5</weight>
+                            <only>RGBA(0.51,0.77,0.86,1)</only>
+                        </li>
+                        <li>
+                            <weight>5</weight>
+                            <only>RGBA(0.70,0.65,0.82,1)</only>
+                        </li>
+                        <li>
+                            <weight>5</weight>
+                            <only>RGBA(0.61,0.75,0.91,1)</only>
+                        </li>
+                        <li>
+                            <weight>5</weight>
+                            <only>RGBA(0.79,0.86,0.96,1)</only>
+                        </li>
+                    </options>
+                </alienhaircolorgen>
+                <customDrawSize>(1.5, 1.5)</customDrawSize>
+                <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
+            </alienPartGenerator>
+        </generalSettings>
+        <graphicPaths>
+            <li>
+                <NakedBodyGraphicLocation>TestPawn/Base/</NakedBodyGraphicLocation>
+                <NakedHeadGraphicLocation>TestPawn/Head/</NakedHeadGraphicLocation>
+                <DessicatedGraphicLocation>TestPawn/Dessicated/</DessicatedGraphicLocation>
+                <SkullGraphicLocation>TestPawn/Skull/</SkullGraphicLocation>
+            </li>
+            <li>
+                <lifeStageDefs>
+                    <li>HumanlikeAdult</li>
+                </lifeStageDefs>
+                <NakedBodyGraphicLocation>TestPawn/BaseAdult/</NakedBodyGraphicLocation>
+                <NakedHeadGraphicLocation>TestPawn/HeadAdults/</NakedHeadGraphicLocation>
+                <DessicatedGraphicLocation>TestPawn/Dessicated/</DessicatedGraphicLocation>
+                <SkullGraphicLocation>TestPawn/Skull/</SkullGraphicLocation>
+            </li>
+        </graphicPaths>
+        <hairSettings>
+            <HasHair>true</HasHair>
+            <GetsGreyAt>50</GetsGreyAt>
+            <hairTags>
+                <li>exampleTagHair</li>
+            </hairTags>
+        </hairSettings>
+        <pawnKindSettings>
+            <alienslavekinds>
                 <li>
                     <kindDefs>
                         <li>ExampleAlienKind</li>
                     </kindDefs>
                     <chance>10.0</chance>
                 </li>
-            </pawnKindEntries>
-            <factionDefs>
-                <li>PlayerColony</li> 
-            </factionDefs>
-        </li>
-    </startingColonists>
+            </alienslavekinds>
+            <alienrefugeekinds>
+                <li>
+                    <kindDefs>
+                        <li>ExampleAlienKind</li>
+                    </kindDefs>
+                    <chance>10.0</chance>
+                </li>
+            </alienrefugeekinds>
+            <startingColonists>
+                <li>
+                    <pawnKindEntries>
+                        <li>
+                            <kindDefs>
+                                <li>ExampleAlienKind</li>
+                            </kindDefs>
+                            <chance>10.0</chance>
+                        </li>
+                    </pawnKindEntries>
+                    <factionDefs>
+                        <li>PlayerColony</li> 
+                    </factionDefs>
+                </li>
+            </startingColonists>
+        </pawnKindSettings>
+        <thoughtSettings>
+            <cannotReceiveThoughts>
+                <li>Pain</li>
+            </cannotReceiveThoughts>
+            <butcherThoughtGeneral>
+                <thought>ButcheredHumanlikeCorpse</butcherThought>
+                <knowThought>KnowButcheredHumanlikeCorpse</butcherThought>
+            </butcherThoughtGeneral>
+            <butcherThoughtSpecific>
+                <li>
+                    <raceList>
+                        <li>Human</li>
+                    </raceList>
+                    <thought>ButcheredHuman</humanThought>
+                    <knowThought>KnowButcheredHuman<knowThought>
+                </li>
+            </butcherThoughtSpecific>
+
+            <ateThoughtGeneral>
+                <thought>AteHumanlikeMeatDirect</butcherThought>
+                <knowThought>AteHumanlikeMeatAsIngredient</butcherThought>
+            </ateThoughtGeneral>
+            <ateThoughtSpecific>
+                <li>
+                    <raceList>
+                        <li>Human</li>
+                    </raceList>
+                    <thought>AteHuman</humanThought>
+                    <ingredientThought>AteHumanIngredient<ingredientThought>
+                </li>
+            </ateThoughtSpecific>
+        </thoughtSettings>
+        <relationSettings>
+            <relationChanceModifierChild>1</relationChanceModifierChild>
+            <relationChanceModifierExLover>1</relationChanceModifierExLover>
+            <relationChanceModifierExSpouse>1</relationChanceModifierExSpouse>
+            <relationChanceModifierFiance>1</relationChanceModifierFiance>
+            <relationChanceModifierLover>1</relationChanceModifierLover>
+            <relationChanceModifierParent>1</relationChanceModifierParent>
+            <relationChanceModifierSibling>1</relationChanceModifierSibling>
+            <relationChanceModifierSpouse>1</relationChanceModifierSpouse>
+        </relationSettings>
+        <raceRestriction>
+            <raceRestrictedApparel>
+                <li>Apparel_TestArmor</li>
+            </raceRestrictedApparel>
+            <onlyUseRacerestrictedApparel>true</onlyUseRacerestrictedApparel>
+        </raceRestriction>
+    </alienRace>
 </AlienRace.ThingDef_AlienRace>
 
 <PawnKindDef>
