@@ -114,19 +114,19 @@ Here are the defs I created through the tutorial
         </generalSettings>
         <graphicPaths>
             <li>
-                <body>TestPawn/Base/</NakedBodyGraphicLocation>
-                <head>TestPawn/Head/</NakedHeadGraphicLocation>
-                <skeleton>TestPawn/Dessicated/</DessicatedGraphicLocation>
-                <skull>TestPawn/Skull/</SkullGraphicLocation>
+                <body>TestPawn/Base/</body>
+                <head>TestPawn/Head/</head>
+                <skeleton>TestPawn/Dessicated/</skeleton>
+                <skull>TestPawn/Skull/</skull>
             </li>
             <li>
                 <lifeStageDefs>
                     <li>HumanlikeAdult</li>
                 </lifeStageDefs>
-                <body>TestPawn/BaseAdult/</NakedBodyGraphicLocation>
-                <head>TestPawn/HeadAdults/</NakedHeadGraphicLocation>
-                <skeleton>TestPawn/Dessicated/</DessicatedGraphicLocation>
-                <skull>TestPawn/Skull/</SkullGraphicLocation>
+                <body>TestPawn/BaseAdult/</body>
+                <head>TestPawn/HeadAdults/</head>
+                <skeleton>TestPawn/Dessicated/</skeleton>
+                <skull>TestPawn/Skull/</skull>
             </li>
         </graphicPaths>
         <hairSettings>
