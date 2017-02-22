@@ -114,10 +114,10 @@ Here are the defs I created through the tutorial
         </generalSettings>
         <graphicPaths>
             <li>
-                <NakedBodyGraphicLocation>TestPawn/Base/</NakedBodyGraphicLocation>
-                <NakedHeadGraphicLocation>TestPawn/Head/</NakedHeadGraphicLocation>
-                <DessicatedGraphicLocation>TestPawn/Dessicated/</DessicatedGraphicLocation>
-                <SkullGraphicLocation>TestPawn/Skull/</SkullGraphicLocation>
+                <body>TestPawn/Base/</NakedBodyGraphicLocation>
+                <head>TestPawn/Head/</NakedHeadGraphicLocation>
+                <skeleton>TestPawn/Dessicated/</DessicatedGraphicLocation>
+                <skull>TestPawn/Skull/</SkullGraphicLocation>
             </li>
             <li>
                 <lifeStageDefs>
