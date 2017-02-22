@@ -212,10 +212,13 @@ Here are the defs I created through the tutorial
             <relationChanceModifierSpouse>1</relationChanceModifierSpouse>
         </relationSettings>
         <raceRestriction>
-            <raceRestrictedApparel>
+            <apparelList>
                 <li>Apparel_TestArmor</li>
-            </raceRestrictedApparel>
+            </apparelList>
             <onlyUseRacerestrictedApparel>true</onlyUseRacerestrictedApparel>
+            <researchList>
+                <li>ChargedShot</li>
+            </researchList>
         </raceRestriction>
     </alienRace>
 </AlienRace.ThingDef_AlienRace>
