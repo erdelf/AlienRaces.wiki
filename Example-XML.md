@@ -234,7 +234,9 @@ Here are the defs I created through the tutorial
 
             <researchList>
                 <li>
-                    <project>ChargedShot</project>
+                    <projects>
+                        <li>ChargedShot</li>
+                    </projects>
                     <apparelList>
                        <li>Apparel_TestJacker</li>
                     </apparelList>
