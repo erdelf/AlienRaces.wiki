@@ -240,9 +240,6 @@ Here are the defs I created through the tutorial
                     <apparelList>
                        <li>Apparel_TestJacker</li>
                     </apparelList>
-                    <benchList>
-                       <li>Example_ResearchBench</li>
-                    </benchList>
                 </li>
             </researchList>
         </raceRestriction>
