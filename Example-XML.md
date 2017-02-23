@@ -233,7 +233,12 @@ Here are the defs I created through the tutorial
             <onlyDoRacerestrictedBillBuildings>true</onlyDoRacerestrictedBillBuildings>
 
             <researchList>
-                <li>ChargedShot</li>
+                <li>
+                    <project>ChargedShot</project>
+                    <apparelList>
+                       <li>Apparel_TestJacker</li>
+                    </apparelList>
+                </li>
             </researchList>
         </raceRestriction>
     </alienRace>
