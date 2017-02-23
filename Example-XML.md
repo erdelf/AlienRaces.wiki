@@ -230,7 +230,7 @@ Here are the defs I created through the tutorial
             <buildingBillList>
                 <li>WorkBench_Example</li>
             </buildingBillList>
-            <onlyUseRacerestrictedWorkbenches>true</onlyUseRacerestrictedApparel>
+            <onlyDoRacerestrictedBillBuildings>true</onlyDoRacerestrictedBillBuildings>
 
             <researchList>
                 <li>ChargedShot</li>
