@@ -216,6 +216,22 @@ Here are the defs I created through the tutorial
                 <li>Apparel_TestArmor</li>
             </apparelList>
             <onlyUseRacerestrictedApparel>true</onlyUseRacerestrictedApparel>
+
+            <weaponList>
+                <li>Weapon_Test</li>
+            </weaponList>
+            <onlyUseRacerestrictedWeapons>true</onlyUseRacerestrictedWeapons>
+
+            <buildingList>
+                <li>Workbench_Example</li>
+            </buildingsList>
+            <onlyBuildRacerestrictedBuildings>true</onlyBuildRacerestrictedBuildings>
+
+            <buildingBillList>
+                <li>WorkBench_Example</li>
+            </buildingBillList>
+            <onlyUseRacerestrictedWorkbenches>true</onlyUseRacerestrictedApparel>
+
             <researchList>
                 <li>ChargedShot</li>
             </researchList>
