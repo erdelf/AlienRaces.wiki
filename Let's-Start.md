@@ -40,5 +40,33 @@ Now we create a new `AlienRace.ThingDef_AlienRace` and set the BasePawn as the p
 ```
 *From the parameters of the default ThingDef the statBases and especially the raceProperties will be of interest to you.*
 
+A real important part, is that all following settings regarding aliens, will be written in the `alienRace` tag.
+In there the settings are placed in seperate categories, which will be explained seperately in the following pages.
+
+<AlienRace.ThingDef_AlienRace ParentName="BasePawn">
+    <defName>ExampleAlien</defName>
+    <label>Alien for example</label>
+    <description>This alien is really special.. because it is used as an example</description>
+    <alienRace>
+        <generalSettings>
+
+        </generalSettings>
+        <graphicPaths>
+
+        </graphicPaths>
+        <hairSettings>
+
+        </hairSettings>
+        <pawnKindSettings>
+
+        </pawnKindSettings>
+        <thoughtSettings>
+
+        </thoughtSettings>
+        <relationSettings>
+
+    </alienRace>
+</AlienRace.ThingDef_AlienRace>
+
 ### General guideline
 * If you don't want to change something from the human default, don't touch it.
