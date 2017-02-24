@@ -227,10 +227,10 @@ Here are the defs I created through the tutorial
             </buildingsList>
             <onlyBuildRaceRestrictedBuildings>true</onlyBuildRaceRestrictedBuildings>
 
-            <buildingBillList>
-                <li>WorkBench_Example</li>
-            </buildingBillList>
-            <onlyDoRaceRestrictedBillBuildings>true</onlyDoRaceRestrictedBillBuildings>
+            <recipeList>
+                <li>TestRecipe</li>
+            </recipeList>
+            <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
 
             <researchList>
                 <li>
