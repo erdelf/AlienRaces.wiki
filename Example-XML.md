@@ -200,6 +200,13 @@ Here are the defs I created through the tutorial
                     <ingredientThought>AteHumanIngredient<ingredientThought>
                 </li>
             </ateThoughtSpecific>
+
+            <replacerList>
+                <li>
+                    <original>AttendedParty</original>
+                    <replacer>AlienAttendedParty</replacer> 
+                </li>
+            </replacerList>
         </thoughtSettings>
         <relationSettings>
             <relationChanceModifierChild>1</relationChanceModifierChild>
