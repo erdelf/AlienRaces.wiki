@@ -11,11 +11,15 @@ If you ever thought that the racial diversity in rimworld is... not that diverse
 
 ### Feature Overview
 
-* Body and (optionally) head graphics
-* Skin and hair colors (with multiple weighted options)
+* Custom graphics with weighted skin and hair color selection
+* Changing graphics with lifestages
+* Integration in the starting pawns (so players can start with them), as well as slaves and refugees
 * Gender distribution
 * Backstories
 * Drawsize (independent from race size)
+* Support for genderless races
 * Optional immunity to aging related body problems
 * Optional forced traits
-* Integration in the starting pawns (so players can start with them)
+* Customizable thoughts, with specific configurations for eating and butchering humanlike races
+* Modifiable relation chances
+* Race restricted clothing, weapons, research projects, buildings, bills and plants.
