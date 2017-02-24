@@ -1,4 +1,4 @@
-#PawnKindDefs
+#PawnKind Settings
 ##Preparation
 
 To assign a race to a PawnKindDef, you just have to assign the race tag.
