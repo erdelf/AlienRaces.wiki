@@ -42,7 +42,7 @@ Now we create a new `AlienRace.ThingDef_AlienRace` and set the BasePawn as the p
 
 A real important part, is that all following settings regarding aliens, will be written in the `alienRace` tag.
 In there the settings are placed in seperate categories, which will be explained seperately in the following pages.
-
+```xml
 <AlienRace.ThingDef_AlienRace ParentName="BasePawn">
     <defName>ExampleAlien</defName>
     <label>Alien for example</label>
@@ -65,8 +65,12 @@ In there the settings are placed in seperate categories, which will be explained
         </thoughtSettings>
         <relationSettings>
 
+        </relationSettings>
+        <raceRestriction>
+
+        </raceRestriction>
     </alienRace>
 </AlienRace.ThingDef_AlienRace>
-
+```
 ### General guideline
 * If you don't want to change something from the human default, don't touch it.
