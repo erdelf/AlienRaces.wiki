@@ -232,6 +232,11 @@ Here are the defs I created through the tutorial
             </recipeList>
             <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
 
+            <plantList>
+                <li>TestRecipe</li>
+            </plantList>
+            <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
+
             <researchList>
                 <li>
                     <projects>
