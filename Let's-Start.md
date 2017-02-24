@@ -1,3 +1,8 @@
+### General guideline
+* If you don't want to change something from the human default, don't touch it.
+
+### Let's start
+
 To start creating a new alien race we need to first copy the BasePawn Abstract from the source files in the mod. Pasted here for convenience. This is needed because abstracts don't work across mods, so we can't reach the core basePawn.
 ```xml
 <ThingDef Name="BasePawn" Abstract="True">
@@ -72,5 +77,3 @@ In there the settings are placed in seperate categories, which will be explained
     </alienRace>
 </AlienRace.ThingDef_AlienRace>
 ```
-### General guideline
-* If you don't want to change something from the human default, don't touch it.
