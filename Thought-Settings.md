@@ -1,0 +1,124 @@
+#Thought Settings
+
+All of the tags on this page, go in the tag `thoughtSettings`
+
+```xml
+        <thoughtSettings>
+
+        </thoughtSettings>
+```
+
+## General settings
+
+The most basic feature in the thoughtSettings is simply switching out thoughts for your race.  
+You can define the original and the replacer thought.
+
+```xml
+            <replacerList>
+                <li>
+                    <original>AttendedParty</original>
+                    <replacer>AlienAttendedParty</replacer> 
+                </li>
+            </replacerList>
+```
+
+It's also possible to define thoughts your race cannot get.
+
+```xml
+            <cannotReceiveThoughts>
+                <li>Pain</li>
+            </cannotReceiveThoughts>
+```
+
+## Specific Settings
+
+
+First, butchering humanlikes, which includes humans, as well as most alienRaces.  
+You can set the thought the butcherer get's, as well as the thought everyone else gets.
+
+In this example, with the default values.
+```xml
+            <butcherThoughtGeneral>
+                <thought>ButcheredHumanlikeCorpse</butcherThought>
+                <knowThought>KnowButcheredHumanlikeCorpse</butcherThought>
+            </butcherThoughtGeneral>
+```
+
+And here is the setting for eating humanlikes.  
+They are seperated between the thought of eating humanlike meat directly, or as an ingredient in a meal.
+
+```xml
+            <ateThoughtGeneral>
+                <thought>AteHumanlikeMeatDirect</butcherThought>
+                <knowThought>AteHumanlikeMeatAsIngredient</butcherThought>
+            </ateThoughtGeneral>
+```
+
+
+But you might want to set specific thoughts for butchering and eating specific humanlike races.  
+This is also a good method to set specific thoughts for eating your own race.
+
+```xml
+            <butcherThoughtSpecific>
+                <li>
+                    <raceList>
+                        <li>Human</li>
+                    </raceList>
+                    <thought>ButcheredHuman</humanThought>
+                    <knowThought>KnowButcheredHuman<knowThought>
+                </li>
+            </butcherThoughtSpecific>
+            <ateThoughtSpecific>
+                <li>
+                    <raceList>
+                        <li>Human</li>
+                    </raceList>
+                    <thought>AteHuman</Thought>
+                    <ingredientThought>AteHumanIngredient<ingredientThought>
+                </li>
+            </ateThoughtSpecific>
+```
+
+
+
+##Result Thought Settings
+```xml
+<thoughtSettings>
+    <replacerList>
+        <li>
+            <original>AttendedParty</original>
+            <replacer>AlienAttendedParty</replacer> 
+        </li>
+    </replacerList>
+    <cannotReceiveThoughts>
+        <li>Pain</li>
+    </cannotReceiveThoughts>
+    <butcherThoughtGeneral>
+        <thought>ButcheredHumanlikeCorpse</butcherThought>
+        <knowThought>KnowButcheredHumanlikeCorpse</butcherThought>
+    </butcherThoughtGeneral>
+    <butcherThoughtSpecific>
+        <li>
+            <raceList>
+                <li>Human</li>
+            </raceList>
+            <thought>ButcheredHuman</humanThought>
+            <knowThought>KnowButcheredHuman<knowThought>
+        </li>
+    </butcherThoughtSpecific>
+
+    <ateThoughtGeneral>
+        <thought>AteHumanlikeMeatDirect</butcherThought>
+        <knowThought>AteHumanlikeMeatAsIngredient</butcherThought>
+    </ateThoughtGeneral>
+    <ateThoughtSpecific>
+        <li>
+            <raceList>
+                <li>Human</li>
+            </raceList>
+            <thought>AteHuman</Thought>
+            <ingredientThought>AteHumanIngredient<ingredientThought>
+        </li>
+    </ateThoughtSpecific>
+</thoughtSettings>
+```
