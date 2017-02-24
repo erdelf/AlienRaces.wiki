@@ -1,0 +1,230 @@
+#General Settings
+
+All of the tags on this page, go in the tag `generalSettings`
+
+```xml
+        <generalSettings>
+
+        </generalSettings>
+```
+
+## Basic Settings
+Some basic settings for your race will be set here.
+
+Custom gender distribution in your race (human: 0.5)
+```xml
+            <MaleGenderProbability>0.3</MaleGenderProbability>
+```
+
+To set custom backstories in [[Backstories | Backstories]] you need to activate pawn specific backstories
+```xml
+            <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
+```
+
+Immunity to age related problems like Carcinoma, bad back, frail etc.
+```xml
+            <ImmuneToAge>true</ImmuneToAge>
+```
+
+
+It is also possible to force traits on the race. Optionally, with a specified chance and gender commonality.  
+*Note: Be aware that the gender commonality fires as a second chance after the normal chance is set. That means a 50% chance and a male commonality of 50% will result in a 25% chance for males to get it.*
+
+```xml
+            <ForcedRaceTraitEntries>
+                <li>
+                    <defname>NaturalMood</defname>
+                    <degree>2</degree>
+                    <chance>50</chance>
+                    <commonalityMale>50</commonalityMale>
+                    <commonalityFemale>20</commanilityMale>
+                </li>
+                <li>
+                    <defname>Nerves</defname>
+                    <degree>2</degree>
+                    <chance>50</chance>
+                    <commonalityMale>50</commonalityMale>
+                </li>
+                <li>
+                    <defname>Beauty</defname>
+                    <degree>2</degree>
+                    <chance>50</chance>
+                </li>
+                <li>
+                    <defname>Gay</defname>
+                    <chance>50</chance>
+                </li>
+                <li>
+                    <defname>Psychopath</defname>
+                </li>
+            </ForcedRaceTraitEntries>
+```
+
+## Alien Part Generator
+The alien part generator solves a few graphic problems for the alien races.
+
+All tags in this section go into the alien part generator tag, which itself is still in the general settings tag.
+```xml
+            <alienPartGenerator>
+
+            </alienPartGenerator>
+```
+
+The first setting in here is the crownTypes for the headpath search (this will be further explained in [[graphic paths | Graphic-Paths]]. It is a list and per default set to only contain `Average_Normal`. It is a great way to add more variants of head shapes.
+
+```xml
+                <aliencrowntypes>
+                    <li>Average_Normal</li>
+                    <li>Test_letsWriteSomethingElseHere</li>
+                </aliencrowntypes>
+```
+
+Then we have the allowed bodyTypes. This is really helpful if you don't want to use all vanilla bodytypes.
+If you enter a list, the bodytypes of your race will be restricted to the listed ones.
+
+```xml
+            <alienbodytypes>
+                <li>Hulk</li>
+                <li>Thin</li>
+            </alienbodytypes>
+```
+
+
+To automatically generate a custom skin or hair color, the following options will generate a weighted list for the game to choose from.
+
+```xml
+            <alienskincolorgen Class="ColorGenerator_Options">
+                <options>
+                    <li>
+                        <weight>10</weight>
+                        <only>RGBA(1.0,1.0,1.0,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.7,0.6,0.6,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.5,0.3,0.0,1)</only>
+                    </li>
+                </options>
+            </alienskincolorgen>
+            <alienhaircolorgen Class="ColorGenerator_Options">
+                <options>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.51,0.77,0.86,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.70,0.65,0.82,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.61,0.75,0.91,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.79,0.86,0.96,1)</only>
+                    </li>
+                </options>
+            </alienhaircolorgen>
+```
+
+Next is `UseGenderedHeads`. This basically just says if males and females should have different paths to heads
+
+```xml
+            <UseGenderedHeads>(1.5, 1.5)</UseGenderedHeads>
+```
+
+It is also possible to set a `customDrawSize`. This will change the size of the pawn beeing drawn, with (1.0, 1.0) beeing default values. There is also a seperate value for portrait draw size.
+
+```xml
+            <customDrawSize>(1.5, 1.5)</customDrawSize>
+            <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
+```
+
+## Resulting general settings
+
+```xml
+<generalSettings>
+    <MaleGenderProbability>0.3</MaleGenderProbability>
+    <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
+    <ImmuneToAge>true</ImmuneToAge>
+    <ForcedRaceTraitEntries>
+        <li>
+            <defname>NaturalMood</defname>
+            <degree>2</degree>
+            <chance>50</chance>
+            <commonalityMale>50</commonalityMale>
+            <commonalityFemale>20</commanilityMale>
+        </li>
+        <li>
+            <defname>Nerves</defname>
+            <degree>2</degree>
+            <chance>50</chance>
+            <commonalityMale>50</commonalityMale>
+        </li>
+        <li>
+            <defname>Beauty</defname>
+            <degree>2</degree>
+            <chance>50</chance>
+        </li>
+        <li>
+            <defname>Gay</defname>
+            <chance>50</chance>
+        </li>
+        <li>
+            <defname>Psychopath</defname>
+        </li>
+    </ForcedRaceTraitEntries>
+    <alienPartGenerator>
+        <aliencrowntypes>
+            <li>Average_Normal</li>
+            <li>Test_letsWriteSomethingElseHere</li>
+        </aliencrowntypes>
+        <alienbodytypes>
+            <li>Hulk</li>
+            <li>Thin</li>
+        </alienbodytypes>
+        <alienskincolorgen Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>RGBA(1.0,1.0,1.0,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.7,0.6,0.6,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.5,0.3,0.0,1)</only>
+                </li>
+            </options>
+        </alienskincolorgen>
+        <alienhaircolorgen Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.51,0.77,0.86,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.70,0.65,0.82,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.61,0.75,0.91,1)</only>
+                </li>
+                <li>
+                    <weight>5</weight>
+                    <only>RGBA(0.79,0.86,0.96,1)</only>
+                </li>
+            </options>
+        </alienhaircolorgen>
+        <customDrawSize>(1.5, 1.5)</customDrawSize>
+        <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
+    </alienPartGenerator>
+</generalSettings>
+```
