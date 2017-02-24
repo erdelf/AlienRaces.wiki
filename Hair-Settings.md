@@ -1,0 +1,37 @@
+#Hair Settings
+
+All of the tags on this page, go in the tag `hairSettings`
+```xml
+        <hairSettings>
+
+        </hairSettings>
+```
+
+First we define if the race even has Hair *(human: true)*
+```xml
+            <HasHair>true</HasHair>
+```
+
+You can also define at which age the hair of your pawns gets grey/gray. *(human: true)*
+```xml
+            <GetsGreyAt>50</GetsGreyAt> 
+```
+
+It is also possible to set custom hairTags. Set the respective tags in your HairDefs.  
+*Note: this will overwrite faction hairTags*
+```xml
+            <hairTags>
+                <li>exampleTagHair</li>
+            </hairTags>
+```
+
+##Resulting HairSettings
+```xml
+        <hairSettings>
+            <HasHair>true</HasHair>
+            <GetsGreyAt>50</GetsGreyAt>
+            <hairTags>
+                <li>exampleTagHair</li>
+            </hairTags>
+        </hairSettings>
+```
