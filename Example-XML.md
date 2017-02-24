@@ -196,7 +196,7 @@ Here are the defs I created through the tutorial
                     <raceList>
                         <li>Human</li>
                     </raceList>
-                    <thought>AteHuman</humanThought>
+                    <thought>AteHuman</Thought>
                     <ingredientThought>AteHumanIngredient<ingredientThought>
                 </li>
             </ateThoughtSpecific>
