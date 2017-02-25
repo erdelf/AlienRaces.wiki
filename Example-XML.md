@@ -174,30 +174,30 @@ Here are the defs I created through the tutorial
                 <li>Pain</li>
             </cannotReceiveThoughts>
             <butcherThoughtGeneral>
-                <thought>ButcheredHumanlikeCorpse</butcherThought>
-                <knowThought>KnowButcheredHumanlikeCorpse</butcherThought>
+                <thought>ButcheredHumanlikeCorpse</thought>
+                <knowThought>KnowButcheredHumanlikeCorpse</knowThought>
             </butcherThoughtGeneral>
             <butcherThoughtSpecific>
                 <li>
                     <raceList>
                         <li>Human</li>
                     </raceList>
-                    <thought>ButcheredHuman</humanThought>
-                    <knowThought>KnowButcheredHuman<knowThought>
+                    <thought>ButcheredHuman</thought>
+                    <knowThought>KnowButcheredHuman</knowThought>
                 </li>
             </butcherThoughtSpecific>
 
             <ateThoughtGeneral>
-                <thought>AteHumanlikeMeatDirect</butcherThought>
-                <knowThought>AteHumanlikeMeatAsIngredient</butcherThought>
+                <thought>AteHumanlikeMeatDirect</thought>
+                <ingredientThought>AteHumanlikeMeatAsIngredient</ingredientThought>
             </ateThoughtGeneral>
             <ateThoughtSpecific>
                 <li>
                     <raceList>
                         <li>Human</li>
                     </raceList>
-                    <thought>AteHuman</Thought>
-                    <ingredientThought>AteHumanIngredient<ingredientThought>
+                    <thought>AteHuman</thought>
+                    <ingredientThought>AteHumanIngredient</ingredientThought>
                 </li>
             </ateThoughtSpecific>
 
@@ -231,7 +231,7 @@ Here are the defs I created through the tutorial
 
             <buildingList>
                 <li>Workbench_Example</li>
-            </buildingsList>
+            </buildingList>
             <onlyBuildRaceRestrictedBuildings>true</onlyBuildRaceRestrictedBuildings>
 
             <recipeList>
@@ -240,7 +240,7 @@ Here are the defs I created through the tutorial
             <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
 
             <plantList>
-                <li>TestRecipe</li>
+                <li>TestPlant</li>
             </plantList>
             <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
 
