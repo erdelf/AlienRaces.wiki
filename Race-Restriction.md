@@ -63,7 +63,7 @@ The definition of restricted buildings is the same as for apparel, weapons and r
 ```xml
             <buildingList>
                 <li>Workbench_Example</li>
-            </buildingsList>
+            </buildingList>
             <onlyBuildRaceRestrictedBuildings>true</onlyBuildRaceRestrictedBuildings>
 ```
 
@@ -97,7 +97,7 @@ Only your race will be able to grow and harvest this plant.
 
     <buildingList>
         <li>Workbench_Example</li>
-    </buildingsList>
+    </buildingList>
     <onlyBuildRaceRestrictedBuildings>true</onlyBuildRaceRestrictedBuildings>
 
     <recipeList>
@@ -106,7 +106,7 @@ Only your race will be able to grow and harvest this plant.
     <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
 
     <plantList>
-        <li>TestRecipe</li>
+        <li>TestPlant</li>
     </plantList>
     <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
 
