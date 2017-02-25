@@ -65,7 +65,7 @@ This is also a good method to set specific thoughts for eating your own race.
                         <li>Human</li>
                     </raceList>
                     <thought>ButcheredHuman</thought>
-                    <knowThought>KnowButcheredHuman<knowThought>
+                    <knowThought>KnowButcheredHuman</knowThought>
                 </li>
             </butcherThoughtSpecific>
             <ateThoughtSpecific>
@@ -74,7 +74,7 @@ This is also a good method to set specific thoughts for eating your own race.
                         <li>Human</li>
                     </raceList>
                     <thought>AteHuman</thought>
-                    <ingredientThought>AteHumanIngredient<ingredientThought>
+                    <ingredientThought>AteHumanIngredient</ingredientThought>
                 </li>
             </ateThoughtSpecific>
 ```
@@ -103,7 +103,7 @@ This is also a good method to set specific thoughts for eating your own race.
                 <li>Human</li>
             </raceList>
             <thought>ButcheredHuman</thought>
-            <knowThought>KnowButcheredHuman<knowThought>
+            <knowThought>KnowButcheredHuman</knowThought>
         </li>
     </butcherThoughtSpecific>
 
@@ -117,7 +117,7 @@ This is also a good method to set specific thoughts for eating your own race.
                 <li>Human</li>
             </raceList>
             <thought>AteHuman</thought>
-            <ingredientThought>AteHumanIngredient<ingredientThought>
+            <ingredientThought>AteHumanIngredient</ingredientThought>
         </li>
     </ateThoughtSpecific>
 </thoughtSettings>
