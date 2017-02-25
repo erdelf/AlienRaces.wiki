@@ -39,8 +39,8 @@ You can set the thought the butcherer get's, as well as the thought everyone els
 In this example, with the default values.
 ```xml
             <butcherThoughtGeneral>
-                <thought>ButcheredHumanlikeCorpse</butcherThought>
-                <knowThought>KnowButcheredHumanlikeCorpse</butcherThought>
+                <thought>ButcheredHumanlikeCorpse</thought>
+                <knowThought>KnowButcheredHumanlikeCorpse</knowThought>
             </butcherThoughtGeneral>
 ```
 
@@ -49,8 +49,8 @@ They are seperated between the thought of eating humanlike meat directly, or as 
 
 ```xml
             <ateThoughtGeneral>
-                <thought>AteHumanlikeMeatDirect</butcherThought>
-                <knowThought>AteHumanlikeMeatAsIngredient</butcherThought>
+                <thought>AteHumanlikeMeatDirect</thought>
+                <ingredientThought>AteHumanlikeMeatAsIngredient</ingredientThought>
             </ateThoughtGeneral>
 ```
 
@@ -64,7 +64,7 @@ This is also a good method to set specific thoughts for eating your own race.
                     <raceList>
                         <li>Human</li>
                     </raceList>
-                    <thought>ButcheredHuman</humanThought>
+                    <thought>ButcheredHuman</thought>
                     <knowThought>KnowButcheredHuman<knowThought>
                 </li>
             </butcherThoughtSpecific>
@@ -73,7 +73,7 @@ This is also a good method to set specific thoughts for eating your own race.
                     <raceList>
                         <li>Human</li>
                     </raceList>
-                    <thought>AteHuman</Thought>
+                    <thought>AteHuman</thought>
                     <ingredientThought>AteHumanIngredient<ingredientThought>
                 </li>
             </ateThoughtSpecific>
@@ -94,29 +94,29 @@ This is also a good method to set specific thoughts for eating your own race.
         <li>Pain</li>
     </cannotReceiveThoughts>
     <butcherThoughtGeneral>
-        <thought>ButcheredHumanlikeCorpse</butcherThought>
-        <knowThought>KnowButcheredHumanlikeCorpse</butcherThought>
+        <thought>ButcheredHumanlikeCorpse</thought>
+        <knowThought>KnowButcheredHumanlikeCorpse</knowThought>
     </butcherThoughtGeneral>
     <butcherThoughtSpecific>
         <li>
             <raceList>
                 <li>Human</li>
             </raceList>
-            <thought>ButcheredHuman</humanThought>
+            <thought>ButcheredHuman</thought>
             <knowThought>KnowButcheredHuman<knowThought>
         </li>
     </butcherThoughtSpecific>
 
     <ateThoughtGeneral>
-        <thought>AteHumanlikeMeatDirect</butcherThought>
-        <knowThought>AteHumanlikeMeatAsIngredient</butcherThought>
+        <thought>AteHumanlikeMeatDirect</thought>
+        <ingredientThought>AteHumanlikeMeatAsIngredient</ingredientThought>
     </ateThoughtGeneral>
     <ateThoughtSpecific>
         <li>
             <raceList>
                 <li>Human</li>
             </raceList>
-            <thought>AteHuman</Thought>
+            <thought>AteHuman</thought>
             <ingredientThought>AteHumanIngredient<ingredientThought>
         </li>
     </ateThoughtSpecific>
