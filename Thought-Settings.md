@@ -30,6 +30,12 @@ It's also possible to define thoughts your race cannot get.
             </cannotReceiveThoughts>
 ```
 
+For the rare cases when a race can't have thoughts at all...
+
+```xml
+            <cannotReceiveThoughtsAtAll>true</cannotReceiveThoughtsAtAll>
+```
+
 ## Specific Settings
 
 
