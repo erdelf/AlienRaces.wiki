@@ -73,7 +73,7 @@ This is also a good method to set specific thoughts for eating your own race.
                     <raceList>
                         <li>Human</li>
                     </raceList>
-                    <thought>AteHuman</thought>
+                    <thought>AteHumanlikeMeatDirect</thought>
                     <ingredientThought>AteHumanIngredient</ingredientThought>
                 </li>
             </ateThoughtSpecific>
