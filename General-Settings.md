@@ -26,6 +26,11 @@ Immunity to age related problems like Carcinoma, bad back, frail etc.
             <ImmuneToAge>true</ImmuneToAge>
 ```
 
+In the rare case your race sleeps upright, you can set this as well.
+
+```xml
+            <CanLayDown>false</CanLayDown>
+```
 
 It is also possible to force traits on the race. Optionally, with a specified chance and gender commonality.  
 *Note: Be aware that the gender commonality fires as a second chance after the normal chance is set. That means a 50% chance and a male commonality of 50% will result in a 25% chance for males to get it.*
@@ -151,6 +156,7 @@ It is also possible to set a `customDrawSize`. This will change the size of the 
     <MaleGenderProbability>0.3</MaleGenderProbability>
     <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
     <ImmuneToAge>true</ImmuneToAge>
+    <CanLayDown>false</CanLayDown>
     <ForcedRaceTraitEntries>
         <li>
             <defname>NaturalMood</defname>
