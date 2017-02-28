@@ -89,6 +89,22 @@ Here are the defs I created through the tutorial
                         </li>
                     </options>
                 </alienskincolorgen>
+            <alienskinsecondcolorgen Class="ColorGenerator_Options">
+                <options>
+                    <li>
+                        <weight>10</weight>
+                        <only>RGBA(1.0,1.0,1.0,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.7,0.6,0.6,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.5,0.3,0.0,1)</only>
+                    </li>
+                </options>
+            </alienskinsecondcolorgen>
                 <alienhaircolorgen Class="ColorGenerator_Options">
                     <options>
                         <li>
