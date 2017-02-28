@@ -114,6 +114,22 @@ To automatically generate a custom skin or hair color, the following options wil
                     </li>
                 </options>
             </alienskincolorgen>
+            <alienskinsecondcolorgen Class="ColorGenerator_Options">
+                <options>
+                    <li>
+                        <weight>10</weight>
+                        <only>RGBA(1.0,1.0,1.0,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.7,0.6,0.6,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.5,0.3,0.0,1)</only>
+                    </li>
+                </options>
+            </alienskinsecondcolorgen>
             <alienhaircolorgen Class="ColorGenerator_Options">
                 <options>
                     <li>
@@ -216,6 +232,22 @@ If your race has a tail and it should only be drawn when the respective bodypart
                 </li>
             </options>
         </alienskincolorgen>
+            <alienskinsecondcolorgen Class="ColorGenerator_Options">
+                <options>
+                    <li>
+                        <weight>10</weight>
+                        <only>RGBA(1.0,1.0,1.0,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.7,0.6,0.6,1)</only>
+                    </li>
+                    <li>
+                        <weight>5</weight>
+                        <only>RGBA(0.5,0.3,0.0,1)</only>
+                    </li>
+                </options>
+            </alienskinsecondcolorgen>
         <alienhaircolorgen Class="ColorGenerator_Options">
             <options>
                 <li>
