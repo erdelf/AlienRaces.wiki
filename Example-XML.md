@@ -111,6 +111,8 @@ Here are the defs I created through the tutorial
                 </alienhaircolorgen>
                 <customDrawSize>(1.5, 1.5)</customDrawSize>
                 <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
+                <TailBodyPart>Tail</TailBodyPart>
+                <UseSkinColorForTail>false</UseSkinColorForTail>
             </alienPartGenerator>
         </generalSettings>
         <graphicPaths>
