@@ -37,6 +37,7 @@ Here are the defs I created through the tutorial
             <MaleGenderProbability>0.3</MaleGenderProbability>
             <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
             <ImmuneToAge>true</ImmuneToAge>
+            <CanLayDown>false</CanLayDown>
             <ForcedRaceTraitEntries>
                 <li>
                     <defname>NaturalMood</defname>
