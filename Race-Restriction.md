@@ -80,6 +80,13 @@ The restricted buildings won't appear in the architect list when the specified r
 ```
 Only your race will be able to grow and harvest this plant.
 
+Another possibility is to let concepts trigger when the player get's a pawn of your race.
+
+```xml
+            <conceptList>
+                <li>TestConcept</li>
+            </conceptList>
+```
 
 ## Result race restriction
 
@@ -109,6 +116,10 @@ Only your race will be able to grow and harvest this plant.
         <li>TestPlant</li>
     </plantList>
     <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
+
+    <conceptList>
+        <li>TestConcept</li>
+    </conceptList>
 
     <researchList>
         <li>
