@@ -267,6 +267,10 @@ Here are the defs I created through the tutorial
                 <li>TestConcept</li>
             </conceptList>
 
+            <workGiverList>
+                <li>TestWorkGiver</li>
+            </workGiverList>
+
             <researchList>
                 <li>
                     <projects>
