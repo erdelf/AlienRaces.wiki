@@ -13,6 +13,7 @@ If you ever thought that the racial diversity in rimworld is... not that diverse
 
 * Custom graphics with weighted skin and hair color selection
 * Changing graphics with lifestages
+* Drawing Tails
 * Integration in the starting pawns (so players can start with them), as well as slaves and refugees
 * Gender distribution
 * Backstories
