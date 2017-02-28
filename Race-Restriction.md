@@ -88,6 +88,14 @@ Another possibility is to let concepts trigger when the player get's a pawn of y
             </conceptList>
 ```
 
+You can also race restrict work givers specifically for your race.
+
+```xml
+            <workGiverList>
+                <li>TestWorkGiver</li>
+            </workGiverList>
+```
+
 ## Result race restriction
 
 ```xml
@@ -120,6 +128,10 @@ Another possibility is to let concepts trigger when the player get's a pawn of y
     <conceptList>
         <li>TestConcept</li>
     </conceptList>
+
+    <workGiverList>
+        <li>TestWorkGiver</li>
+    </workGiverList>
 
     <researchList>
         <li>
