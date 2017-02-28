@@ -149,6 +149,13 @@ It is also possible to set a `customDrawSize`. This will change the size of the 
             <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
 ```
 
+If your race has a tail and it should only be drawn when the respective bodypart is there, you can set the bodypart here. It's also possible to choose here if the tail is supposed to use skin or hair color.
+
+```xml
+            <TailBodyPart>Tail</TailBodyPart>
+            <UseSkinColorForTail>false</UseSkinColorForTail>
+```
+
 ## Resulting general settings
 
 ```xml
@@ -157,6 +164,8 @@ It is also possible to set a `customDrawSize`. This will change the size of the 
     <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
     <ImmuneToAge>true</ImmuneToAge>
     <CanLayDown>false</CanLayDown>
+    <TailBodyPart>Tail</TailBodyPart>
+    <UseSkinColorForTail>false</UseSkinColorForTail>
     <ForcedRaceTraitEntries>
         <li>
             <defname>NaturalMood</defname>
