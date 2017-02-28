@@ -164,8 +164,6 @@ If your race has a tail and it should only be drawn when the respective bodypart
     <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
     <ImmuneToAge>true</ImmuneToAge>
     <CanLayDown>false</CanLayDown>
-    <TailBodyPart>Tail</TailBodyPart>
-    <UseSkinColorForTail>false</UseSkinColorForTail>
     <ForcedRaceTraitEntries>
         <li>
             <defname>NaturalMood</defname>
@@ -240,6 +238,8 @@ If your race has a tail and it should only be drawn when the respective bodypart
         </alienhaircolorgen>
         <customDrawSize>(1.5, 1.5)</customDrawSize>
         <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
+        <TailBodyPart>Tail</TailBodyPart>
+        <UseSkinColorForTail>false</UseSkinColorForTail>
     </alienPartGenerator>
 </generalSettings>
 ```
