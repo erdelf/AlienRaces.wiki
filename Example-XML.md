@@ -247,6 +247,10 @@ Here are the defs I created through the tutorial
             </plantList>
             <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
 
+            <conceptList>
+                <li>TestConcept</li>
+            </conceptList>
+
             <researchList>
                 <li>
                     <projects>
