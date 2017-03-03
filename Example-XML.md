@@ -263,6 +263,27 @@ Here are the defs I created through the tutorial
             </plantList>
             <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
 
+
+            <whiteApparelList>
+                <li>Apparel_TestArmor2</li>
+            </whiteApparelList>
+
+            <whiteWeaponList>
+                <li>Weapon_Test2</li>
+            </whiteWeaponList>
+
+            <whiteRecipeList>
+                <li>TestRecipe2</li>
+            </whiteRecipeList>
+
+            <whitePlantList>
+                <li>TestPlant2</li>
+            </whitePlantList>
+
+            <whiteBuildingList>
+                <li>Workbench_Example2</li>
+            </whiteBuildingList>
+
             <conceptList>
                 <li>TestConcept</li>
             </conceptList>
