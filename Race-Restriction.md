@@ -96,6 +96,33 @@ You can also race restrict work givers specifically for your race.
             </workGiverList>
 ```
 
+##Whitelisting
+
+Since you might want to restrict your race to only restricted things, but not restrict vanilla things, you can also whitelist apparel, weapons, recipes, buildings and plants. That means your race can use them without restricting it to them
+
+```xml
+            <whiteApparelList>
+                <li>Apparel_TestArmor2</li>
+            </whiteApparelList>
+
+            <whiteWeaponList>
+                <li>Weapon_Test2</li>
+            </whiteWeaponList>
+
+            <whiteRecipeList>
+                <li>TestRecipe2</li>
+            </whiteRecipeList>
+
+            <whitePlantList>
+                <li>TestPlant2</li>
+            </whitePlantList>
+
+            <whiteBuildingList>
+                <li>Workbench_Example2</li>
+            </whiteBuildingList>
+```
+
+
 ## Result race restriction
 
 ```xml
@@ -105,25 +132,46 @@ You can also race restrict work givers specifically for your race.
     </apparelList>
     <onlyUseRaceRestrictedApparel>true</onlyUseRaceRestrictedApparel>
 
+    <whiteApparelList>
+     <li>Apparel_TestArmor2</li>
+    </whiteApparelList>
+
     <weaponList>
         <li>Weapon_Test</li>
     </weaponList>
     <onlyUseRaceRestrictedWeapons>true</onlyUseRaceRestrictedWeapons>
+
+    <whiteWeaponList>
+        <li>Weapon_Test2</li>
+    </whiteWeaponList>
 
     <buildingList>
         <li>Workbench_Example</li>
     </buildingList>
     <onlyBuildRaceRestrictedBuildings>true</onlyBuildRaceRestrictedBuildings>
 
+    <whiteBuildingList>
+        <li>Workbench_Example2</li>
+    </whiteBuildingList>
+
     <recipeList>
         <li>TestRecipe</li>
     </recipeList>
     <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
 
+    <whiteRecipeList>
+        <li>TestRecipe2</li>
+    </whiteRecipeList>
+
     <plantList>
         <li>TestPlant</li>
     </plantList>
     <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
+
+    <whitePlantList>
+        <li>TestPlant2</li>
+    </whitePlantList>
+
 
     <conceptList>
         <li>TestConcept</li>
