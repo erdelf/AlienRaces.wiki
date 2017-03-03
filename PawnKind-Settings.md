@@ -65,6 +65,29 @@ Of course you can also insert kindDefs into the starting pawns of the player tha
     </startingColonists>
 ```
 
+You can also set custom chances for wanderers joining the colony. The syntax is the same as for starting colonists.
+
+*Note: Custom factions will get their own race as wanderers unless another race get's rolled.*
+
+```xml
+    <alienwandererkinds>
+        <li>
+            <pawnKindEntries>
+                <li>
+                    <kindDefs>
+                        <li>ExampleAlienKind</li>
+                    </kindDefs>
+                    <chance>10.0</chance>
+                </li>
+            </pawnKindEntries>
+            <factionDefs>
+                <li>PlayerColony</li> 
+            </factionDefs>
+        </li>
+    </alienwandererkinds>
+```
+
+
 
 ##Resulting PawnKindSettings
 
@@ -101,5 +124,20 @@ Of course you can also insert kindDefs into the starting pawns of the player tha
             </factionDefs>
         </li>
     </startingColonists>
+    <alienwandererkinds>
+        <li>
+            <pawnKindEntries>
+                <li>
+                    <kindDefs>
+                        <li>ExampleAlienKind</li>
+                    </kindDefs>
+                    <chance>10.0</chance>
+                </li>
+            </pawnKindEntries>
+            <factionDefs>
+                <li>PlayerColony</li> 
+            </factionDefs>
+        </li>
+    </alienwandererkinds>
 </pawnKindSettings>
 ```
