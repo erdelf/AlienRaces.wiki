@@ -187,6 +187,21 @@ Here are the defs I created through the tutorial
                     </factionDefs>
                 </li>
             </startingColonists>
+            <alienwandererkinds>
+                <li>
+                    <pawnKindEntries>
+                        <li>
+                            <kindDefs>
+                                <li>ExampleAlienKind</li>
+                            </kindDefs>
+                            <chance>10.0</chance>
+                        </li>
+                    </pawnKindEntries>
+                    <factionDefs>
+                        <li>PlayerColony</li> 
+                    </factionDefs>
+                </li>
+            </alienwandererkinds>
         </pawnKindSettings>
         <thoughtSettings>
             <cannotReceiveThoughts>
