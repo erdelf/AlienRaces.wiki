@@ -76,6 +76,21 @@ Here are the defs I created through the tutorial
                     </goodwill>
                 </li>               
             </factionRelations>
+            <chemicalSettings>
+                <li>
+                    <chemical>Smokeleaf</chemical>
+                    <reactions>
+                        <li Class="IngestionOutcomeDoer_GiveHediff">
+                                <hediff>LungFailure</hediff>
+                                <severity>0.75</severity>
+                        </li>
+                    </reactions>
+                </li>
+                <li>
+                    <chemical>Luciferium</chemical>
+                    <ingestible>false</ingestible>
+                </li>
+            </chemicalSettings>
             <alienPartGenerator>
                 <aliencrowntypes>
                     <li>Test_Whatever</li>
