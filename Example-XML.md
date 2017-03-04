@@ -65,6 +65,17 @@ Here are the defs I created through the tutorial
                     <defname>Psychopath</defname>
                 </li>
             </ForcedRaceTraitEntries>
+            <factionRelations>
+                <li>
+                    <factions>
+                       <li>FactionExample</li>
+                    </factions>
+                    <goodwill>
+                       <min>-100</min>
+                       <max>100</max>
+                    </goodwill>
+                </li>               
+            </factionRelations>
             <alienPartGenerator>
                 <aliencrowntypes>
                     <li>Test_Whatever</li>
