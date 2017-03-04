@@ -65,6 +65,22 @@ It is also possible to force traits on the race. Optionally, with a specified ch
             </ForcedRaceTraitEntries>
 ```
 
+A starting goodwill for a faction with your race as basemember can also be set.
+
+```xml
+            <factionRelations>
+                <li>
+                    <factions>
+                       <li>FactionExample</li>
+                    </factions>
+                    <goodwill>
+                       <min>-100</min>
+                       <max>100</max>
+                    </goodwill>
+                </li>               
+            </factionRelations>
+```
+
 ## Alien Part Generator
 The alien part generator solves a few graphic problems for the alien races.
 
@@ -207,6 +223,17 @@ If your race has a tail and it should only be drawn when the respective bodypart
             <defname>Psychopath</defname>
         </li>
     </ForcedRaceTraitEntries>
+    <factionRelations>
+        <li>
+            <factions>
+                <li>FactionExample</li>
+            </factions>
+            <goodwill>
+                <min>-100</min>
+                <max>100</max>
+            </goodwill>
+        </li>               
+    </factionRelations>
     <alienPartGenerator>
         <aliencrowntypes>
             <li>Average_Normal</li>
