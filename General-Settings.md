@@ -81,6 +81,27 @@ A starting goodwill for a faction with your race as basemember can also be set.
             </factionRelations>
 ```
 
+You can also set specific settings regarding the use of chemicals (drugs).  
+Either setting race specific reactions to it or just straight up not making it ingestible.
+
+```xml
+            <chemicalSettings>
+                <li>
+                    <chemical>Smokeleaf</chemical>
+                    <reactions>
+                        <li Class="IngestionOutcomeDoer_GiveHediff">
+                                <hediff>LungFailure</hediff>
+                                <severity>0.75</severity>
+                        </li>
+                    </reactions>
+                </li>
+                <li>
+                    <chemical>Luciferium</chemical>
+                    <ingestible>false</ingestible>
+                </li>
+            </chemicalSettings>
+```
+
 ## Alien Part Generator
 The alien part generator solves a few graphic problems for the alien races.
 
@@ -234,6 +255,21 @@ If your race has a tail and it should only be drawn when the respective bodypart
             </goodwill>
         </li>               
     </factionRelations>
+    <chemicalSettings>
+        <li>
+            <chemical>Smokeleaf</chemical>
+            <reactions>
+                <li Class="IngestionOutcomeDoer_GiveHediff">
+                        <hediff>LungFailure</hediff>
+                        <severity>0.75</severity>
+                </li>
+            </reactions>
+        </li>
+        <li>
+            <chemical>Luciferium</chemical>
+            <ingestible>false</ingestible>
+        </li>
+    </chemicalSettings>
     <alienPartGenerator>
         <aliencrowntypes>
             <li>Average_Normal</li>
