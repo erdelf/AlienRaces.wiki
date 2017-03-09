@@ -4,7 +4,7 @@ All of the tags on this page, go in the tag `relationSettings`
 
 ```xml
         <relationSettings>
-
+             
         </relationSettings>
 ```
 
@@ -28,9 +28,12 @@ It's also possible to rename relations for your race
 ```xml
             <renamer>
                <li>
-
+                  <relation>Parent</relation>
+                  <label>AlienFather</label>
+                  <femaleLabel>AlienMother</femaleLabel>
                </li>
             </renamer>
+```
 
 ## Resulting Relation Settings
 ```xml
@@ -43,5 +46,12 @@ It's also possible to rename relations for your race
             <relationChanceModifierParent>1</relationChanceModifierParent>
             <relationChanceModifierSibling>1</relationChanceModifierSibling>
             <relationChanceModifierSpouse>1</relationChanceModifierSpouse>
+            <renamer>
+               <li>
+                  <relation>Parent</relation>
+                  <label>AlienFather</label>
+                  <femaleLabel>AlienMother</femaleLabel>
+               </li>
+            </renamer>
         </relationSettings>
 ```
