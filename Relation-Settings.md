@@ -23,6 +23,15 @@ There are eight base relations that are calculated with a specific chance on paw
             <relationChanceModifierSpouse>1</relationChanceModifierSpouse>
 ```
 
+It's also possible to rename relations for your race
+
+```xml
+            <renamer>
+               <li>
+
+               </li>
+            </renamer>
+
 ## Resulting Relation Settings
 ```xml
         <relationSettings>
