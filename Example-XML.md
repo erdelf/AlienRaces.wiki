@@ -44,7 +44,7 @@ Here are the defs I created through the tutorial
                     <degree>2</degree>
                     <chance>50</chance>
                     <commonalityMale>50</commonalityMale>
-                    <commonalityFemale>20</commanilityMale>
+                    <commonalityFemale>20</commanilityFemale>
                 </li>
                 <li>
                     <defname>Nerves</defname>
