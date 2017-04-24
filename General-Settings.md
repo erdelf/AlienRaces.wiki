@@ -65,6 +65,15 @@ It is also possible to force traits on the race. Optionally, with a specified ch
             </ForcedRaceTraitEntries>
 ```
 
+To disable traits for your race.
+
+```xml
+            <disallowedTraits>
+               <li>Industriousness</li>
+            </disallowedTraits>
+```
+
+
 A starting goodwill for a faction with your race as basemember can also be set.
 
 ```xml
@@ -244,6 +253,9 @@ If your race has a tail and it should only be drawn when the respective bodypart
             <defname>Psychopath</defname>
         </li>
     </ForcedRaceTraitEntries>
+    <disallowedTraits>
+        <li>Industriousness</li>
+    </disallowedTraits>
     <factionRelations>
         <li>
             <factions>
