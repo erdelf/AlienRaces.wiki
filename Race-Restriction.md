@@ -46,6 +46,10 @@ You can define the lists with apparels, weapons and recipes only your race can u
             <recipeList>
                 <li>TestRecipe</li>
             </recipeList>
+
+            <traitList>
+                <li>Industriousness</li>
+            </traitList>            
 ```
 
 Optionally, you can also restrict your race to only use race restricted apparel, weapons or recipes.
@@ -55,6 +59,7 @@ This will disable use of every thing not on this list.
             <onlyUseRaceRestrictedApparel>true</onlyUseRaceRestrictedApparel>
             <onlyUseRaceRestrictedWeapons>true</onlyUseRaceRestrictedWeapons>
             <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
+            <onlyGetRaceRestrictedTraits>true</onlyGetRaceRestrictedTraits>
 ```
 
 ##Buildings
@@ -120,6 +125,10 @@ Since you might want to restrict your race to only restricted things, but not re
             <whiteBuildingList>
                 <li>Workbench_Example2</li>
             </whiteBuildingList>
+
+            <whiteTraitList>
+                <li>Workbench_Example2</li>
+            </whiteTraitList>
 ```
 
 
