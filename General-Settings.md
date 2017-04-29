@@ -11,9 +11,9 @@ All of the tags on this page, go in the tag `generalSettings`
 ## Basic Settings
 Some basic settings for your race will be set here.
 
-Custom gender distribution in your race (human: 0.5)
+Custom gender distribution in your race (human: 50)
 ```xml
-            <MaleGenderProbability>0.3</MaleGenderProbability>
+            <MaleGenderProbability>30</MaleGenderProbability>
 ```
 
 To set custom backstories in [[Backstories | Backstories]] you need to activate pawn specific backstories
@@ -30,6 +30,14 @@ In the rare case your race sleeps upright, you can set this as well.
 
 ```xml
             <CanLayDown>false</CanLayDown>
+```
+
+If your race has their own beds, you can set them here.
+
+```xml
+            <validBeds>
+		<li>Dummy_Bed</li>
+	    </validBeds>
 ```
 
 It is also possible to force traits on the race. Optionally, with a specified chance and gender commonality.  
