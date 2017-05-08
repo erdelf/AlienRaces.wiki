@@ -206,10 +206,10 @@ To automatically generate a custom skin or hair color, the following options wil
             </alienhaircolorgen>
 ```
 
-Next is `UseGenderedHeads`. This basically just says if males and females should have different paths to heads
+Next is `UseGenderedHeads`. This basically just says if males and females should have different paths to heads. There are two states; `true` or `false`.
 
 ```xml
-            <UseGenderedHeads>(1.5, 1.5)</UseGenderedHeads>
+            <UseGenderedHeads>false</UseGenderedHeads>
 ```
 
 It is also possible to set a `customDrawSize`. This will change the size of the pawn beeing drawn, with (1.0, 1.0) beeing default values. There is also a seperate value for portrait draw size.
