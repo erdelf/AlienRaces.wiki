@@ -1,4 +1,4 @@
-#Graphic Paths
+# Graphic Paths
 
 All of the tags on this page, go in the tag `graphicPaths`
 ```xml
@@ -7,9 +7,9 @@ All of the tags on this page, go in the tag `graphicPaths`
         </graphicPaths>
 ```
 
-##Setting the default
+## Setting the default
 
-The GraphicPath tag is a list which uses the first entry as the default.  
+The `GraphicPath` tag is a list which uses the first entry as the default.  
 In the respective entries you can set the path to the heads, bodies, dessicated bodies and skulls.
 Tails are also a possibility.
 
@@ -27,7 +27,7 @@ Tails are also a possibility.
 With no further settings changed, the game will search for the following files for the bodies: `TestPawn/Base/Naked_ + BodyType + _ + front/side/back`  
 for the heads the path is:  
 `TestPawn/Head/ + gender + crownType + _ + front/side/back`  
-With `Average_Normal` beeing the default crownType.
+With `Average_Normal` beeing the default `crownType`.
 
 ## Setting graphics for lifestages
 Besides the normal graphic settings, it is also possible to assign new graphic paths to seperate lifestages.
@@ -45,7 +45,7 @@ For all listed lifeStages, the listed graphics will be used instead of the defau
             </li>
 ```
 
-##Resulting Graphic Paths
+## Resulting Graphic Paths
 
 ```xml
         <graphicPaths>
