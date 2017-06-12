@@ -1,4 +1,4 @@
-#Relation Settings
+# Relation Settings
 
 All of the tags on this page, go in the tag `relationSettings`
 
@@ -10,7 +10,7 @@ All of the tags on this page, go in the tag `relationSettings`
 
 ## Relation chance modifiers
 
-There are eight base relations that are calculated with a specific chance on pawn generation, here you can modify the chances to your needs. The base chance get's multiplied with the value you use here.
+There are eight base relations that are calculated with a specific chance on pawn generation, here you can modify the chances to your needs. The base chance gets multiplied with the value you use here.
 
 ```xml
             <relationChanceModifierChild>1</relationChanceModifierChild>
