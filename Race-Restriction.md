@@ -1,4 +1,4 @@
-#Race Restriction
+# Race Restriction
 
 All of the tags on this page, go in the tag `raceRestriction`
 
@@ -62,7 +62,7 @@ This will disable use of every thing not on this list.
             <onlyGetRaceRestrictedTraits>true</onlyGetRaceRestrictedTraits>
 ```
 
-##Buildings
+## Buildings
 The definition of restricted buildings is the same as for apparel, weapons and recipes.
 
 ```xml
@@ -75,7 +75,7 @@ The definition of restricted buildings is the same as for apparel, weapons and r
 While the definition is the same, the effect isn't.  
 The restricted buildings won't appear in the architect list when the specified race isn't in your faction and only your race will be able to construct it.
 
-##Plants
+## Plants
 
 ```xml
             <plantList>
@@ -85,7 +85,7 @@ The restricted buildings won't appear in the architect list when the specified r
 ```
 Only your race will be able to grow and harvest this plant.
 
-Another possibility is to let concepts trigger when the player get's a pawn of your race.
+Another possibility is to let concepts trigger when the player gets a pawn of your race.
 
 ```xml
             <conceptList>
@@ -101,7 +101,7 @@ You can also race restrict work givers specifically for your race.
             </workGiverList>
 ```
 
-##Whitelisting
+## Whitelisting
 
 Since you might want to restrict your race to only restricted things, but not restrict vanilla things, you can also whitelist apparel, weapons, recipes, buildings and plants. That means your race can use them without restricting it to them
 
