@@ -1,4 +1,4 @@
-#General Settings
+# General Settings
 
 All of the tags on this page, go in the tag `generalSettings`
 
@@ -11,7 +11,7 @@ All of the tags on this page, go in the tag `generalSettings`
 ## Basic Settings
 Some basic settings for your race will be set here.
 
-Custom gender distribution in your race (human: 50)
+Custom gender distribution in your race (_human: **50**_)
 ```xml
             <MaleGenderProbability>30</MaleGenderProbability>
 ```
@@ -21,7 +21,7 @@ To set custom backstories in [[Backstories | Backstories]] you need to activate 
             <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
 ```
 
-Immunity to age related problems like Carcinoma, bad back, frail etc.
+Immunity to age related problems like Carcinoma, Bad back, Frail etc.
 ```xml
             <ImmuneToAge>true</ImmuneToAge>
 ```
@@ -129,7 +129,7 @@ All tags in this section go into the alien part generator tag, which itself is s
             </alienPartGenerator>
 ```
 
-The first setting in here is the crownTypes for the headpath search (this will be further explained in [[graphic paths | Graphic-Paths]]. It is a list and per default set to only contain `Average_Normal`. It is a great way to add more variants of head shapes.
+The first setting in here is the `crownTypes` for the headpath search (this will be further explained in [[graphic paths | Graphic-Paths]]. It is a list and per default set to only contain `Average_Normal`. It is a great way to add more variants of head shapes.
 
 ```xml
                 <aliencrowntypes>
@@ -138,8 +138,8 @@ The first setting in here is the crownTypes for the headpath search (this will b
                 </aliencrowntypes>
 ```
 
-Then we have the allowed bodyTypes. This is really helpful if you don't want to use all vanilla bodytypes.
-If you enter a list, the bodytypes of your race will be restricted to the listed ones.
+Then we have the allowed `bodyTypes`. This is really helpful if you don't want to use all vanilla bodytypes.
+If you enter a list, the `bodyTypes` of your race will be restricted to the listed ones.
 
 ```xml
             <alienbodytypes>
@@ -212,7 +212,7 @@ Next is `UseGenderedHeads`. This basically just says if males and females should
             <UseGenderedHeads>false</UseGenderedHeads>
 ```
 
-It is also possible to set a `customDrawSize`. This will change the size of the pawn beeing drawn, with (1.0, 1.0) beeing default values. There is also a seperate value for portrait draw size.
+It is also possible to set a `customDrawSize`. This will change the size of the pawn being drawn, **with (1.0, 1.0) being default values**. There is also a separate value for portrait draw size.
 
 ```xml
             <customDrawSize>(1.5, 1.5)</customDrawSize>
