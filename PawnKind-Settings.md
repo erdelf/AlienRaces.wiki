@@ -1,7 +1,7 @@
-#PawnKind Settings
-##Preparation
+# PawnKind Settings
+## Preparation
 
-To assign a race to a PawnKindDef, you just have to assign the race tag.
+To assign a race to a `PawnKindDef`, you just have to assign the race tag.
 
 ```xml
 <PawnKindDef>
@@ -11,9 +11,9 @@ To assign a race to a PawnKindDef, you just have to assign the race tag.
 </PawnKindDef>
 ```
 
-##Injecting PawnKindDefs
+## Injecting PawnKindDefs
 
-The settings regarding PawnKindDefs in the race def go into the `pawnKindSettings` tag
+The settings regarding `PawnKindDefs` in the race def go into the `pawnKindSettings` tag
 
 ```xml
 <pawnKindSettings>
@@ -22,8 +22,8 @@ The settings regarding PawnKindDefs in the race def go into the `pawnKindSetting
 ```
 
 
-To inject the races in any meaningful way outside of general factions, you use the race thingDef again.
-First, we have slave and refugee kind settings. The chance determines how high the probability of choosing one of the kindDefs listed in this entry is.
+To inject the races in any meaningful way outside of general factions, you use the race `thingDef` again.
+First, we have slave and refugee kind settings. The chance determines how high the probability of choosing one of the `kindDefs` listed in this entry is.
 
 ```xml
     <alienslavekinds>
@@ -45,7 +45,7 @@ First, we have slave and refugee kind settings. The chance determines how high t
     </alienrefugeekinds>
 ```
 
-Of course you can also insert kindDefs into the starting pawns of the player that get rolled at the beginning. Similar settings are used here, with the addition of a factionDef that determines for which kind of factiontype your pawn is.
+Of course you can also insert `kindDefs` into the starting pawns of the player that get rolled at the beginning. Similar settings are used here, with the addition of a `factionDef` that determines for which kind of factiontype your pawn is.
 
 ```xml
     <startingColonists>
@@ -89,7 +89,7 @@ You can also set custom chances for wanderers joining the colony. The syntax is 
 
 
 
-##Resulting PawnKindSettings
+## Resulting PawnKindSettings
 
 ```xml
 <pawnKindSettings>
