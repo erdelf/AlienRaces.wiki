@@ -1,4 +1,4 @@
-#Thought Settings
+# Thought Settings
 
 All of the tags on this page, go in the tag `thoughtSettings`
 
@@ -10,7 +10,7 @@ All of the tags on this page, go in the tag `thoughtSettings`
 
 ## General settings
 
-The most basic feature in the thoughtSettings is simply switching out thoughts for your race.  
+The most basic feature in the `thoughtSettings` is simply switching out thoughts for your race.  
 You can define the original and the replacer thought.
 
 ```xml
@@ -39,8 +39,8 @@ For the rare cases when a race can't have thoughts at all...
 ## Specific Settings
 
 
-First, butchering humanlikes, which includes humans, as well as most alienRaces.  
-You can set the thought the butcherer get's, as well as the thought everyone else gets.
+First, butchering humanlikes, which includes humans, as well as most `alienRaces`.  
+You can set the thought the butcherer gets, as well as the thought everyone else gets.
 
 In this example, with the default values.
 ```xml
@@ -51,7 +51,7 @@ In this example, with the default values.
 ```
 
 And here is the setting for eating humanlikes.  
-They are seperated between the thought of eating humanlike meat directly, or as an ingredient in a meal.
+They are separated between the thought of eating humanlike meat directly, or as an ingredient in a meal.
 
 ```xml
             <ateThoughtGeneral>
@@ -87,7 +87,7 @@ This is also a good method to set specific thoughts for eating your own race.
 
 
 
-##Result Thought Settings
+## Result Thought Settings
 ```xml
 <thoughtSettings>
     <replacerList>
