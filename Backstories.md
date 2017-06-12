@@ -1,12 +1,12 @@
-#Backstories
-##Backstory Preparation
+# Backstories
+## Backstory Preparation
 In the race def we need to add a new tag to let the code know to search for new backstories.
 This tag is in the [[general settings | general-settings]].
 ```xml
     <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
 ```
 
-To specify the tags for the backstory the game is searching for, we are creating our first pawnKindDef.
+To specify the tags for the backstory the game is searching for, we are creating our first `pawnKindDef`.
 
 ```xml
 <PawnKindDef>
@@ -17,7 +17,7 @@ To specify the tags for the backstory the game is searching for, we are creating
 </PawnKindDef>
 ```
 
-##Create a backstory
+## Create a backstory
 
 Backstories have their own Def that needs to be created.
 Let's start with the basics
@@ -31,8 +31,8 @@ Let's start with the basics
 </AlienRace.BackstoryDef>
 ```
 
-Now we set the bodyTypes of the Backstory. We can either set a general bodyType or make gender specific ones. I will write both here to show how, but global will overwrite gender specific ones.
-*Note: if the bodyType restriction in the alien part generator is active, it will be of higher priority and overwrite non-included bodyTypes*
+Now we set the `bodyTypes` of the Backstory. We can either set a general `bodyType` or make gender specific ones. I will write both here to show how, but **global will overwrite gender specific ones**.
+*Note: if the bodyType restriction in the alien part generator is active, it will be of higher priority and overwrite non-included `bodyTypes`*
 ```xml
     <bodyTypeGlobal>Hulk</bodyTypeGlobal>
     <bodyTypeMale>Male</bodyTypeMale>
@@ -45,14 +45,14 @@ It also needs an assigned slot to determine if it is a child- or adulthood backs
     <slot>Childhood</slot>
 ```
 
-The spawncategory has to be the same as the one we set in the PawnkindDef
+The spawncategory has to be the same as the one we set in the `PawnkindDef`
 ```xml
     <spawnCategories>
       <li>ExampleAlienBackstory</li>
     </spawnCategories>
 ```
 
-As skillgains are an important part of backstories, you can set them as well.
+As `skillGains` are an important part of backstories, you can set them as well.
 
 ```xml
     <skillGains>
@@ -100,14 +100,14 @@ You can also forbid certain traits.
     </disallowedTraits>
 ```
 
-Disabling of certain workTypes is also possible.
+Disabling of certain `workTypes` is also possible.
 
 ```xml
     <workDisables>
         <li>Artistic</li>
     </workDisables>
 ```
-If you want to disable more than half of them.. you can also just explicitly allow certain workTypes.
+If you want to disable more than half of them.. you can also just explicitly allow certain `workTypes`.
 This will disable every worktype that is not listed in here.
 ```xml
     <workAllows>
@@ -115,7 +115,7 @@ This will disable every worktype that is not listed in here.
     </workAllows>
 ```
 
-##Resulting Backstory XML
+## Resulting Backstory XML
 
 ```xml
 <AlienRace.BackstoryDef>
