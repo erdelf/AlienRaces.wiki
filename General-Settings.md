@@ -206,6 +206,12 @@ To automatically generate a custom skin or hair color, the following options wil
             </alienhaircolorgen>
 ```
 
+Also, just in case hair and skin color aren't supposed to be different but still randomised.
+
+```xml
+             <useSkincolorForHair>true</useSkincolorForHair>
+```
+
 Next is `UseGenderedHeads`. This basically just says if males and females should have different paths to heads. There are two states; `true` or `false`.
 
 ```xml
