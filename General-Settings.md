@@ -11,9 +11,9 @@ All of the tags on this page, go in the tag `generalSettings`
 ## Basic Settings
 Some basic settings for your race will be set here.
 
-Custom gender distribution in your race (_human: **50**_)
+Custom gender distribution in your race (_human: **0.5**_)
 ```xml
-            <MaleGenderProbability>30</MaleGenderProbability>
+            <MaleGenderProbability>0.3</MaleGenderProbability>
 ```
 
 To set custom backstories in [[Backstories | Backstories]] you need to activate pawn specific backstories
