@@ -119,6 +119,12 @@ Either setting race specific reactions to it or just straight up not making it i
             </chemicalSettings>
 ```
 
+Some races might have additional melee attacks that do more damage than the usual human damage. That might be unwanted in a social fight, so you can set the maximum damage for social fights. Default is unlimited.
+
+```xml
+            <maxDamageForSocialfight>6</maxDamageForSocialfight>
+```
+
 ## Alien Part Generator
 The alien part generator solves a few graphic problems for the alien races.
 
