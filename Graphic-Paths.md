@@ -11,7 +11,6 @@ All of the tags on this page, go in the tag `graphicPaths`
 
 The `GraphicPath` tag is a list which uses the first entry as the default.  
 In the respective entries you can set the path to the heads, bodies, dessicated bodies and skulls.
-Tails are also a possibility.
 
 ```xml
             <li>
@@ -19,7 +18,6 @@ Tails are also a possibility.
                 <head>TestPawn/Head/</head>
                 <skeleton>TestPawn/Dessicated/</skeleton>
                 <skull>TestPawn/Skull/</skull>
-                <tail>TestPawn/Tail</tail>
             </li>
 ```
 *Note: leaving these fields blank would cause the pawn to be without head or without body. Not using these fields at all, will use the human default*
@@ -41,7 +39,6 @@ For all listed lifeStages, the listed graphics will be used instead of the defau
                 <head>TestPawn/HeadAdults/</head>
                 <skeleton>TestPawn/Dessicated/</skeleton>
                 <skull>TestPawn/Skull/</skull>
-                <tail>TestPawn/TailAdult</tail>
             </li>
 ```
 
@@ -54,7 +51,6 @@ For all listed lifeStages, the listed graphics will be used instead of the defau
                 <head>TestPawn/Head/</head>
                 <skeleton>TestPawn/Dessicated/</skeleton>
                 <skull>TestPawn/Skull/</skull>
-                <tail>TestPawn/Tail</tail>
             </li>
             <li>
                 <lifeStageDefs>
@@ -64,7 +60,6 @@ For all listed lifeStages, the listed graphics will be used instead of the defau
                 <head>TestPawn/HeadAdults/</head>
                 <skeleton>TestPawn/Dessicated/</skeleton>
                 <skull>TestPawn/Skull/</skull>
-                <tail>TestPawn/TailAdult</tail>
             </li>
         </graphicPaths>
 ```
