@@ -11,3 +11,4 @@
 9 [[Race Restriction | Race-Restriction]]  
 10 [[Example XML | Example-xml]]  
 11 [[Backstories | Backstories]]  
+12 [[PawnBios | PawnBioDef]]  
