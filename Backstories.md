@@ -107,7 +107,7 @@ Disabling of certain `workTypes` is also possible.
         <li>Artistic</li>
     </workDisables>
 ```
-If you want to disable more than half of them.. you can also just explicitly allow certain `workTypes`.
+If you want to disable more than half of them. you can also just explicitly allow certain `workTypes`.
 This will disable every worktype that is not listed in here.
 ```xml
     <workAllows>
@@ -115,58 +115,34 @@ This will disable every worktype that is not listed in here.
     </workAllows>
 ```
 
-## Resulting Backstory XML
+Gender-based commonality for backstories is also possible. (*Default is 100 for both*)
 
 ```xml
-<AlienRace.BackstoryDef>
-    <defName>ExampleBackstorySoldier</defName>
-    <title>Soldier</title>
-    <baseDescription>NAME is a soldier for the Empire</baseDescription>
-    <bodyTypeGlobal>Hulk</bodyTypeGlobal>
-    <bodyTypeMale>Male</bodyTypeMale>
-    <bodyTypeFemale>Female</bodyTypeFemale>
-    <slot>Childhood</slot>
-    <spawnCategories>
-      <li>ExampleAlienBackstory</li>
-    </spawnCategories>
-    <skillGains>
-      <li>
-        <defName>Social</defName>
-        <amount>4</amount>
-      </li>
-    </skillGains>
-    <forcedTraits>
-        <li>
-            <defname>Beauty</defname>
-            <degree>2</degree>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defname>Gay</defname>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defname>Psychopath</defname>
-        </li>
-    </forcedTraits>
-    <disallowedTraits>
-        <li>
-            <defname>SpeedOffset</defname>
-            <degree>2</degree>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defname>Kind</defname>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defname>Bloodlust</defname>
-        </li>
-    </disallowedTraits>
-    <workDisables>
-        <li>Artistic</li>
-    </workDisables>
-</AlienRace.BackstoryDef>
+    <maleCommonality>50</maleCommonality>
+    <femaleCommonality>50</femaleCommonality>
+```
+
+
+To link a childhood story with an appropriate adult one, you can set the link here.
+If you link in an adult story, the backstory won't be selected randomly.
+```xml
+    <linkedBackstory>RandomBackstoryDefname</linkedBackstory>
+```
+
+A backstory can even modify your relation chance. This list of tags is explained in [[Relation-Settings| Relation-Settings]].
+
+```xml
+    <relationSettings>
+       //You know the drill
+    </relationSettings>
+```
+
+A backstory can even apply a hediff to the pawn.
+
+```xml
+    <forcedHediffs>
+      <li>hediffName</li>
+    </forcedHediffs>
 ```
 
 There is no specified limit on the amount of backstories you can inject.
