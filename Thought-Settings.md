@@ -36,6 +36,14 @@ For the rare cases when a race can't have thoughts at all...
             <cannotReceiveThoughtsAtAll>true</cannotReceiveThoughtsAtAll>
 ```
 
+In case you want a whitelist for thoughts...
+
+```xml
+            <canStillReceiveThoughts>
+                <li>Pain</li>
+            </canStillReceiveThoughts>
+```
+
 ## Specific Settings
 
 
@@ -83,48 +91,4 @@ This is also a good method to set specific thoughts for eating your own race.
                     <ingredientThought>AteHumanIngredient</ingredientThought>
                 </li>
             </ateThoughtSpecific>
-```
-
-
-
-## Result Thought Settings
-```xml
-<thoughtSettings>
-    <replacerList>
-        <li>
-            <original>AttendedParty</original>
-            <replacer>AlienAttendedParty</replacer> 
-        </li>
-    </replacerList>
-    <cannotReceiveThoughts>
-        <li>Pain</li>
-    </cannotReceiveThoughts>
-    <butcherThoughtGeneral>
-        <thought>ButcheredHumanlikeCorpse</thought>
-        <knowThought>KnowButcheredHumanlikeCorpse</knowThought>
-    </butcherThoughtGeneral>
-    <butcherThoughtSpecific>
-        <li>
-            <raceList>
-                <li>Human</li>
-            </raceList>
-            <thought>ButcheredHuman</thought>
-            <knowThought>KnowButcheredHuman</knowThought>
-        </li>
-    </butcherThoughtSpecific>
-
-    <ateThoughtGeneral>
-        <thought>AteHumanlikeMeatDirect</thought>
-        <ingredientThought>AteHumanlikeMeatAsIngredient</ingredientThought>
-    </ateThoughtGeneral>
-    <ateThoughtSpecific>
-        <li>
-            <raceList>
-                <li>Human</li>
-            </raceList>
-            <thought>AteHuman</thought>
-            <ingredientThought>AteHumanIngredient</ingredientThought>
-        </li>
-    </ateThoughtSpecific>
-</thoughtSettings>
 ```
