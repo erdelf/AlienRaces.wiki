@@ -254,3 +254,121 @@ It is also possible to set a `customDrawSize`. This will change the size of the 
             <customDrawSize>(1.5, 1.5)</customDrawSize>
             <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
 ```
+
+### BodyAddons
+
+You can also add body addons to your race.
+You may be familiar with the old tail drawer; this is basically an extension of that.
+It draws additional bodyparts on the body of your race.
+
+Features of that include texture variants, alternate textures based on hediffs (like installed bodyparts), various offsets and hiding when the linked bodypart is missing.
+
+```xml
+            <bodyAddons>
+                <li>
+                </li>
+            </bodyAddons>
+```
+
+First we set the path of the image
+
+```xml
+                <path>Things/Tails/Tail</path>
+```
+
+Now, it searches for the tail at that specific path
+
+`Things/Tails/Tail`
+
+If you want to add more texture variants, simply add a number to your textures name.
+
+`Things/Tails/Tail1`
+`Things/Tails/Tail2`
+`etc.`
+
+Let's link a bodypart to it so it can be hidden if that bodypart gets lost.
+
+```xml
+                <bodyPart>Tail</bodyPart>
+```
+
+Now we determine if the bodypart is in front or behind the body.
+
+```xml
+                <inFrontOfBody>false</inFrontOfBody>
+```
+
+We can also angle the bodypart
+
+```xml
+                <angle>20</angle>
+```
+
+You can also determine if the bodypart uses hair or skin color.
+```xml
+                <UseSkinColor>true</UseSkinColor>
+```
+
+In the case where you have multiple variants and you want multiple bodyparts to have the same variant selection, you can link your variantindex with the previous bodypart in the list.
+
+```xml
+                <linkVariantIndexWithPrevious>true</linkVariantIndexWithPrevious>
+```
+
+In the case you want the body addon to change graphics based on hediffs, you can do that as well.
+You can use the hediffname as tag name.
+Variants here work independently of the original, so you don't have to keep the same number of variants.
+
+```xml
+                <hediffGraphics>
+                    <BionicTail>Things/Tails/TailXBionic</BionicTail>
+                    <BionicSuperTail>Things/Tails/TailXBionicSuper</BionicSuperTail>
+                </hediffGraphics>
+```
+
+Now.. drawing additional parts on the body of course needs a few offsets to determine where you want it.
+Sadly, a lot changes between different body- and crowntypes.
+
+So, the offsets are based on pawn rotation, bodytype and crowntype.
+It's important to note that bodytype and crowntype offsets are added onto each other.
+
+```xml
+                <offsets>
+                    <front>
+                        <bodyTypes>
+                            <Male>(0.42,-0.22)</Male>
+                            <Female>(0.42,-0.22)</Female>
+                            <Fat>(0.42,-0.22)</Fat>
+                            <Thin>(0.42,-0.22)</Thin>
+                        </bodyTypes>
+                        <crownTypes>
+                            <Normal_Average>(0.42,-0.22)</Normal_Average>
+                        </crownTypes>
+                    </front>
+                    <back>
+                        <bodyTypes>
+                            <Male>(0,-0.55)</Male>
+                            <Female>(0,-0.55)</Female>
+                            <Fat>(0,-0.55)</Fat>
+                            <Thin>(0,-0.55)</Thin>
+                        </bodyTypes>
+                        <crownTypes>
+                            <Normal_Average>(0.55,-0.55)</Normal_Average>
+                        </crownTypes>
+                    </back>
+                    <side>
+                        <bodyTypes>
+                            <Male>(-0.42,-0.22)</Male>
+                            <Female>(-0.42,-0.22)</Female>
+                            <Fat>(-0.42,-0.22)</Fat>
+                            <Thin>(-0.42,-0.22)</Thin>
+                        </bodyTypes>
+                        <crownTypes>
+                            <Normal_Average>(-0.42, 0.22)</Normal_Average>
+                        </crownTypes>
+                    </side>
+                </offsets>
+```
+
+This is just all one bodyaddon, you can basically add as many as you want.
+Some use cases for example are tails, ears or tentacles.
