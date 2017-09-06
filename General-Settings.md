@@ -255,6 +255,12 @@ It is also possible to set a `customDrawSize`. This will change the size of the 
             <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
 ```
 
+In case the race also has a custom head body part, you can specify it here.
+
+```xml
+            <headBodyPartDef>AlienHead</headBodyPartDef>
+```
+
 ### BodyAddons
 
 You can also add body addons to your race.
