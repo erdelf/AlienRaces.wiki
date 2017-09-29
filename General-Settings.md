@@ -130,6 +130,19 @@ In the case that you want to enable human pawn bios for your race.
            <allowHumanBios>true</allowHumanBios>
 ```
 
+If it doesn't make sense for your race to be a target for xenophobia (or xenophilia), you can disable it here.
+```xml
+           <ImmuneToXenophobia>true</ImmuneToXenophobia>
+```
+
+If your race happens to be genetically close to another race.. or just doesn't consider it so different after all, you can disable your race hating on specific other races here
+```xml
+           <notXenophobistTowards>
+              <li>OtherAlien</li>
+              <li>AnotherAlien</li>
+           </notXenophobistTowards>
+```
+
 ## Alien Part Generator
 The alien part generator solves a few graphic problems for the alien races.
 
