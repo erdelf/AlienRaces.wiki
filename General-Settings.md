@@ -389,5 +389,23 @@ It's important to note that bodytype and crowntype offsets are added onto each o
                 </offsets>
 ```
 
+It is also possible for bodyaddons to only appear when a certain backstory is there.
+The value is the identifier, which is the defname for custom backstories.
+
+```
+                <backstoryRequirement>Backstory001</backstoryRequirement>
+```
+
+You can also make it hidden under specific clothing, based on tags or bodypartgroups.
+
+```
+                <hiddenUnderApparelTag>
+                      <li>HideThisShit</li>
+                </hiddenUnderApparelTag>
+                <hiddenUnderApparelFor>
+                      <li>FullHead</li>
+                </hiddenUnderApparelFor>
+```
+
 This is just all one bodyaddon, you can basically add as many as you want.
 Some use cases for example are tails, ears or tentacles.
