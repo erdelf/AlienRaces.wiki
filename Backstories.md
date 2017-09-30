@@ -145,4 +145,18 @@ A backstory can even apply a hediff to the pawn.
     </forcedHediffs>
 ```
 
+If age is important for your backstory, you can limit the allowed age of the pawn.
+
+```xml
+    <bioAgeRange>
+        <min>15</min>
+        <max>70</max>
+    </bioAgeRange>
+    <chronoAgeRange>
+        <min>15</min>
+        <max>70</max>
+    </chronoAgeRange>
+```
+
+
 There is no specified limit on the amount of backstories you can inject.
