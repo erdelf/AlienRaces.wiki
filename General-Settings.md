@@ -345,6 +345,16 @@ Variants here work independently of the original, so you don't have to keep the 
                 </hediffGraphics>
 ```
 
+You can also do the same for backstory dependant graphics.
+
+
+```xml
+                <backstoryGraphics>
+                    <YouthSoldier>Things/Tails/TailXYouthSoldier</YouthSoldier>
+                    <Winerunner>Things/Tails/TailXWinerunner</Winerunner>
+                </backstoryGraphics>
+```
+
 Now.. drawing additional parts on the body of course needs a few offsets to determine where you want it.
 Sadly, a lot changes between different body- and crowntypes.
 
@@ -392,13 +402,13 @@ It's important to note that bodytype and crowntype offsets are added onto each o
 It is also possible for bodyaddons to only appear when a certain backstory is there.
 The value is the identifier, which is the defname for custom backstories.
 
-```
+```xml
                 <backstoryRequirement>Backstory001</backstoryRequirement>
 ```
 
 You can also make it hidden under specific clothing, based on tags or bodypartgroups.
 
-```
+```xml
                 <hiddenUnderApparelTag>
                       <li>HideThisShit</li>
                 </hiddenUnderApparelTag>
