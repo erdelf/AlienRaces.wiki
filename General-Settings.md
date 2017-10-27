@@ -172,10 +172,11 @@ If you enter a list, the `bodyTypes` of your race will be restricted to the list
             </alienbodytypes>
 ```
 
-Next is `UseGenderedHeads`. This basically just says if males and females should have different paths to heads. There are two states; `true` or `false`.
+Next is `useGenderedHeads` and `useGenderedBodies`. This basically just says if males and females should have different paths to heads or bodies. There are two states; `true` or `false`. _(Default beeing true and false respectively)_
 
 ```xml
-            <UseGenderedHeads>false</UseGenderedHeads>
+            <useGenderedHeads>false</useGenderedHeads>
+            <useGenderedBodies>true</useGenderedBodies>
 ```
 
 To automatically generate a custom skin or hair color, the following options will generate a weighted list for the game to choose from.
