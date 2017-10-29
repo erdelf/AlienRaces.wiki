@@ -143,6 +143,12 @@ If your race happens to be genetically close to another race.. or just doesn't c
            </notXenophobistTowards>
 ```
 
+If your race wants to import the human recipes, set `humanRecipeImport` to true. 
+It does a basic check if there are any valid bodyparts in the body of your race before it imports.
+```xml
+           <humanRecipeImport>true</humanRecipeImport>
+```
+
 ## Alien Part Generator
 The alien part generator solves a few graphic problems for the alien races.
 
