@@ -23,6 +23,7 @@ To start creating a new alien race we need to first copy the BasePawn Abstract f
         <li>ITab_Pawn_Guest</li>
         <li>ITab_Pawn_Prisoner</li>
         <li>ITab_Pawn_Social</li>
+        <li>ITab_Pawn_Combat</li>
     </inspectorTabs>
     <comps>
         <li>
