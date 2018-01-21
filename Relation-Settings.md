@@ -15,9 +15,11 @@ There are eight base relations that are calculated with a specific chance on paw
 ```xml
             <relationChanceModifierLover>1</relationChanceModifierLover>
             <relationChanceModifierExLover>1</relationChanceModifierExLover>
+
             <relationChanceModifierFiance>1</relationChanceModifierFiance>
             <relationChanceModifierSpouse>1</relationChanceModifierSpouse>
             <relationChanceModifierExSpouse>1</relationChanceModifierExSpouse>
+
             <relationChanceModifierParent>1</relationChanceModifierParent>
             <relationChanceModifierChild>1</relationChanceModifierChild>
             <relationChanceModifierSibling>1</relationChanceModifierSibling>
@@ -39,14 +41,17 @@ It's also possible to rename relations for your race
 ## Resulting Relation Settings
 ```xml
         <relationSettings>
-            <relationChanceModifierChild>1</relationChanceModifierChild>
-            <relationChanceModifierExLover>1</relationChanceModifierExLover>
-            <relationChanceModifierExSpouse>1</relationChanceModifierExSpouse>
-            <relationChanceModifierFiance>1</relationChanceModifierFiance>
             <relationChanceModifierLover>1</relationChanceModifierLover>
-            <relationChanceModifierParent>1</relationChanceModifierParent>
-            <relationChanceModifierSibling>1</relationChanceModifierSibling>
+            <relationChanceModifierExLover>1</relationChanceModifierExLover>
+
+            <relationChanceModifierFiance>1</relationChanceModifierFiance>
             <relationChanceModifierSpouse>1</relationChanceModifierSpouse>
+            <relationChanceModifierExSpouse>1</relationChanceModifierExSpouse>
+
+            <relationChanceModifierParent>1</relationChanceModifierParent>
+            <relationChanceModifierChild>1</relationChanceModifierChild>
+            <relationChanceModifierSibling>1</relationChanceModifierSibling>
+
             <renamer>
                <li>
                   <relation>Parent</relation>
