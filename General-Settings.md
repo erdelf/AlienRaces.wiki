@@ -406,6 +406,30 @@ It's important to note that bodytype and crowntype offsets are added onto each o
                 </offsets>
 ```
 
+On a note to offsets it is also to note that on the colonist bar in the portraits offsets are a bit different than in the normal game, so you can set the offsets seperately in this section as well.
+Following is a snippet from above with slightly changed portrait offsets added.
+
+```xml
+                        <bodyTypes>
+                            <Male>(0.42,-0.22)</Male>
+                            <Female>(0.42,-0.22)</Female>
+                            <Fat>(0.42,-0.22)</Fat>
+                            <Thin>(0.42,-0.22)</Thin>
+                        </bodyTypes>
+                        <portraitBodyTypes>
+                            <Male>(0.43,-0.21)</Male>
+                            <Female>(0.52,-0.12)</Female>
+                            <Fat>(0.902,-0.42)</Fat>
+                            <Thin>(0.22,-0.12)</Thin>
+                        </portraitBodyTypes>
+                        <crownTypes>
+                            <Normal_Average>(0.42,-0.22)</Normal_Average>
+                        </crownTypes>
+                        <portraitCrownTypes>
+                            <Normal_Average>(0.5,-0.2)</Normal_Average>
+                        </portraitCrownTypes>
+```
+
 It is also possible for bodyaddons to only appear when a certain backstory is there.
 The value is the identifier, which is the defname for custom backstories.
 
