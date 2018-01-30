@@ -326,6 +326,12 @@ Now we determine if the bodypart is in front or behind the body.
                 <inFrontOfBody>false</inFrontOfBody>
 ```
 
+For more precise aligning, use the layerOffset
+
+```xml
+                <layerOffset>0.02</layerOffset>
+```
+
 We can also angle the bodypart
 
 ```xml
