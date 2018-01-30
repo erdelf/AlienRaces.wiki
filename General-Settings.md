@@ -268,11 +268,13 @@ Also, just in case hair and skin color aren't supposed to be different but still
              <useSkincolorForHair>true</useSkincolorForHair>
 ```
 
-It is also possible to set a `customDrawSize`. This will change the size of the pawn being drawn, **with (1.0, 1.0) being default values**. There is also a separate value for portrait draw size.
+It is also possible to set a `customDrawSize`. This will change the size of the pawn being drawn, **with (1.0, 1.0) being default values**. There is also a separate value for portrait draw size. You can also set the head sizes if you want different ones for the heads.
 
 ```xml
             <customDrawSize>(1.5, 1.5)</customDrawSize>
+            <customHeadDrawSize>(1.25, 1.25)</customHeadDrawSize>
             <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
+            <customPortraitHeadDrawSize>(0.7, 0.7)</customPortraitHeadDrawSize>
 ```
 
 In case the race also has a custom head body part, you can specify it here.
