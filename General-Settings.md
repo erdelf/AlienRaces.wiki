@@ -277,6 +277,13 @@ It is also possible to set a `customDrawSize`. This will change the size of the 
             <customPortraitHeadDrawSize>(0.7, 0.7)</customPortraitHeadDrawSize>
 ```
 
+With custom drawsizes there is also sometimes the problem of misaligned heads.
+
+```xml
+            <headOffset>(0.25, 0.15)</headOffset>
+```
+
+
 In case the race also has a custom head body part, you can specify it here.
 
 ```xml
