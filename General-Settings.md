@@ -345,6 +345,11 @@ We can also angle the bodypart
                 <angle>20</angle>
 ```
 
+If your bodyaddon is in the lower body section, you probably want to hide it while in bed.
+````xml
+                <drawnInBed>false</drawnInBed>
+```
+
 You can also determine if the bodypart uses hair or skin color.
 ```xml
                 <UseSkinColor>true</UseSkinColor>
