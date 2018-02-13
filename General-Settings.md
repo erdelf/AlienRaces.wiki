@@ -346,7 +346,7 @@ We can also angle the bodypart
 ```
 
 If your bodyaddon is in the lower body section, you probably want to hide it while in bed.
-````xml
+```xml
                 <drawnInBed>false</drawnInBed>
 ```
 
