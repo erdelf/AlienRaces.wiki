@@ -13,23 +13,23 @@ Some basic settings for your race will be set here.
 
 Custom gender distribution in your race (_human: **0.5**_)
 ```xml
-            <MaleGenderProbability>0.3</MaleGenderProbability>
+            <maleGenderProbability>0.3</maleGenderProbability>
 ```
 
 To set custom backstories in [[Backstories | Backstories]] you need to activate pawn specific backstories
 ```xml
-            <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
+            <pawnsSpecificBackstories>true</pawnsSpecificBackstories>
 ```
 
 Immunity to age related problems like Carcinoma, Bad back, Frail etc.
 ```xml
-            <ImmuneToAge>true</ImmuneToAge>
+            <immuneToAge>true</immuneToAge>
 ```
 
 In the rare case your race sleeps upright, you can set this as well.
 
 ```xml
-            <CanLayDown>false</CanLayDown>
+            <canLayDown>false</canLayDown>
 ```
 
 If your race has their own beds, you can set them here.
