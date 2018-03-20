@@ -30,7 +30,7 @@ Let's start with the basics
     <baseDescription>NAME is a soldier for the Empire</baseDescription>
 </AlienRace.BackstoryDef>
 ```
-Here are some keywords that will be changed with their true value, if you
+Here are some keywords that will be changed with their true value, if you insert them in the backstory description field.
 `NAME` : Pawn.shortLabel
 `HE` : he / she
 `HIS` : his / her
