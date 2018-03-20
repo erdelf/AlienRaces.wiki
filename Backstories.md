@@ -30,6 +30,11 @@ Let's start with the basics
     <baseDescription>NAME is a soldier for the Empire</baseDescription>
 </AlienRace.BackstoryDef>
 ```
+Here are some keywords that will be changed with their true value, if you
+`NAME` : Pawn.shortLabel
+`HE` : he / she
+`HIS` : his / her
+`ALIENRACE` : AlienRace.ThingDef_AlienRace.label
 
 Now we set the `bodyTypes` of the Backstory. We can either set a general `bodyType` or make gender specific ones. I will write both here to show how, but **global will overwrite gender specific ones**.
 *Note: if the bodyType restriction in the alien part generator is active, it will be of higher priority and overwrite non-included `bodyTypes`*
