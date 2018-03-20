@@ -144,7 +144,13 @@ A backstory can even apply a hediff to the pawn.
       <li>hediffName</li>
     </forcedHediffs>
 ```
+or force the pawn to spawn with things in his inventory.
 
+```xml
+    <forcedItems>
+      <li>Gun_Revolver</li>
+    </forcedItems>
+```
 If age is important for your backstory, you can limit the allowed age of the pawn.
 
 ```xml
