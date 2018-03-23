@@ -4,7 +4,7 @@ This here is the place for info that doesn't fit anywhere else.
 
 ## General
 
-* Using `ALIENRACE` in any text that RimWorld uses keywords in, like `HE`, `HIS` etc, will replace it with a capitalized label of your race.
+* Using `ALIENRACE` in any text that RimWorld uses keywords in, like `HE`, `HIS`, `HIM` will replace it with a capitalized label of your race.
 
 ## DefExtension
 
