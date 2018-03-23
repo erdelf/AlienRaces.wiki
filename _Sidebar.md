@@ -9,6 +9,5 @@
 7 [[Thought Settings | Thought-Settings]]  
 8 [[Relation Settings | Relation-Settings]]  
 9 [[Race Restriction | Race-Restriction]]  
-10 [[Example XML | Example-xml]]  
-11 [[Backstories | Backstories]]  
-12 [[PawnBios | PawnBioDef]]  
+10 [[Backstories | Backstories]]  
+11 [[PawnBios | PawnBioDef]]  
