@@ -2,14 +2,14 @@
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1204079337) Androids by ChJees - A constructable race of humanlike robots.
 
 ![forsaken steam preview](https://steamuserimages-a.akamaihd.net/ugc/895518708534785227/2C43152EA4ED1FF69D8577B85D2CC8B39A86C5BB/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C268%3A151&composite-to=*,*%7C268%3A151&background-color=black)
-* Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1215253121)Forsakens by A Moist Storm - A mysterious and ancient race. I don't know man, I just think they look cool
+* Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1215253121) Forsakens by A Moist Storm - A mysterious and ancient race. I don't know man, I just think they look cool
 
 ![LighterThanFast steam preview](https://steamuserimages-a.akamaihd.net/ugc/936060100852567957/0A053F62B13C70D39C82E4B158478EA0DBDCAC86/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C268%3A151&composite-to=*,*%7C268%3A151&background-color=black)
-* Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304)Lighter than Fast by Gouda quiche - FTL meets RimWorld!
+* Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304) Lighter than Fast by Gouda quiche - FTL meets RimWorld!
 
 ![logan steam big image](https://steamuserimages-a.akamaihd.net/ugc/847095279424237162/F580571129A4402FB9AEF6758F4DA1ADED33FDA1/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C637%3A358&composite-to=*,*%7C637%3A358&background-color=black)
-* Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1120946454)Logann Race by Xen - Wolverine/Humanoids with extraordinary healing abilities.
+* Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1120946454) Logann Race by Xen - Wolverine/Humanoids with extraordinary healing abilities.
 
 ![orrasan](https://lh3.googleusercontent.com/TMpRIVIyd7X8Bd71xCJY7RyxYz1cJB_VZN4pBFMXl2q2Nq8ksh_3DWHtB3THnQl-_OL14CI=s162)
-* Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1180673498)Orassans by DianaWinters - Powerful space cats.
+* Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1180673498) Orassans by DianaWinters - Powerful space cats.
  
