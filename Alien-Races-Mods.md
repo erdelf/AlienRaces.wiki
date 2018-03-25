@@ -42,7 +42,7 @@ Unique hyper-evolved xenohumans
 
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1338611415)
 
-Crystals from Faster Than Light, and their lockdown ability
+Crystals and their lockdown ability, from Faster Than Light.
 
 ***
 ## Forsakens
