@@ -55,3 +55,15 @@ Powerful space cats.
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1325209801) 
 
 You've let those cute and cuddly Squishables into your home and they bring such joy into your life... if only you can share that joy with denizens of a rimworld. Well, with this mod you can!
+
+
+***
+
+## <InsertModName>
+### <InsertAuthor>
+
+![androids steam preview ](<InsertPreviewUrl>)
+
+* Ludeon / [Steam](<InsertSteamUrl>)
+
+<InsertDescription>
