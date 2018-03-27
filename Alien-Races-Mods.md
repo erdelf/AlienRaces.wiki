@@ -9,19 +9,19 @@
 
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1204079337)
 
-A constructable race of humanlike robots.
+> A constructable race of humanlike robots.
 
 
 ***
 
-## Apes, RimWorld of the apes
+## Apes - RimWorld of the apes
 ### WalkingProblem
 
 ![apes steam preview ](https://steamuserimages-a.akamaihd.net/ugc/938306620961358232/9A797ECDD4A6694A832AEF842A364AE03B721862/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C268%3A151&composite-to=*,*%7C268%3A151&background-color=black)
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1198933031)
 
-Have you always wanted to play as Caesar, leading your colony of Apes to a better life?
+> Have you always wanted to play as Caesar, leading your colony of Apes to a better life?
 
 ***
 
@@ -33,8 +33,8 @@ Have you always wanted to play as Caesar, leading your colony of Apes to a bette
 
 * [Ludeon](https://ludeon.com/forums/index.php?topic=31076.0) / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=881864390) 
 
-Humanoid-sized bees. 
-A17 only. 
+> Humanoid-sized bees. 
+> A17 only. 
 
 ***
 
@@ -45,7 +45,7 @@ A17 only.
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=959780399)
 
-Argonians (in their native tongue of Jel they call themselves the Saxhleel, or People of the Root) are the reptilian natives of Black Marsh, a vast swampland province in southeastern Tamriel.
+> Argonians (in their native tongue of Jel they call themselves the Saxhleel, or People of the Root) are the reptilian natives of Black Marsh, a vast swampland province in southeastern Tamriel.
 
 ***
 
@@ -57,7 +57,7 @@ Argonians (in their native tongue of Jel they call themselves the Saxhleel, or P
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1180114594)
 
-The Callistan Dominion was once a strongly unified militaristic species that spanned and subjugated several star Systems.
+> The Callistan Dominion was once a strongly unified militaristic species that spanned and subjugated several star Systems.
 
 
 
@@ -70,18 +70,18 @@ The Callistan Dominion was once a strongly unified militaristic species that spa
 
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=972897322)
 
-Unique hyper-evolved xenohumans
+> Unique hyper-evolved xenohumans
 
 ***
 
-## Crystals
+## Crystals - Lighter than fast
 ### Gouda quiche
 
 ![Crystalssteam preview ](https://camo.githubusercontent.com/05365f5624c9ffeadb5e8ebe774f331f803e502e/68747470733a2f2f737465616d75736572696d616765732d612e616b616d616968642e6e65742f7567632f3933363036303130303834383434343336362f414338303841414233363941373832334444383645464646443330354145323634454544313944412f3f696e746572706f6c6174696f6e3d6c616e637a6f732d6e6f6e65266f75747075742d666f726d61743d6a706567266f75747075742d7175616c6974793d3935266669743d696e7369646525374332363825334131353126636f6d706f736974652d746f3d2a2c2a253743323638253341313531266261636b67726f756e642d636f6c6f723d626c61636b)
 
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1338611415)
 
-Crystals and their lockdown ability, from Faster Than Light.
+> Crystals and their lockdown ability, from Faster Than Light. Their crystals heart only beats for you.
 
 ***
 
@@ -92,7 +92,7 @@ Crystals and their lockdown ability, from Faster Than Light.
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=882126182)
 
-The Elder Things, escaping the Shoggoth rebellion, took to sailing through space to escape their own creations. Now they populate the rim.
+> The Elder Things, escaping the Shoggoth rebellion, took to sailing through space to escape their own creations. Now they populate the rim.
 
 ***
 ## Forsakens
@@ -103,7 +103,7 @@ The Elder Things, escaping the Shoggoth rebellion, took to sailing through space
 
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1215253121) 
 
-A mysterious and ancient race with a certain style.
+> A mysterious and ancient race with a certain style.
 
 ***
 ## Lighter Than Fast
@@ -113,7 +113,7 @@ A mysterious and ancient race with a certain style.
 
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1240656304)
 
-Faster Than Light meets RimWorld!
+> Faster Than Light meets RimWorld! Engis, Mantis, Rockmen, Slugs, Zoltans.
 
 ***
 
@@ -124,7 +124,7 @@ Faster Than Light meets RimWorld!
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1294507772)
 
-The mantodean are sentient beings that scientists classify within the insectoid family, closely related to Megaspiders.
+> The mantodean are sentient beings that scientists classify within the insectoid family, closely related to Megaspiders.
 
 ***
 
@@ -136,7 +136,7 @@ The mantodean are sentient beings that scientists classify within the insectoid 
 
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1180673498)
 
-Powerful space cats. 
+> Powerful space cats. 
 
 ***
 
@@ -147,7 +147,7 @@ Powerful space cats.
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=940371232)
 
-The Racc are a raccoon humanoid species obsessed with intelligence and espionage.
+> The Racc are a raccoon humanoid species obsessed with intelligence and espionage.
 
 ***
 
@@ -158,7 +158,7 @@ The Racc are a raccoon humanoid species obsessed with intelligence and espionage
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=1325209801) 
 
-You've let those cute and cuddly Squishables into your home and they bring such joy into your life... if only you can share that joy with denizens of a rimworld. Well, with this mod you can!
+> You've let those cute and cuddly Squishables into your home and they bring such joy into your life... if only you can share that joy with denizens of a rimworld. Well, with this mod you can!
 
 ***
 
@@ -169,7 +169,7 @@ You've let those cute and cuddly Squishables into your home and they bring such 
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=947861311)
 
-The Fenii and Frijjid are Vulpine races nased on Fennec (Vulpes/Fennecus Zerpa) and arctic (Vulpes Lagopus) foxes respectively.
+> The Fenii and Frijjid are Vulpine races nased on Fennec (Vulpes/Fennecus Zerpa) and arctic (Vulpes Lagopus) foxes respectively.
 
 ***
 
@@ -180,7 +180,7 @@ The Fenii and Frijjid are Vulpine races nased on Fennec (Vulpes/Fennecus Zerpa) 
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=918312251)
 
-INSERTdescription
+> INSERTdescription
 
 ***
 
@@ -191,7 +191,7 @@ INSERTdescription
 
 * Ludeon / [Steam](http://steamcommunity.com/sharedfiles/filedetails/?id=915345933)
 
-INSERTdescription
+> INSERTdescription
 
 ***
 template
@@ -202,4 +202,4 @@ template
 
 * Ludeon / [Steam](INSERTsteamUrl)
 
-INSERTdescription
+> INSERTdescription
