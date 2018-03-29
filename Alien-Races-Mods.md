@@ -132,7 +132,7 @@
 ### _DianaWinters_
 
 
-![orrasan](https://lh3.googleusercontent.com/TMpRIVIyd7X8Bd71xCJY7RyxYz1cJB_VZN4pBFMXl2q2Nq8ksh_3DWHtB3THnQl-_OL14CI=s162)
+![orrasan](https://steamuserimages-a.akamaihd.net/ugc/858359690451781013/B9382898BFEEA1274A4599CCBB2AA5D25F980505/?interpolation=lanczos-none&output-format=jpeg&output-quality=95&fit=inside%7C637%3A358&composite-to=*,*%7C637%3A358&background-color=black)
 
 * Ludeon / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1180673498)
 
