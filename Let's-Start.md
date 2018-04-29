@@ -12,8 +12,8 @@ To start creating a new alien race we first need to create a new `AlienRace.Thin
     <description>This alien is really special.. because it is used as an example</description>
 </AlienRace.ThingDef_AlienRace>
 ```
-*Note: I won't include the parent part in the following xml*
 *From the parameters of the default ThingDef the statBases and especially the raceProperties will be of interest to you.*
+*Note: I won't include the parent part in the following xml*
 
 A real important part, is that all following settings regarding aliens, will be written in the `alienRace` tag.
 In there the settings are placed in seperate categories, which will be explained seperately in the following pages.
