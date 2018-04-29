@@ -4,7 +4,6 @@
 ### Let's start
 
 To start creating a new alien race we first need to create a new `AlienRace.ThingDef_AlienRace` and set the BasePawn as the parent.  
-*Note: I won't include the parent part in the following xml*
 
 ```xml
 <AlienRace.ThingDef_AlienRace ParentName="BasePawn">
@@ -13,6 +12,7 @@ To start creating a new alien race we first need to create a new `AlienRace.Thin
     <description>This alien is really special.. because it is used as an example</description>
 </AlienRace.ThingDef_AlienRace>
 ```
+*Note: I won't include the parent part in the following xml*
 *From the parameters of the default ThingDef the statBases and especially the raceProperties will be of interest to you.*
 
 A real important part, is that all following settings regarding aliens, will be written in the `alienRace` tag.
