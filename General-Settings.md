@@ -64,7 +64,7 @@ It is also possible to force traits on the race. Optionally, with a specified ch
 *Note: Be aware that the gender commonality fires as a second chance after the normal chance is set. That means a 50% chance and a male commonality of 50% will result in a 25% chance for males to get it.*
 
 ```xml
-            <ForcedRaceTraitEntries>
+            <forcedRaceTraitEntries>
                 <li>
                     <defname>NaturalMood</defname>
                     <degree>2</degree>
@@ -90,7 +90,7 @@ It is also possible to force traits on the race. Optionally, with a specified ch
                 <li>
                     <defname>Psychopath</defname>
                 </li>
-            </ForcedRaceTraitEntries>
+            </forcedRaceTraitEntries>
 ```
 
 To disable traits for your race.
