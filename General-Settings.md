@@ -352,7 +352,7 @@ If your bodyaddon is in the lower body section, you probably want to hide it whi
 
 You can also determine if the bodypart uses hair or skin color.
 ```xml
-                <UseSkinColor>true</UseSkinColor>
+                <useSkinColor>true</useSkinColor>
 ```
 
 In the case where you have multiple variants and you want multiple bodyparts to have the same variant selection, you can link your variantindex with the previous bodypart in the list.
