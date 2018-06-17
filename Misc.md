@@ -22,3 +22,15 @@ All these settings are also available in the generalSettings of alien race, but 
    </li>
 </modExtensions>
 ```
+
+## Custom Lifestages
+
+Alien race allows you to have different bodies at different lifestages.
+Instead of a normal life stage, you specify the class to the frameworks one, and reference a body
+```xml
+        <li Class="AlienRace.LifeStageAgeAlien">
+          <def>AlienAdult</def>
+          <minAge>30</minAge>
+          <body>AdultAlienBody</body>
+        </li>
+```
