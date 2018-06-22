@@ -148,7 +148,7 @@ or force the pawn to spawn with things in his inventory.
 
 ```xml
     <forcedItems>
-      <li>Gun_Revolver</li>
+      <Luciferium>7~25</Luciferium>
     </forcedItems>
 ```
 If age is important for your backstory, you can limit the allowed age of the pawn.
