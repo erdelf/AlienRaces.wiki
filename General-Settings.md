@@ -16,9 +16,9 @@ Custom gender distribution in your race (_human: **0.5**_)
             <maleGenderProbability>0.3</maleGenderProbability>
 ```
 
-To set custom backstories in [[Backstories | Backstories]] you need to activate pawn specific backstories
+To limit backstory category selection to the ones defined in the pawnkinddef
 ```xml
-            <pawnsSpecificBackstories>true</pawnsSpecificBackstories>
+            <useOnlyPawnkindBackstories>true</useOnlyPawnkindBackstories>
 ```
 
 Immunity to age related problems like Carcinoma, Bad back, Frail etc.
