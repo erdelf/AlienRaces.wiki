@@ -10,5 +10,5 @@
 8 [[Race Restriction | Race-Restriction]]  
 9 [[Backstories | Backstories]]  
 10 [[PawnBios | PawnBioDef]]  
-11 [[PawnKind Settings | PawnKind-Settings]]  
+11 [[Race Settings| Race-Settings]]  
 12 [[Misc | Misc]]
