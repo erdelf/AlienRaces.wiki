@@ -390,7 +390,7 @@ It's important to note that bodytype and crowntype offsets are added onto each o
 
 ```xml
                 <offsets>
-                    <front>
+                    <south>
                         <bodyTypes>
                             <Male>(0.42,-0.22)</Male>
                             <Female>(0.42,-0.22)</Female>
@@ -400,8 +400,8 @@ It's important to note that bodytype and crowntype offsets are added onto each o
                         <crownTypes>
                             <Normal_Average>(0.42,-0.22)</Normal_Average>
                         </crownTypes>
-                    </front>
-                    <back>
+                    </south>
+                    <front>
                         <bodyTypes>
                             <Male>(0,-0.55)</Male>
                             <Female>(0,-0.55)</Female>
@@ -411,8 +411,8 @@ It's important to note that bodytype and crowntype offsets are added onto each o
                         <crownTypes>
                             <Normal_Average>(0.55,-0.55)</Normal_Average>
                         </crownTypes>
-                    </back>
-                    <side>
+                    </front>
+                    <east>
                         <bodyTypes>
                             <Male>(-0.42,-0.22)</Male>
                             <Female>(-0.42,-0.22)</Female>
@@ -422,7 +422,7 @@ It's important to note that bodytype and crowntype offsets are added onto each o
                         <crownTypes>
                             <Normal_Average>(-0.42, 0.22)</Normal_Average>
                         </crownTypes>
-                    </side>
+                    </east>
                 </offsets>
 ```
 
