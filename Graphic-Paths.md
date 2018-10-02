@@ -24,7 +24,7 @@ In the respective entries you can set the path to the heads, bodies, dessicated 
 
 With no further settings changed, the game will search for the following files for the bodies: `TestPawn/Base/Naked_ + BodyType + _ + front/side/back`  
 for the heads the path is:  
-`TestPawn/Head/ + gender + crownType + _ + front/side/back`  
+`TestPawn/Head/ + gender + crownType + _ + south/east/north/west`  
 With `Average_Normal` beeing the default `crownType`.
 
 ## Setting graphics for lifestages
