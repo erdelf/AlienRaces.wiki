@@ -105,6 +105,15 @@
 
 > A mysterious and ancient race with a certain style.
 
+## Lanius- Lighter than fast
+### Gouda quiche
+
+![Crystalssteam preview ](![](https://steamuserimages-a.akamaihd.net/ugc/959723025959268236/A1D4E3BCFED66985CCEDD57510353FF42BD862B4/))
+
+* [Ludeon](https://ludeon.com/forums/index.php?topic=37908.0) / [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=1543164737)
+
+> Their biological composition somehow drains oxygen from the rooms they occupy, making them potentially deadly adversaries.
+
 ***
 ## Lighter Than Fast
 ### Gouda quiche
