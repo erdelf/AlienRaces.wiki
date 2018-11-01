@@ -1,10 +1,5 @@
 # Backstories
 ## Backstory Preparation
-In the race def we need to add a new tag to let the code know to search for new backstories.
-This tag is in the [[general settings | general-settings]].
-```xml
-    <PawnsSpecificBackstories>true</PawnsSpecificBackstories>
-```
 
 To specify the tags for the backstory the game is searching for, we are creating our first `pawnKindDef`.
 
