@@ -401,7 +401,7 @@ It's important to note that bodytype and crowntype offsets are added onto each o
                             <Normal_Average>(0.42,-0.22)</Normal_Average>
                         </crownTypes>
                     </south>
-                    <front>
+                    <north>
                         <bodyTypes>
                             <Male>(0,-0.55)</Male>
                             <Female>(0,-0.55)</Female>
@@ -411,7 +411,7 @@ It's important to note that bodytype and crowntype offsets are added onto each o
                         <crownTypes>
                             <Normal_Average>(0.55,-0.55)</Normal_Average>
                         </crownTypes>
-                    </front>
+                    </north>
                     <east>
                         <bodyTypes>
                             <Male>(-0.42,-0.22)</Male>
