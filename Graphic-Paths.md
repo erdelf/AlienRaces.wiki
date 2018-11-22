@@ -22,7 +22,7 @@ In the respective entries you can set the path to the heads, bodies, dessicated 
 ```
 *Note: leaving these fields blank would cause the pawn to be without head or without body. Not using these fields at all, will use the human default*
 
-With no further settings changed, the game will search for the following files for the bodies: `TestPawn/Base/Naked_ + BodyType + _ + front/side/back`  
+With no further settings changed, the game will search for the following files for the bodies: `TestPawn/Base/Naked_ + BodyType + _ + south/east/north/west`  
 for the heads the path is:  
 `TestPawn/Head/ + gender + crownType + _ + south/east/north/west`  
 With `Average_Normal` beeing the default `crownType`.
