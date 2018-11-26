@@ -70,7 +70,7 @@ It is also possible to force traits on the race. Optionally, with a specified ch
                     <degree>2</degree>
                     <chance>50</chance>
                     <commonalityMale>50</commonalityMale>
-                    <commonalityFemale>20</commanilityMale>
+                    <commonalityFemale>20</commanilityFemale>
                 </li>
                 <li>
                     <defname>Nerves</defname>
