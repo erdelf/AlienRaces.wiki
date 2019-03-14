@@ -8,7 +8,9 @@ To specify the tags for the backstory the game is searching for, we are creating
     <defName>ExampleAlienKind</defName>
     <label>Example Alien</label>
     <race>ExampleAlien</race>
-    <backstoryCategory>ExampleAlienBackstory</backstoryCategory>
+    <backstoryCategories>
+        <li>ExampleAlienBackstory</li>
+    </backstoryCategories>
 </PawnKindDef>
 ```
 
