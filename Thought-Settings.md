@@ -44,6 +44,15 @@ In case you want a whitelist for thoughts...
             </canStillReceiveThoughts>
 ```
 
+You might want some thoughts to be reserved for your race alone.
+
+```xml
+            <restrictedThoughts>
+                <li>AlienPain</li>
+            </restrictedThoughts>
+```
+
+
 ## Specific Settings
 
 
