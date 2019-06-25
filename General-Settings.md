@@ -327,7 +327,7 @@ Let's link a bodypart to it so it can be hidden if that bodypart gets lost.
                 <bodyPart>Tail</bodyPart>
 ```
 
-Now we determine if the bodypart is in front or behind the body.
+Now we determine if the bodyaddon is in front or behind the body (for north any layering info is mirrored).
 
 ```xml
                 <inFrontOfBody>false</inFrontOfBody>
@@ -426,7 +426,7 @@ It's important to note that bodytype and crowntype offsets are added onto each o
                 </offsets>
 ```
 
-On a note to offsets it is also to note that on the colonist bar in the portraits offsets are a bit different than in the normal game, so you can set the offsets seperately in this section as well.
+It is also to note that on the colonist bar in the portraits offsets are a bit different than in the normal game, so you can set the offsets separately in this section as well.
 Following is a snippet from above with slightly changed portrait offsets added.
 
 ```xml
@@ -451,10 +451,16 @@ Following is a snippet from above with slightly changed portrait offsets added.
 ```
 
 It is also possible for bodyaddons to only appear when a certain backstory is there.
-The value is the identifier, which is the defname for custom backstories.
+The value is the identifier, which is the defName for custom backstories.
 
 ```xml
                 <backstoryRequirement>Backstory001</backstoryRequirement>
+```
+
+It is also possible to change the default shaderType for these bodyaddons (_default: **Cutout**_). Please note that if a mask is found, the framework will automatically use CutoutComplex, as it is the only one with mask support.
+
+```xml
+                <shaderType>Transparent</shaderType>
 ```
 
 You can also make it hidden under specific clothing, based on tags or bodypartgroups.
