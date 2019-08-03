@@ -25,6 +25,10 @@ It is also possible to set custom `hairTags`. Set the respective tags in your `H
             </hairTags>
 ```
 
+```
+            <shader>Cutout</shader>
+```
+
 ## Resulting HairSettings
 ```xml
         <hairSettings>
