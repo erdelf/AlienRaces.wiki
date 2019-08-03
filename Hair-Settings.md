@@ -25,7 +25,7 @@ It is also possible to set custom `hairTags`. Set the respective tags in your `H
             </hairTags>
 ```
 
-```
+```xml
             <shader>Cutout</shader>
 ```
 
