@@ -290,6 +290,50 @@ In case the race also has a custom head body part, you can specify it here.
             <headBodyPartDef>AlienHead</headBodyPartDef>
 ```
 
+For consistent coloring in the following bodyaddons, a channel system was introduced.
+You can declare the channels here and use them in the coloring for the bodyaddons.
+The colorgenerators are only evaluated once per pawn, so they will be consistent across all bodyaddons of the pawn.
+There are 3 predefined channels:
+
+| Channel       | Value         |
+| ------------- |:-------------:|
+| base          | no recoloring |
+| skin          | skin color    |
+| hair          | hair color    |
+
+
+```xml
+<colorChannels>
+    <li>
+        <name>channelOne</channel>
+        <first Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>RGBA(0.000, 1.000, 0.000, 1.000)</only>
+                </li>
+                <li>
+                    <weight>10</weight>
+                    <only>RGBA(0.000, 0.500, 1.000, 1.000)</only>
+                </li>
+                <li>
+                    <weight>10</weight>
+                    <only>RGBA(0.000, 0.000, 1.000, 1.000)</only>
+                </li>
+            </options>
+        </first>
+        <second Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>RGBA(0.500, 1.000, 0.000, 1.000)</only>
+                </li>
+            </options>
+        </second>
+    </li>
+</colorChannels>
+```
+
 ### BodyAddons
 
 You can also add body addons to your race.
@@ -350,9 +394,11 @@ If your bodyaddon is in the lower body section, you probably want to hide it whi
                 <drawnInBed>false</drawnInBed>
 ```
 
-You can also determine if the bodypart uses hair or skin color.
+For coloring, you can use the previously declared color channels.
+Again `base` (no coloration), `skin` and `hair` are automatically created.
+
 ```xml
-                <useSkinColor>true</useSkinColor>
+                <colorChannel>true</colorChannel>
 ```
 
 In the case where you have multiple variants and you want multiple bodyparts to have the same variant selection, you can link your variantindex with the previous bodypart in the list.
