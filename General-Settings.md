@@ -398,7 +398,7 @@ For coloring, you can use the previously declared color channels.
 Again `base` (no coloration), `skin` and `hair` are automatically created.
 
 ```xml
-                <colorChannel>true</colorChannel>
+                <colorChannel>channelOne</colorChannel>
 ```
 
 In the case where you have multiple variants and you want multiple bodyparts to have the same variant selection, you can link your variantindex with the previous bodypart in the list.
