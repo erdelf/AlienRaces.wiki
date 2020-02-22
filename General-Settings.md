@@ -16,11 +16,6 @@ Custom gender distribution in your race (_human: **0.5**_)
             <maleGenderProbability>0.3</maleGenderProbability>
 ```
 
-To limit backstory category selection to the ones defined in the pawnkinddef
-```xml
-            <useOnlyPawnkindBackstories>true</useOnlyPawnkindBackstories>
-```
-
 Immunity to age related problems like Carcinoma, Bad back, Frail etc.
 ```xml
             <immuneToAge>true</immuneToAge>
