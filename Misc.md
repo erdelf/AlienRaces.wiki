@@ -16,7 +16,6 @@ All these settings are also available in the generalSettings of alien race, but 
 ```xml
 <modExtensions>
    <li Class="AlienRace.Info">
-       <usePawnKindBackstories>false</usePawnKindBackstories>
        <allowHumanBios>true</allowHumanBios>
        <maleGenderProbability>0.5</maleGenderProbability>
    </li>
