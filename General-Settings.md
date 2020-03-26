@@ -300,7 +300,7 @@ There are 3 predefined channels:
 ```xml
 <colorChannels>
     <li>
-        <name>channelOne</channel>
+        <name>channelOne</name>
         <first Class="ColorGenerator_Options">
             <options>
                 <li>
