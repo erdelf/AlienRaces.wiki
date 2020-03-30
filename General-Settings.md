@@ -182,6 +182,8 @@ Next is `useGenderedHeads` and `useGenderedBodies`. This basically just says if 
 
 To automatically generate a custom skin or hair color, the following options will generate a weighted list for the game to choose from.
 
+The color system works on a 0.0 to 1.0 scale, RGB meaning Red, Green, Blue, and A meaning Alpha, or Opacity. This makes Red (1.000, 0.000, 0.000, 1). This can be exchanged for a 0-255 scale, meaning the color blue would be (0,0,255,255). Remember this, as it's a common problem.
+
 ```xml
             <alienskincolorgen Class="ColorGenerator_Options">
                 <options>
