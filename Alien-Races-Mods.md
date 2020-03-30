@@ -205,6 +205,16 @@
 
 > INSERTdescription
 
+
+## ()()Cribby's Kilinus()()
+### Cribby
+
+![INSERTModName steam preview ](INSERTpreviewUrl)
+
+* Ludeon / [Steam](INSERTsteamUrl)
+
+> INSERTdescription
+
 ***
 template
 ## INSERTmodName
