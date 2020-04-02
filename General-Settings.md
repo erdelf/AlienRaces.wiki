@@ -378,6 +378,12 @@ Now we determine if the bodyaddon is in front or behind the body (for north any 
                 <inFrontOfBody>false</inFrontOfBody>
 ```
 
+If you want the addon to not mirror (so north has the part in front).
+
+```xml
+                <layerInvert>false</layerInvert>
+```
+
 For more precise aligning, use the layerOffset
 
 ```xml
