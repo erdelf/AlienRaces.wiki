@@ -17,7 +17,7 @@ All these settings are also available in the generalSettings of alien race, but 
 <modExtensions>
    <li Class="AlienRace.Info">
        <allowHumanBios>true</allowHumanBios>
-       <maleGenderProbability>0.5</maleGenderProbability>
+       <maleGenderProbability>50</maleGenderProbability>
    </li>
 </modExtensions>
 ```
