@@ -377,6 +377,10 @@ Let's link a bodypart to it so it can be hidden if that bodypart gets lost.
 ```xml
                 <bodyPart>Tail</bodyPart>
 ```
+Notice that you can use a bodyPart custom label to identify it. It's helpful for bodyparts that appear twice or more in the body definition.
+```xml
+                <bodyPart>right eye</bodyPart>
+```
 
 Now we determine if the bodyaddon is in front or behind the body (for north any layering info is mirrored).
 
