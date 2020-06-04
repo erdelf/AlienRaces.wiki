@@ -306,9 +306,6 @@ There are 3 predefined channels:
 | skin          | skin color    |
 | hair          | hair color    |
 
-
-_Note!!! This needs two channels at the minimum, hence the **channels** part._
-
 ```xml
 <colorChannels>
     <li>
