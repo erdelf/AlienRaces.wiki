@@ -432,6 +432,21 @@ Variants here work independently of the original, so you don't have to keep the 
                 </hediffGraphics>
 ```
 
+Alternatively, you can have differents graphics depending on an hediff severity.
+```xml
+                <hediffGraphics>
+                    <Frostbite>
+                        <path>Things/Tails/TailMinorFrostBite</path>
+                        <severity>
+                           <a0.8>Things/Tails/TailExtremeFrostBite</a0.8>
+                           <a0.5>Things/Tails/TailMajorFrostBite</a0.5>
+                           <a0.2>Things/Tails/TailMinorFrostBite</a0.2>
+                        </severity>
+                    </Frostbite>
+                </hediffGraphics>
+```
+Notice severities are listed in a decreasing order and their tags begin with an 'a'. It's mandatory for the hediff graphics to apply properly.
+
 You can also do the same for backstory dependant graphics.
 
 
