@@ -61,29 +61,29 @@ It is also possible to force traits on the race. Optionally, with a specified ch
 ```xml
             <forcedRaceTraitEntries>
                 <li>
-                    <defname>NaturalMood</defname>
+                    <defName>NaturalMood</defName>
                     <degree>2</degree>
                     <chance>50</chance>
                     <commonalityMale>50</commonalityMale>
                     <commonalityFemale>20</commonalityFemale>
                 </li>
                 <li>
-                    <defname>Nerves</defname>
+                    <defName>Nerves</defName>
                     <degree>2</degree>
                     <chance>50</chance>
                     <commonalityMale>50</commonalityMale>
                 </li>
                 <li>
-                    <defname>Beauty</defname>
+                    <defName>Beauty</defName>
                     <degree>2</degree>
                     <chance>50</chance>
                 </li>
                 <li>
-                    <defname>Gay</defname>
+                    <defName>Gay</defName>
                     <chance>50</chance>
                 </li>
                 <li>
-                    <defname>Psychopath</defname>
+                    <defName>Psychopath</defName>
                 </li>
             </forcedRaceTraitEntries>
 ```
@@ -93,16 +93,16 @@ To disable traits for your race, you basically use the same syntax.
 ```xml
             <disallowedTraits>
                 <li>
-                    <defname>Beauty</defname>
+                    <defName>Beauty</defName>
                     <degree>2</degree>
                     <chance>50</chance>
                 </li>
                 <li>
-                    <defname>Gay</defname>
+                    <defName>Gay</defName>
                     <chance>50</chance>
                 </li>
                 <li>
-                    <defname>Psychopath</defname>
+                    <defName>Psychopath</defName>
                 </li>
             </disallowedTraits>
 ```
