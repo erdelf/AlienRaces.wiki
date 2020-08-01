@@ -186,93 +186,6 @@ Next is `useGenderedHeads` and `useGenderedBodies`. This basically just says if 
             <useGenderedBodies>true</useGenderedBodies>
 ```
 
-To automatically generate a custom skin or hair color, the following options will generate a weighted list for the game to choose from.
-
-The color system works on a 0.0 to 1.0 scale, in RGBA.
-
- RGB means Red, Green, Blue, and A means Alpha, or Opacity. This makes Red (1.000, 0.000, 0.000, 1). This can be exchanged for a 0-255 scale, meaning the color blue would be (0,0,255,255). Remember this, as it's a common problem.
-
-```xml
-            <alienskincolorgen Class="ColorGenerator_Options">
-                <options>
-                    <li>
-                        <weight>10</weight>
-                        <only>RGBA(1.0,1.0,1.0,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.7,0.6,0.6,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.5,0.3,0.0,1)</only>
-                    </li>
-                </options>
-            </alienskincolorgen>
-            <alienskinsecondcolorgen Class="ColorGenerator_Options">
-                <options>
-                    <li>
-                        <weight>10</weight>
-                        <only>RGBA(1.0,1.0,1.0,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.7,0.6,0.6,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.5,0.3,0.0,1)</only>
-                    </li>
-                </options>
-            </alienskinsecondcolorgen>
-            <alienhaircolorgen Class="ColorGenerator_Options">
-                <options>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.51,0.77,0.86,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.70,0.65,0.82,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.61,0.75,0.91,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.79,0.86,0.96,1)</only>
-                    </li>
-                </options>
-            </alienhaircolorgen>
-            <alienhairsecondcolorgen Class="ColorGenerator_Options">
-                <options>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.51,0.77,0.86,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.70,0.65,0.82,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.61,0.75,0.91,1)</only>
-                    </li>
-                    <li>
-                        <weight>5</weight>
-                        <only>RGBA(0.79,0.86,0.96,1)</only>
-                    </li>
-                </options>
-            </alienhairsecondcolorgen>
-```
-
-Also, just in case hair and skin color aren't supposed to be different but still randomised.
-
-```xml
-             <useSkincolorForHair>true</useSkincolorForHair>
-```
-
 It is also possible to set a `customDrawSize`. This will change the size of the pawn being drawn, **with (1.0, 1.0) being default values**. There is also a separate value for portrait draw size. You can also set the head sizes if you want different ones for the heads.
 
 ```xml
@@ -295,10 +208,10 @@ In case the race also has a custom head body part, you can specify it here.
             <headBodyPartDef>AlienHead</headBodyPartDef>
 ```
 
-For consistent coloring in the following bodyaddons, a channel system was introduced.
-You can declare the channels here and use them in the coloring for the bodyaddons.
-The colorgenerators are only evaluated once per pawn, so they will be consistent across all bodyaddons of the pawn.
-There are 3 predefined channels:
+For consistent coloring on the pawn, a channel system was introduced.
+You can declare the channels here and they will be used for hair and skin, and you can use them in the coloring for the bodyaddons.
+The colorgenerators are only evaluated once per pawn, so they will be consistent across the pawn.
+The following 3 channels are predefined but can be overriden, just use the same name in your xml like in the example:
 
 | Channel       | Value         |
 | ------------- |:-------------:|
@@ -306,10 +219,15 @@ There are 3 predefined channels:
 | skin          | skin color    |
 | hair          | hair color    |
 
+The color system works on a 0.0 to 1.0 scale, in RGBA.
+
+RGB means Red, Green, Blue, and A means Alpha, or Opacity. This makes Red (1.000, 0.000, 0.000, 1). This can be exchanged for a 0-255 scale, meaning the color blue would be (0,0,255,255). Remember this, as it's a common problem.
+
+
 ```xml
 <colorChannels>
     <li>
-        <name>channelOne</name>
+        <name>skin</name>
         <first Class="ColorGenerator_Options">
             <options>
                 <li>
@@ -325,6 +243,27 @@ There are 3 predefined channels:
                     <only>RGBA(0.000, 0.000, 1.000, 1.000)</only>
                 </li>
             </options>
+        </first>
+        <second Class="ColorGenerator_Options">
+            <options>
+                <li>
+                    <weight>10</weight>
+                    <only>RGBA(0.500, 1.000, 0.000, 1.000)</only>
+                </li>
+            </options>
+        </second>
+    </li>
+</colorChannels>
+```
+
+You can also refer to a different channel while declaring a new one, for example if you wanted to have the hair channel have the same first color as the second skin channel color, you would declare it like this.
+
+```xml
+<colorChannels>
+    <li>
+        <name>hair</name>
+        <first Class="AlienRace.ColorGenerator_CustomAlienChannel">
+            <colorChannel>skin_2</colorChannel>
         </first>
         <second Class="ColorGenerator_Options">
             <options>
@@ -412,7 +351,7 @@ For coloring, you can use the previously declared color channels.
 Again `base` (no coloration), `skin` and `hair` are automatically created.
 
 ```xml
-                <colorChannel>channelOne</colorChannel>
+                <colorChannel>skin</colorChannel>
 ```
 
 In the case where you have multiple variants and you want multiple bodyparts to have the same variant selection, you can link your variantindex with the previous bodypart in the list.
