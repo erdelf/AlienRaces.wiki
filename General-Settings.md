@@ -88,11 +88,22 @@ It is also possible to force traits on the race. Optionally, with a specified ch
             </forcedRaceTraitEntries>
 ```
 
-To disable traits for your race.
+To disable traits for your race, you basically use the same syntax.
 
 ```xml
             <disallowedTraits>
-               <li>Industriousness</li>
+                <li>
+                    <defname>Beauty</defname>
+                    <degree>2</degree>
+                    <chance>50</chance>
+                </li>
+                <li>
+                    <defname>Gay</defname>
+                    <chance>50</chance>
+                </li>
+                <li>
+                    <defname>Psychopath</defname>
+                </li>
             </disallowedTraits>
 ```
 
