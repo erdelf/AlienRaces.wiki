@@ -107,6 +107,13 @@ To disable traits for your race, you basically use the same syntax.
             </disallowedTraits>
 ```
 
+You can also set the amount of additional traits the race is supposed to get.
+
+```xml
+            <additionalTraits>1~5</additionalTraits>
+```
+
+
 
 A starting goodwill for a faction with your race as basemember can also be set.
 
