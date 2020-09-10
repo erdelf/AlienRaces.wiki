@@ -18,7 +18,7 @@ To start creating a new alien race we first need to create a new `AlienRace.Thin
 *Note: I won't include the parent part in the following xml*
 
 A real important part, is that all following settings regarding aliens, will be written in the `alienRace` tag.
-In there the settings are placed in seperate categories, which will be explained seperately in the following pages.
+In there the settings are placed in separate categories, which will be explained separately in the following pages.
 ```xml
 <AlienRace.ThingDef_AlienRace ParentName="HumanRace">
     <defName>ExampleAlien</defName>
@@ -34,9 +34,6 @@ In there the settings are placed in seperate categories, which will be explained
         <hairSettings>
 
         </hairSettings>
-        <pawnKindSettings>
-
-        </pawnKindSettings>
         <thoughtSettings>
 
         </thoughtSettings>
