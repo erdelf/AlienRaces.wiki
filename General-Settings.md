@@ -360,6 +360,14 @@ We can also angle the bodypart
                 <angle>20</angle>
 ```
 
+You can also specify custom drawsizes for your addons.
+For horizontal rotations, those are by default switched.
+
+```xml
+                <drawSize>(1.25,0.8)</drawSize>
+                <drawRotated>false</drawRotated>
+```
+
 If your bodyaddon is in the lower body section, you probably want to hide it while in bed.
 ```xml
                 <drawnInBed>false</drawnInBed>
