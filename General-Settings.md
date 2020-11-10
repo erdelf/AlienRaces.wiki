@@ -365,6 +365,7 @@ For horizontal rotations, those are by default switched.
 
 ```xml
                 <drawSize>(1.25,0.8)</drawSize>
+                <drawSizePortrait>(1.25,0.8)</drawSizePortrait>
                 <drawRotated>false</drawRotated>
 ```
 
