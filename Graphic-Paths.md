@@ -30,6 +30,8 @@ With `Average_Normal` beeing the default `crownType`.
 ## Setting graphics for lifestages
 Besides the normal graphic settings, it is also possible to assign new graphic paths to seperate lifestages.
 For all listed lifeStages, the listed graphics will be used instead of the default ones.
+
+There are also a variety of custom graphic settings you can set that would only count for the set life stages.
 ```xml
             <li>
                 <lifeStageDefs>
@@ -39,6 +41,19 @@ For all listed lifeStages, the listed graphics will be used instead of the defau
                 <head>TestPawn/HeadAdults/</head>
                 <skeleton>TestPawn/Dessicated/</skeleton>
                 <skull>TestPawn/Skull/</skull>
+
+                <customDrawSize>(1.2, 1.2)</customDrawSize>
+                <customPortraitDrawSize>(1.2, 1.2)</customPortraitDrawSize>
+                <customHeadDrawSize>(1.2, 1.2)</customHeadDrawSize>
+                <customPortraitHeadDrawSize>(1.2, 1.2)</customPortraitHeadDrawSize>
+                <headOffset>(0.1, 0.2)</headOffset>
+                <headOffsetDirectional>
+                    <north>(0.1, 0.1)</north>
+                    <east>(0.1, 0.1)</east>
+                    <south>(0.1, 0.1)</south>
+                    <west>(0.1, 0.1)</west>
+                </headOffsetDirectional>
+                <skinShader>CutoutSkin</skinShader>
             </li>
 ```
 
@@ -60,6 +75,19 @@ For all listed lifeStages, the listed graphics will be used instead of the defau
                 <head>TestPawn/HeadAdults/</head>
                 <skeleton>TestPawn/Dessicated/</skeleton>
                 <skull>TestPawn/Skull/</skull>
+
+                <customDrawSize>(1.2, 1.2)</customDrawSize>
+                <customPortraitDrawSize>(1.2, 1.2)</customPortraitDrawSize>
+                <customHeadDrawSize>(1.2, 1.2)</customHeadDrawSize>
+                <customPortraitHeadDrawSize>(1.2, 1.2)</customPortraitHeadDrawSize>
+                <headOffset>(0.1, 0.2)</headOffset>
+                <headOffsetDirectional>
+                    <north>(0.1, 0.1)</north>
+                    <east>(0.1, 0.1)</east>
+                    <south>(0.1, 0.1)</south>
+                    <west>(0.1, 0.1)</west>
+                </headOffsetDirectional>
+                <skinShader>CutoutSkin</skinShader>
             </li>
         </graphicPaths>
 ```
