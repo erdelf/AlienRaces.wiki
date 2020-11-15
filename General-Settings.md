@@ -360,13 +360,14 @@ We can also angle the bodypart
                 <angle>20</angle>
 ```
 
-You can also specify custom drawsizes for your addons.
+You can also specify custom drawsizes for your addons, and if these are scaled with current pawn draw size.
 For horizontal rotations, those are by default switched.
 
 ```xml
                 <drawSize>(1.25,0.8)</drawSize>
                 <drawSizePortrait>(1.25,0.8)</drawSizePortrait>
                 <drawRotated>false</drawRotated>
+                <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
 ```
 
 If your bodyaddon is in the lower body section, you probably want to hide it while in bed.
