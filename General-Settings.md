@@ -145,7 +145,7 @@ In the case that you want to enable human pawn bios for your race.
 
 If it doesn't make sense for your race to be a target for xenophobia (or xenophilia), you can disable it here.
 ```xml
-           <ImmuneToXenophobia>true</ImmuneToXenophobia>
+           <immuneToXenophobia>true</immuneToXenophobia>
 ```
 
 If your race happens to be genetically close to another race.. or just doesn't consider it so different after all, you can disable your race hating on specific other races here
