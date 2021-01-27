@@ -43,6 +43,9 @@ In there the settings are placed in separate categories, which will be explained
         <raceRestriction>
 
         </raceRestriction>
+        <compatibility>
+
+        </compatibility>
     </alienRace>
 </AlienRace.ThingDef_AlienRace>
 ```
