@@ -13,4 +13,4 @@
 11. [[PawnBios | PawnBioDef]]  
 12. [[Race Settings| Race-Settings]]  
 13. [[Misc | Misc]]
-14. [[New Modder Tips & Resources| New-Modder-Tips-&-Resources]]
+14. [[New Modder Tips & Resources| New-Modder-Tips-and-Resources]]
