@@ -4,7 +4,7 @@ The patches listed on this page are better placed inside a load folder for the R
 
 ### Royalty Player Factions
 
-The Empire faction in Royalty is set up to have negative relations with any faction not added to its non-hated list, which makes them enemies of the player colony if they are in a custom race start scenario. 
+The Empire faction in Royalty is set up to have negative relations with any faction not added to its non-hated list, which makes them permanent enemies of the player colony if they are in a custom race start scenario. 
 The following patch adds a faction to the non-hated list, making them act normally:
 
 ```
