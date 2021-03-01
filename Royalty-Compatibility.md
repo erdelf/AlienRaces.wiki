@@ -14,7 +14,8 @@ The following patch adds a faction to the non-hated list, making them act normal
 			<liCustomPlayerRaceColony</li>
 		</value>
 	</Operation>
-</Patch>```
+</Patch>
+```
 
 ### Royalty Race Guests
 
