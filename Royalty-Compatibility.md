@@ -13,7 +13,7 @@ The following patch adds a faction to the non-hated list, making them act normal
 	<Operation Class="PatchOperationAdd">
 		<xpath>/Defs/FactionDef[defName = "Empire"]/permanentEnemyToEveryoneExcept</xpath>
 		<value>
-			<li>CustomPlayerRaceColony</li>
+			<li>CustomPlayerRaceFaction</li>
 		</value>
 	</Operation>
 </Patch>
