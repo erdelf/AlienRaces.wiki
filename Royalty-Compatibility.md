@@ -7,7 +7,9 @@ The patches listed on this page are better placed inside a load folder for the R
 The Empire faction in Royalty is set up to have negative relations with any faction not added to its non-hated list, which makes them enemies of any colony if they are a custom race start scenario. 
 The following patch adds a faction to the non-hated list, making them act normally:
 
-```<Patch>
+```
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
 	<Operation Class="PatchOperationAdd">
 		<xpath>/Defs/FactionDef[defName = "Empire"]/permanentEnemyToEveryoneExcept</xpath>
 		<value>
