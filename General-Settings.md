@@ -380,6 +380,12 @@ If your bodyaddon is in the lower body section, you probably want to hide it whi
                 <drawnInBed>false</drawnInBed>
 ```
 
+Your bodyaddon might not make much sense being drawn when the corpse is desiccated.
+```xml
+                <drawnDesiccated>false</drawnDesiccated>
+```
+
+
 For coloring, you can use the previously declared color channels.
 Again `base` (no coloration), `skin` and `hair` are automatically created.
 
