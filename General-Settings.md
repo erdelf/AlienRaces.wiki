@@ -435,9 +435,12 @@ Sadly, a lot changes between different body- and crowntypes.
 So, the offsets are based on pawn rotation, bodytype and crowntype.
 It's important to note that bodytype and crowntype offsets are added onto each other.
 
+You can also set directional layeroffsets here.
+
 ```xml
                 <offsets>
                     <south>
+                        <layerOffset>0.25</layerOffset>
                         <bodyTypes>
                             <Male>(0.42,-0.22)</Male>
                             <Female>(0.42,-0.22)</Female>
