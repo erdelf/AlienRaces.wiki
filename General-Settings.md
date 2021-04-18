@@ -360,6 +360,11 @@ We can also angle the bodypart
                 <angle>20</angle>
 ```
 
+Usually the body addon is associated somewhere around the body, but it is also possible to align it with the head.
+```xml
+                <alignWithHead>true</alignWithHead>
+```
+
 You can also specify custom drawsizes for your addons, and if these are scaled with current pawn draw size.
 For horizontal rotations, those are by default switched.
 
