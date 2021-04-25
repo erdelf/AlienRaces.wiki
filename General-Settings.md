@@ -107,9 +107,11 @@ To disable traits for your race, you basically use the same syntax.
             </disallowedTraits>
 ```
 
-You can also set the amount of additional traits the race is supposed to get.
+You can also set the amount of traits and additional traits the race is supposed to get.
+(Yes, these tags are redundant at the moment, getting added to each other in the end.)
 
 ```xml
+            <traitCount>2~3</traitCount>
             <additionalTraits>1~5</additionalTraits>
 ```
 
