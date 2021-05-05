@@ -7,7 +7,7 @@ The patches listed on this page are better placed inside a load folder for the R
 The Empire faction in Royalty is set up to have negative relations with any faction not added to its non-hated list, which makes them permanent enemies of the player colony if they are in a custom race start scenario. 
 The following patch adds a faction to the non-hated list, making them act normally:
 
-```
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
 	<Operation Class="PatchOperationAdd">
@@ -24,7 +24,8 @@ The following patch adds a faction to the non-hated list, making them act normal
 Royalty quests also have guests and mercenaries that can appear. The problem is that, unless patched, the game will spawn a normal human with alien things instead, making necessary a mod like 'Real Faction Guest' or something similar. 
 This patch actually makes race pawnkinds appear in quests, without the need of such mod:
 
-```<?xml version="1.0" encoding="utf-8"?>
+```xml
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
     <Operation Class="PatchOperationFindMod">
         <mods>
