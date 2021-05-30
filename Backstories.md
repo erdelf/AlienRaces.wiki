@@ -22,13 +22,14 @@ To specify the tags for the backstory the game is searching for, we are creating
 
 Backstories have their own Def that needs to be created.
 Let's start with the basics
+[PAWN_nameDef] for the name of the colonist, [PAWN_possessive] for the possessive noun & [PAWN_pronoun] for the pronoun of the colonist.
 
 ```xml
 <AlienRace.BackstoryDef>
     <defName>ExampleBackstorySoldier</defName>
     <title>Soldier of the Empire</title>
     <titleShort>Soldier</titleShort>
-    <baseDescription>NAME is a soldier for the Empire</baseDescription>
+    <baseDescription>[PAWN_nameDef] is a soldier for the Empire</baseDescription>
 </AlienRace.BackstoryDef>
 ```
 
