@@ -44,7 +44,7 @@ Either setting race specific reactions to it or just straight up not making it i
                     <chemical>Smokeleaf</chemical>
                     <reactions>
                         <li Class="IngestionOutcomeDoer_GiveHediff">
-                                <hediff>LungFailure</hediff>
+                                <hediffDef>LungFailure</hediffDef>
                                 <severity>0.75</severity>
                         </li>
                     </reactions>
