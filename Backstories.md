@@ -70,16 +70,16 @@ Forced traits are also a thing, and are defined the same way as in the race def.
 ```xml
     <forcedTraits>
         <li>
-            <defname>Beauty</defname>
+            <defName>Beauty</defName>
             <degree>2</degree>
             <chance>50</chance>
         </li>
         <li>
-            <defname>Gay</defname>
+            <defName>Gay</defName>
             <chance>50</chance>
         </li>
         <li>
-            <defname>Psychopath</defname>
+            <defName>Psychopath</defName>
         </li>
     </forcedTraits>
 ```
@@ -88,16 +88,16 @@ You can also forbid certain traits.
 ```xml
     <disallowedTraits>
         <li>
-            <defname>SpeedOffset</defname>
+            <defName>SpeedOffset</defName>
             <degree>2</degree>
             <chance>50</chance>
         </li>
         <li>
-            <defname>Kind</defname>
+            <defName>Kind</defName>
             <chance>50</chance>
         </li>
         <li>
-            <defname>Bloodlust</defname>
+            <defName>Bloodlust</defName>
         </li>
     </disallowedTraits>
 ```
