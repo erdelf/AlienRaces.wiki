@@ -231,13 +231,14 @@ In case the race also has a custom head body part, you can specify it here.
 For consistent coloring on the pawn, a channel system was introduced.
 You can declare the channels here and they will be used for hair and skin, and you can use them in the coloring for the bodyaddons.
 The colorgenerators are only evaluated once per pawn, so they will be consistent across the pawn.
-The following 3 channels are predefined but can be overriden, just use the same name in your xml like in the example:
+The following 4 channels are predefined but can be overriden, just use the same name in your xml like in the example:
 
 | Channel       | Value         |
 | ------------- |:-------------:|
 | base          | no recoloring |
 | skin          | skin color    |
 | hair          | hair color    |
+| tattoo        | tattoo color  |
 
 The color system works on a 0.0 to 1.0 scale, in RGBA.
 
@@ -389,7 +390,7 @@ Your bodyaddon might not make much sense being drawn when the corpse is desiccat
 
 
 For coloring, you can use the previously declared color channels.
-Again `base` (no coloration), `skin` and `hair` are automatically created.
+Again `base` (no coloration), `skin`, `hair` and `tattoo` are automatically created.
 
 ```xml
                 <colorChannel>skin</colorChannel>
