@@ -34,6 +34,14 @@ Core defs at `RimWorld\Data\Core\Defs\Misc\HairDefs\HairsGeneral.xml`
                 </styleTagsOverride>
             </value>
 ```
+Shader. I don't know how this works but its in the code so it might be like shaderType.
+```xml
+            <key>HairDef</key>
+            <value>
+                <hasStyle>true</hasStyle>
+                <shaderType>shaderName</shaderType>
+            </value>
+```
 Full example.
 ```xml
             <styleSettings>
