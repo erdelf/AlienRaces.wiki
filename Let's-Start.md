@@ -31,9 +31,9 @@ In there the settings are placed in separate categories, which will be explained
         <graphicPaths>
 
         </graphicPaths>
-        <hairSettings>
+        <styleSettings>
 
-        </hairSettings>
+        </styleSettings>
         <thoughtSettings>
 
         </thoughtSettings>
