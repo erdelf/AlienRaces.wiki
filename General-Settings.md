@@ -192,10 +192,13 @@ The first setting in here is the `crownTypes` for the headpath search (this will
 Then we have the allowed `bodyTypes`. This is really helpful if you don't want to use all vanilla bodytypes.
 If you enter a list, the `bodyTypes` of your race will be restricted to the listed ones.
 
+Alternatively, you can also [[specify a custom bodyType specific to your race|Misc#custom-bodytypes]].
+
 ```xml
             <alienbodytypes>
                 <li>Hulk</li>
                 <li>Thin</li>
+                <li>YourRaceBody</li>
             </alienbodytypes>
 ```
 
