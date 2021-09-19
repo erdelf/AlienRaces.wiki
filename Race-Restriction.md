@@ -1,6 +1,6 @@
 # Race Restriction
 
-All of the tags on this page, go in the tag `raceRestriction`
+All of the tags on this page go under `raceRestriction`:
 
 ```xml
         <raceRestriction>
@@ -10,9 +10,7 @@ All of the tags on this page, go in the tag `raceRestriction`
 
 ## Research
 
-Race restricted research is something quite useful.  
-You can easily define projects that can only be done by your race.  
-Optionally you could even define certain apparel that the pawn has to wear to be able to research.
+You can define certain research projects that can only be unlocked by members of your race, and optionally also require pawns to wear certain apparel in order to conduct the corresponding research.
 
 Additionally, the defined and every derived node will not be visible on the research screen until the conditions are met.
 
@@ -22,192 +20,210 @@ Additionally, the defined and every derived node will not be visible on the rese
                     <projects>
                         <li>ChargedShot</li>
                     </projects>
+                    <!-- Optional -->
                     <apparelList>
-                       <li>Apparel_TestJacker</li>
+                       <li>Apparel_YourRaceResearchGoggles</li>
+                       <li>Apparel_YourRaceLabCoat</li>
                     </apparelList>
                 </li>
+		<!-- You can also specify other restricted projects, with their own research apparel requirements -->
             </researchList>
 ```
 
-## Apparel, Weapons and Recipes
-
-The restriction for apparel, weapons and recipes is pretty much the same.
-You can define the lists with apparels, weapons and recipes only your race can use.
+## Apparel
 
 ```xml
+            <!-- Apparel that only your race is allowed to wear -->
             <apparelList>
-                <li>Apparel_TestArmor</li>
+                <li>Apparel_YourRaceArmor</li>
             </apparelList>
-
-            <weaponList>
-                <li>Weapon_Test</li>
-            </weaponList>
-
-            <recipeList>
-                <li>TestRecipe</li>
-            </recipeList>
-
-            <traitList>
-                <li>Industriousness</li>
-            </traitList>            
-
-            <foodList>
-                <li>SimpleMealAlienVariant</li>
-            </foodList>            
+			
+            <!-- Apparel that your race can wear without exclusively restricting it to them -->
+            <whiteApparelList>
+                <li>Apparel_Duster</li>
+            </whiteApparelList>
+			
+            <!-- Apparel that your race is never allowed to wear -->
+            <blackApparelList>
+                <li>Apparel_Parka</li>
+            </blackApparelList>
+			
+            <!-- If true, your race will only be allowed to wear apparel from apparelList and whiteApparelList; defaults to false if unspecified -->
+            <onlyUseRaceRestrictedApparel>true</onlyUseRaceRestrictedApparel>
 ```
 
-Optionally, you can also restrict your race to only use race restricted apparel, weapons or recipes.
-This will disable use of every thing not on this list.
+## Weapons
 
 ```xml
-            <onlyUseRaceRestrictedApparel>true</onlyUseRaceRestrictedApparel>
+            <!-- Weapons that only your race is allowed to use -->
+            <weaponList>
+                <li>Weapon_YourRaceLaserGun</li>
+            </weaponList>
+			
+            <!-- Weapons that your race can use without exclusively restricting it to them -->
+            <whiteWeaponList>
+                <li>MeleeWeapon_BreachAxe</li>
+            </whiteWeaponList>
+			
+            <!-- Weapons that your race is never allowed to use -->
+            <blackWeaponList>
+                <li>Gun_ChargeRifle</li>
+            </blackWeaponList>
+			
+            <!-- If true, your race will only be allowed to use weapons from weaponList and whiteWeaponList; defaults to false if unspecified -->
             <onlyUseRaceRestrictedWeapons>true</onlyUseRaceRestrictedWeapons>
-            <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
-            <onlyGetRaceRestrictedTraits>true</onlyGetRaceRestrictedTraits>
-            <onlyEatRaceRestrictedFood>true</onlyEatRaceRestrictedFood>
 ```
 
 ## Buildings
-The definition of restricted buildings is the same as for apparel, weapons and recipes.
+
+Note that the restricted buildings will be hidden from the game's Architect Menu, unless a member of your race in the player's faction.
 
 ```xml
+            <!-- Buildings that only your race is allowed to construct -->
             <buildingList>
-                <li>Workbench_Example</li>
+                <li>Building_YourRaceObelisk</li>
             </buildingList>
+			
+            <!-- Buildings that your race can construct without exclusively restricting it to them -->
+            <whiteBuildingList>
+                <li>SculptureSmall</li>
+            </whiteBuildingList>
+			
+            <!-- Buildings that your race is never allowed to construct -->
+            <blackBuildingList>
+                <li>SculptureGrand</li>
+            </blackBuildingList>
+			
+            <!-- If true, your race will only be allowed to construct buildings from buildingList and whiteBuildingList; defaults to false if unspecified -->
             <onlyBuildRaceRestrictedBuildings>true</onlyBuildRaceRestrictedBuildings>
 ```
 
-While the definition is the same, the effect isn't.  
-The restricted buildings won't appear in the architect list when the specified race isn't in your faction and only your race will be able to construct it.
+## Recipes
+
+```xml
+            <!-- Recipes that only your race is allowed to craft from -->
+            <recipeList>
+                <li>Refine_YourRaceExoticCrystal</li>
+            </recipeList>
+			
+            <!-- Recipes that your race can craft from without exclusively restricting it to them -->
+            <whiteRecipeList>
+                <li>Make_StoneBlocksAny</li>
+            </whiteRecipeList>
+			
+            <!-- Recipes that your race is never allowed to craft from -->
+            <blackRecipeList>
+                <li>Make_Kibble</li>
+            </blackRecipeList>
+			
+            <!-- If true, your race will only be allowed to craft from recipes from recipeList and whiteRecipeList; defaults to false if unspecified -->
+            <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
+```
 
 ## Plants
 
 ```xml
+            <!-- Plants that only your race is allowed to grow and harvest -->
             <plantList>
-                <li>TestPlant</li>
+                <li>YourRaceCropPlant</li>
             </plantList>
+			
+            <!-- Plants that your race can grow and harvest without exclusively restricting it to them -->
+            <whitePlantList>
+                <li>Plant_Potato</li>
+            </whitePlantList>
+			
+            <!-- Recipes that your race is never allowed to grow and harvest -->
+            <blackPlantList>
+                <li>Plant_Smokeleaf</li>
+            </blackPlantList>
+			
+            <!-- If true, your race will only be allowed to grow and harvest from plants plantList and whitePlantList; defaults to false if unspecified -->
             <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
 ```
-Only your race will be able to grow and harvest this plant.
 
-Another possibility is to let concepts trigger when the player gets a pawn of your race.
+## Traits
+
+```xml
+            <!-- Traits that only your race will have a chance to spawn with -->
+            <traitList>
+                <li>YourRace_Trait_TooSmartForTheirOwnGood</li>
+            </traitList>
+			
+            <!-- Traits that your race can spawn with without exclusively restricting it to them -->
+            <whiteTraitList>
+                <li>Gourmand</li>
+            </whiteTraitList>
+			
+            <!-- Traits that your race will never spawn with -->
+            <blackTraitList>
+                <li>Nudist</li>
+            </blackTraitList>
+			
+            <!-- If true, your race will only have a chance to spawn with traits from traitList and whiteTraitList; defaults to false if unspecified -->
+            <onlyGetRaceRestrictedTraits>true</onlyGetRaceRestrictedTraits>
+```
+
+## Food
+
+```xml
+            <!-- Food that only your race can consume -->
+            <foodList>
+                <li>MealWithVitalNutrientsYourRaceNeeds</li>
+            </foodList>
+			
+            <!-- Food that your race can consume with without exclusively restricting it to them -->
+            <whiteFoodList>
+                <li>MealLavish</li>
+            </whiteFoodList>
+			
+            <!-- Food that your race will never consume -->
+            <blackFoodList>
+                <li>MealNutrientPaste</li>
+            </blackFoodList>
+			
+            <!-- If true, your race will only consume food from foodList and whiteFoodList; defaults to false if unspecified -->
+            <onlyEatRaceRestrictedFood>true</onlyEatRaceRestrictedFood>
+```
+
+## Pets and Animals
+
+```xml
+            <!-- Animals that only your race can tame -->
+            <petList>
+                <li>YourRaceCompanionAnimal</li>
+            </petList>
+			
+            <!-- Animals that your race can tame with without exclusively restricting it to them -->
+            <whitePetList>
+                <li>Thrumbo</li>
+            </whitePetList>
+			
+            <!-- Animals that your race will never tame -->
+            <blackPetList>
+                <li>Rat</li>
+            </blackPetList>
+			
+            <!-- If true, your race will only tame animals from petList and whitePetList; defaults to false if unspecified -->
+            <onlyTameRaceRestrictedPets>true</onlyTameRaceRestrictedPets>
+```
+
+## Concepts
+
+You can have concepts that trigger when a member of your race joins a player's faction for the first time.
 
 ```xml
             <conceptList>
-                <li>TestConcept</li>
+                <li>SpecialAbilitiesOfYourRace</li>
             </conceptList>
 ```
 
-You can also race restrict work givers specifically for your race.
+## WorkGivers
+
+You can restrict certain WorkGivers such that only members of your race can work certain jobs, do bills at certain workbenches etc.
 
 ```xml
             <workGiverList>
-                <li>TestWorkGiver</li>
+                <li>WorkGiver_OnlyYourRaceCanDo</li>
             </workGiverList>
-```
-
-## Whitelisting
-
-Since you might want to restrict your race to only restricted things, but not restrict vanilla things, you can also whitelist apparel, weapons, recipes, buildings and plants. That means your race can use them without restricting it to them
-
-```xml
-            <whiteApparelList>
-                <li>Apparel_TestArmor2</li>
-            </whiteApparelList>
-
-            <whiteWeaponList>
-                <li>Weapon_Test2</li>
-            </whiteWeaponList>
-
-            <whiteRecipeList>
-                <li>TestRecipe2</li>
-            </whiteRecipeList>
-
-            <whitePlantList>
-                <li>TestPlant2</li>
-            </whitePlantList>
-
-            <whiteBuildingList>
-                <li>Workbench_Example2</li>
-            </whiteBuildingList>
-
-            <whiteFoodList>
-                <li>MealVariant</li>
-            </whiteFoodList>
-
-            <whiteTraitList>
-                <li>Workbench_Example2</li>
-            </whiteTraitList>
-```
-
-
-## Result race restriction
-
-```xml
-<raceRestriction>
-    <apparelList>
-        <li>Apparel_TestArmor</li>
-    </apparelList>
-    <onlyUseRaceRestrictedApparel>true</onlyUseRaceRestrictedApparel>
-
-    <whiteApparelList>
-     <li>Apparel_TestArmor2</li>
-    </whiteApparelList>
-
-    <weaponList>
-        <li>Weapon_Test</li>
-    </weaponList>
-    <onlyUseRaceRestrictedWeapons>true</onlyUseRaceRestrictedWeapons>
-
-    <whiteWeaponList>
-        <li>Weapon_Test2</li>
-    </whiteWeaponList>
-
-    <buildingList>
-        <li>Workbench_Example</li>
-    </buildingList>
-    <onlyBuildRaceRestrictedBuildings>true</onlyBuildRaceRestrictedBuildings>
-
-    <whiteBuildingList>
-        <li>Workbench_Example2</li>
-    </whiteBuildingList>
-
-    <recipeList>
-        <li>TestRecipe</li>
-    </recipeList>
-    <onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
-
-    <whiteRecipeList>
-        <li>TestRecipe2</li>
-    </whiteRecipeList>
-
-    <plantList>
-        <li>TestPlant</li>
-    </plantList>
-    <onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
-
-    <whitePlantList>
-        <li>TestPlant2</li>
-    </whitePlantList>
-
-
-    <conceptList>
-        <li>TestConcept</li>
-    </conceptList>
-
-    <workGiverList>
-        <li>TestWorkGiver</li>
-    </workGiverList>
-
-    <researchList>
-        <li>
-            <projects>
-                <li>ChargedShot</li>
-            </projects>
-            <apparelList>
-                <li>Apparel_TestJacker</li>
-            </apparelList>
-        </li>
-    </researchList>
-</raceRestriction>
 ```
