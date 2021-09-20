@@ -12,7 +12,7 @@ All of the tags on this page go under `raceRestriction`:
 
 You can define certain research projects that can only be unlocked by members of your race, and optionally also require pawns to wear certain apparel in order to conduct the corresponding research.
 
-Additionally, the defined and every derived node will not be visible on the research screen until the conditions are met.
+Additionally, the defined and every derived node will not be visible on the research screen until the race condition is met.
 
 ```xml
             <researchList>
