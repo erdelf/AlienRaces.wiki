@@ -210,7 +210,7 @@ Note that the restricted buildings will be hidden from the game's Architect Menu
 
 ## Concepts
 
-You can have concepts that trigger when a member of your race joins a player's faction for the first time.
+You can have concepts/guides/tutorials that will automatically appear in the game's Learning Helper (on the top-right corner of the screen) when a member of your race joins a player's faction for the first time.
 
 ```xml
             <conceptList>
