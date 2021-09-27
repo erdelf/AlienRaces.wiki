@@ -18,6 +18,7 @@ In the respective entries you can set the path to the heads, bodies, dessicated 
                 <head>TestPawn/Head/</head>
                 <skeleton>TestPawn/Dessicated/</skeleton>
                 <skull>TestPawn/Skull/</skull>
+                <stump>TestPawn/Stump</stump>
             </li>
 ```
 *Note: leaving these fields blank would cause the pawn to be without head or without body. Not using these fields at all, will use the human default*
