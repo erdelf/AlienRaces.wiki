@@ -28,6 +28,12 @@ for the heads the path is:
 `TestPawn/Head/ + gender + crownType + _ + south/east/north/west`  
 With `Average_Normal` beeing the default `crownType`.
 
+You can also optionally give a folder with random masks to use for the head graphic. Variant rules apply the same as with body addons.
+```xml
+                <headMasks>TestPawn/Head/Masks</headMasks>
+```
+
+
 ## Setting graphics for lifestages
 Besides the normal graphic settings, it is also possible to assign new graphic paths to seperate lifestages.
 For all listed lifeStages, the listed graphics will be used instead of the default ones.
