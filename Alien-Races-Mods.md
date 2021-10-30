@@ -215,6 +215,17 @@
 
 > INSERTdescription
 
+
+## SPADE
+### Princess of Evil
+
+![INSERTModName steam preview ](https://i.imgur.com/wudn2Ry.png)
+
+* [Ludeon](https://ludeon.com/forums/index.php?topic=55217.0) / [GitHub](https://github.com/PrincessOfEvil/SPADE)
+
+> Adds SPADEs: small automated tanks that can be enhanced with various parts to serve different roles.
+
+
 ***
 template
 ## INSERTmodName
