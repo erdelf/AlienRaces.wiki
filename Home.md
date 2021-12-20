@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://steamuserimages-a.akamaihd.net/ugc/792008787916382130/FBD0FDE1519FEAEBF7D50B5173A42FA7B239A9B3/" width="600" height="338">
+<img src="https://steamuserimages-a.akamaihd.net/ugc/1824515621608894853/5AE15295349EE9518F044869E3E60F4D4521D3BB" width="600" height="338">
 </p>
 
 ***
