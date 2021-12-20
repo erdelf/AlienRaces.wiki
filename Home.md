@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://steamuserimages-a.akamaihd.net/ugc/1824515621608894853/5AE15295349EE9518F044869E3E60F4D4521D3BB" width="600" height="338">
+<img src="https://steamuserimages-a.akamaihd.net/ugc/1824515621608894853/5AE15295349EE9518F044869E3E60F4D4521D3BB/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false" width="600" height="338">
 </p>
 
 ***
