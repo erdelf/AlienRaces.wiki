@@ -170,6 +170,20 @@ It does a basic check if there are any valid bodyparts in the body of your race 
            <humanRecipeImport>true</humanRecipeImport>
 ```
 
+You can also specify a custom lovin' interval for your race based on age (example uses human values, left number is age, right is hours)
+
+```xml
+           <lovinIntervalHoursFromAge>
+              <points>
+                <li>(16, 1.5)</li>
+                <li>(22, 1.5)</li>
+                <li>(30, 4)</li>
+                <li>(50, 12)</li>
+                <li>(75, 36)</li>
+              </points>
+           </lovinIntervalHoursFromAge>
+```
+
 ## Alien Part Generator
 The alien part generator solves a few graphic problems for the alien races.
 
