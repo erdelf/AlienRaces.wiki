@@ -231,6 +231,11 @@ In case the race also has a custom head body part, you can specify it here.
             <headBodyPartDef>AlienHead</headBodyPartDef>
 ```
 
+You can also define at which age the hair of your pawns gets grey/gray. *(human: `40`)*
+```xml
+            <getsGreyAt>50</getsGreyAt> 
+```
+
 For consistent coloring on the pawn, a channel system was introduced.
 You can declare the channels here and they will be used for hair and skin, and you can use them in the coloring for the bodyaddons.
 The colorgenerators are only evaluated once per pawn, so they will be consistent across the pawn.
