@@ -28,9 +28,10 @@ for the heads the path is:
 `TestPawn/Head/ + gender + crownType + _ + south/east/north/west`  
 With `Average_Normal` beeing the default `crownType`.
 
-You can also optionally give a folder with random masks to use for the head graphic. Variant rules apply the same as with body addons.
+You can also optionally give a folder with random masks to use for the head or body graphics. Variant rules apply the same as with body addons.
 ```xml
                 <headMasks>TestPawn/Head/Masks</headMasks>
+                <bodyMasks>TestPawn/Body/Masks</bodyMasks>
 ```
 
 
