@@ -479,7 +479,7 @@ You can also set directional layeroffsets here.
                             <Thin>(0.42,-0.22)</Thin>
                         </bodyTypes>
                         <crownTypes>
-                            <Normal_Average>(0.42,-0.22)</Normal_Average>
+                            <Average_Normal>(0.42,-0.22)</Average_Normal>
                         </crownTypes>
                     </south>
                     <north>
@@ -490,7 +490,7 @@ You can also set directional layeroffsets here.
                             <Thin>(0,-0.55)</Thin>
                         </bodyTypes>
                         <crownTypes>
-                            <Normal_Average>(0.55,-0.55)</Normal_Average>
+                            <Average_Normal>(0.55,-0.55)</Average_Normal>
                         </crownTypes>
                     </north>
                     <east>
@@ -501,7 +501,7 @@ You can also set directional layeroffsets here.
                             <Thin>(-0.42,-0.22)</Thin>
                         </bodyTypes>
                         <crownTypes>
-                            <Normal_Average>(-0.42, 0.22)</Normal_Average>
+                            <Average_Normal>(-0.42, 0.22)</Average_Normal>
                         </crownTypes>
                     </east>
                 </offsets>
@@ -524,10 +524,10 @@ Following is a snippet from above with slightly changed portrait offsets added.
                             <Thin>(0.22,-0.12)</Thin>
                         </portraitBodyTypes>
                         <crownTypes>
-                            <Normal_Average>(0.42,-0.22)</Normal_Average>
+                            <Average_Normal>(0.42,-0.22)</Average_Normal>
                         </crownTypes>
                         <portraitCrownTypes>
-                            <Normal_Average>(0.5,-0.2)</Normal_Average>
+                            <Average_Normal>(0.5,-0.2)</Average_Normal>
                         </portraitCrownTypes>
 ```
 
