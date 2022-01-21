@@ -18,7 +18,7 @@ To specify the tags for the backstory the game is searching for, we are creating
 </PawnKindDef>
 ```
 
-The difference between <backstoryFilters> and <backstoryFiltersOverride> is that <backstoryFilters> combines with the backstory filters in the faction def, while <backstoryFiltersOverride> ignores filters defined in the faction def and insists on using those defined in the pawnkind def only. For general race creation purposes, the override is recommended.
+The difference between `<backstoryFilters>` and `<backstoryFiltersOverride>` is that `<backstoryFilters>` combines with the backstory filters in the faction def, while `<backstoryFiltersOverride>` ignores filters defined in the faction def and insists on using those defined in the pawnkind def only. For general race creation purposes, the override is recommended.
 
 ## Create a backstory
 
