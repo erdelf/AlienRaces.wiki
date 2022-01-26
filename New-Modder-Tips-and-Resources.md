@@ -25,11 +25,10 @@ C:\Program Files (x86)\Steam\SteamApps\common\RimWorld\Mods
 **Templates**
 =====================================
 Race (HAR) template:
-https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/ThingDefs_Races/HAR_Template.xml.dis
+https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.3/Defs/ThingDefs_Races/HAR_Template.xml.dis
 
 Backstories Template:
-https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/Defs/BackstoryDefs/Backstories_Template.xml
- 
+https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.3/Defs/BackstoryDefs/Backstories_Template.xml
  
 **Art and textures**
 =====================================
