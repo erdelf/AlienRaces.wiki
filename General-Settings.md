@@ -238,6 +238,17 @@ With custom drawsizes there is also sometimes the problem of misaligned heads.
             <headOffset>(0.25, 0.15)</headOffset>
 ```
 
+There's also the option to do it per facing.
+
+```xml
+          <headOffsetDirectional>
+            <north>(0.0, 0.1)</north>
+            <south>(0.0, 0.1)</south>
+            <east>(-0.1, 0.1)</east>
+            <west>(0.1, 0.1)</west>
+          </headOffsetDirectional>
+```
+
 
 In case the race also has a custom head body part, you can specify it here.
 
