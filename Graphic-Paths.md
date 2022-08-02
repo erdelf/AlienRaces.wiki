@@ -23,10 +23,12 @@ In the respective entries you can set the path to the heads, bodies, dessicated 
 ```
 *Note: leaving these fields blank would cause the pawn to be without head or without body. Not using these fields at all, will use the human default*
 
-With no further settings changed, the game will search for the following files for the bodies: `TestPawn/Base/Naked_ + BodyType + _ + south/east/north/west`  
+With no further settings changed, the game will search for the following files for the bodies: `TestPawn/Base/gender + _ + Naked_ + BodyType + _ + south/east/north/west`  
 for the heads the path is:  
-`TestPawn/Head/ + gender + crownType + _ + south/east/north/west`  
-With `Average_Normal` beeing the default `crownType`.
+`TestPawn/Head/ gender + _ + crownType + _ + south/east/north/west`  
+With `Average_Normal` being the default `crownType`.
+
+If **non gendered** crowns or bodytypes are used, then omit the gender term in the file path name.
 
 You can also optionally give a folder with random masks to use for the head or body graphics. Variant rules apply the same as with body addons.
 ```xml
