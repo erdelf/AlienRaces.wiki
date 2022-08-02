@@ -3,7 +3,9 @@
 
 ### Let's start
 
-To start creating a new alien race we first need to create a new `AlienRace.ThingDef_AlienRace` and set the HumanRace as the parent.
+To create an alien race, the two most important components are the race def and the pawn kind def. The race def holds all the information about the physical attributes and capabilities of the alien race, while the pawn kind def creates the pawn and links together the backstory, faction details, and race together as a sort of preset loadout that can spawn.
+
+Let's start with creating a new `AlienRace.ThingDef_AlienRace` and set the HumanRace as the parent.
 
 ```xml
 <AlienRace.ThingDef_AlienRace ParentName="HumanRace">
