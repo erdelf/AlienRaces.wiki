@@ -3,6 +3,7 @@
 1. [[Home| Home]]  
 2. [[Let's Start| Let's-Start]]  
 3. [[General Settings| General-Settings]]  
+3a. [[Body Addons| Body-Addons]]
 4. [[Graphic Paths | Graphic-Paths]] 
 6. [[Style Settings | Style-Settings]]
 6. [[Thought Settings | Thought-Settings]]  
