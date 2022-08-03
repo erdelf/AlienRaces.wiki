@@ -340,7 +340,7 @@ It draws additional bodyparts on the body of your race.
 
 Features of that include texture variants, alternate textures based on hediffs (like installed bodyparts), various offsets and hiding when the linked bodypart is missing.
 
-To add body addons to your race, inside the alien part generator tags, add the bodyAddons tags and follow the instrutions in [[Body Addons|Body-Addons]] for each addon
+To add body addons to your race, add the bodyAddons tags inside the alienPartGenerator tags, and follow the instructions in [[Body Addons|Body-Addons]] for each addon
 
 ```xml
 	<generalSettings>
