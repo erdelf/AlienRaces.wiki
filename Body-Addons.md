@@ -1,4 +1,4 @@
-### BodyAddons
+## BodyAddons
 
 You can also add body addons to your race.
 You may be familiar with the old tail drawer; this is basically an extension of that.
@@ -113,7 +113,7 @@ Variants here work independently of the original, so you don't have to keep the 
                 </hediffGraphics>
 ```
 
-Alternatively, you can have differents graphics depending on an hediff severity.
+Alternatively, you can have different graphics depending on an hediff severity.
 ```xml
                 <hediffGraphics>
                     <Frostbite>
@@ -235,3 +235,76 @@ You can also make it hidden under specific clothing, based on tags or bodypartgr
 
 This is just all one bodyaddon, you can basically add as many as you want.
 Some use cases for example are tails, ears or tentacles.
+
+### Example
+If done correctly, your setup should look like the example below. Values have been omitted to encourage use of custom values, if you think something is not needed for your body addon, then omit it unless noted as required. Tag names with parentheses must be replaced with the customized tag.
+```xml
+
+	<bodyAddons>
+		<li>
+			<path>				</path>
+			<bodyPart>			</bodyPart>
+			<inFrontOfBody>			</inFrontOfBody>
+			<layerInvert>			</layerInvert>
+			<layerOffset>			</layerOffset>
+			<angle>				</angle>
+			<alignWithHead>			</alignWithHead>
+			<drawSize>			</drawSize>
+			<drawSizePortrait>		</drawSizePortrait>
+			<drawRotated>			</drawRotated>
+			<scaleWithPawnDrawsize>		</scaleWithPawnDrawsize>
+			<drawnInBed>			</drawnInBed>
+			<drawnDesiccated>		</drawnDesiccated>
+			<colorChannel>			</colorChannel>
+			<linkVariantIndexWithPrevious>		</linkVariantIndexWithPrevious>
+			
+			<offsets>
+				<south>
+					<layerOffset>		</layerOffset>
+					
+					<bodyTypes>
+						<(bodyTypeName)>		</(bodyTypeName)>
+					</bodyTypes>
+					<crownTypes>
+						<(crownTypeName)>		</(crownTypeName)>
+					</crownTypes>
+					
+					<portraitBodyTypes>
+						<(bodyTypeName)>		</(bodyTypeName)>
+					</portraitBodyTypes>
+					<portraitCrownTypes>
+						<(crownTypeName)>		</(crownTypeName)>
+					</portraitCrownTypes>
+				</south>
+				<north>
+					
+				</north>
+				<east>
+					
+				</east>
+			</offsets>
+			
+			<hediffGraphics>
+				<(hediffDefName)>	Path	</(hediffDefName)>
+				<(hediffDefName)>
+					<path>		</path>
+					<severity>
+						<a(severityDecimal))>	Path	</a(severityDecimal)>
+					</severity>
+				</(hediffDefName)>
+			</hediffGraphics>
+			<backstoryGraphics>
+				<(backstoryDefName)>	Path	</(backstoryDefName)>
+			</backstoryGraphics>
+			
+			<backstoryRequirement>		</backstoryRequirement>
+			<shaderType>		</shaderType>
+			<hiddenUnderApparelTag>
+				  <li>		</li>
+			</hiddenUnderApparelTag>
+			<hiddenUnderApparelFor>
+				  <li>		</li>
+			</hiddenUnderApparelFor>
+		</li>
+	</bodyAddons>
+```
