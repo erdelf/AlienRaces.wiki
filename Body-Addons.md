@@ -138,6 +138,14 @@ You can also do the same for backstory dependant graphics.
                 </backstoryGraphics>
 ```
 
+By default, backstory graphics are prioritized over hediff graphics, however, this order can be changed with the prioritization tag
+
+```xml
+		<prioritization>
+			<li>Hediff</li>
+			<li>Backstory</li>
+		</prioritization>
+```
 Now.. drawing additional parts on the body of course needs a few offsets to determine where you want it.
 Sadly, a lot changes between different body- and crowntypes.
 
@@ -242,7 +250,7 @@ If done correctly, your setup should look like the example below. Values have be
 
 	<bodyAddons>
 		<li>
-			<path>				</path>
+			<path>				</path> <!--Required-->
 			<bodyPart>			</bodyPart>
 			<inFrontOfBody>			</inFrontOfBody>
 			<layerInvert>			</layerInvert>
@@ -296,7 +304,11 @@ If done correctly, your setup should look like the example below. Values have be
 			<backstoryGraphics>
 				<(backstoryDefName)>	Path	</(backstoryDefName)>
 			</backstoryGraphics>
-			
+			<prioritization>
+				<li>	</li>
+				<li>	</li>
+			</prioritization>
+
 			<backstoryRequirement>		</backstoryRequirement>
 			<shaderType>		</shaderType>
 			<hiddenUnderApparelTag>
