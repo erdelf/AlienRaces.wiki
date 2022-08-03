@@ -415,8 +415,7 @@ If done correctly, your setup should look like the example below. Values have be
 		<minAgeForAdulthood>		</minAgeForAdulthood>
 		<humanRecipeImport>		</humanRecipeImport>
 		<lovinIntervalHoursFromAge>
-			<points> <!--at least 2-3 points are required to create a curve-->
-			    <li>	</li>
+			<points>
 			    <li>	</li>
 			</points>
 		</lovinIntervalHoursFromAge>
