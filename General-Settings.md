@@ -356,7 +356,7 @@ To add body addons to your race, inside the alien part generator tags, add the b
 
 ### Example
 
-If done correctly, your example should look like the setup below. Values have been omitted to encourage use of custom values, if you think something is not needed for your race, then omit it unless noted as required.
+If done correctly, your setup should look like the example below. Values have been omitted to encourage use of custom values, if you think something is not needed for your race, then omit it unless noted as required.
 ```xml
 	<generalSettings>
 		<maleGenderProbability>		</maleGenderProbability>
