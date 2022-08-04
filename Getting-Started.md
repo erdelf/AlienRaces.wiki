@@ -57,3 +57,15 @@ At this point, you should be able to load your mod in RimWorld and spawn one of 
 ## Example Race Repository
 
 A repository with a working example of the above along with some additional comments for context is available [here](https://github.com/Aelanna/ExampleAlienRace).
+
+# Next Steps
+
+(PH) After you've created the scaffolding for your race, you can dive into the specific features of HAR!
+
+## Intermediate Topics
+
+(TBD)
+
+## Advanced Topics
+
+(TBD)
