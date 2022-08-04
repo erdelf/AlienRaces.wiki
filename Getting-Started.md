@@ -46,12 +46,12 @@ As before, we are using the vanilla `BasePlayerPawnKind` as a parent so as to in
 
 At this point, you should be able to load your mod in RimWorld and spawn one of your pawns, going to the Dev Tools, selecting "Spawn Pawn", choosing ExampleAlienColonist, and clicking on the map to create an instance of that PawnKind. It is strongly recommended that you add or enable features for your race one at a time and test after doing so each time. If you enable several features at once and the game stops loading, then you will have a much harder time figuring out what's broken!
 
-![Dev Mode Screenshot 1](https://i.imgur.com/N01k514.png)
-![Arrow](https://i.imgur.com/KtCisWJ.png)
-![Dev Mode Screenshot 2](https://i.imgur.com/xnJ3Py3.png)
-![Arrow](https://i.imgur.com/KtCisWJ.png)
-![Dev Mode Screenshot 3](https://i.imgur.com/SLBArh1.png)
-![Arrow](https://i.imgur.com/KtCisWJ.png)
+![Dev Mode Screenshot 1](https://i.imgur.com/N01k514.png)  
+![Arrow](https://i.imgur.com/KtCisWJ.png)  
+![Dev Mode Screenshot 2](https://i.imgur.com/xnJ3Py3.png)  
+![Arrow](https://i.imgur.com/KtCisWJ.png)  
+![Dev Mode Screenshot 3](https://i.imgur.com/SLBArh1.png)  
+![Arrow](https://i.imgur.com/KtCisWJ.png)  
 ![Dev Mode Screenshot 4](https://i.imgur.com/uWZ8Pue.png)
 
 ## Example Race Repository
