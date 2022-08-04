@@ -1,7 +1,7 @@
 ### Contents
 
 1. [[Home| Home]]  
-2. [[Let's Start| Let's-Start]]  
+2. [[Getting Started| Getting Started]]  
 3. [[General Settings| General-Settings]]  
 3a. [[Body Addons| Body-Addons]]
 4. [[Graphic Paths | Graphic-Paths]] 
