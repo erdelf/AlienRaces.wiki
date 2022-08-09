@@ -76,7 +76,9 @@ Additionally, the defined and every derived node will not be visible on the rese
 
 ## Buildings
 
-Note that the restricted buildings will be hidden from the game's Architect Menu, unless a member of your race in the player's faction.
+Note that the restricted buildings will be hidden from the game's Architect Menu, unless a member of your race is in the player's faction.
+
+(It may take up to 2~3 hours for the menu to be updated after your race joins the player faction/colony)
 
 ```xml
             <!-- Buildings that only your race is allowed to construct -->
