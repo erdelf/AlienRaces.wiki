@@ -60,12 +60,18 @@ A repository with a working example of the above along with some additional comm
 
 # Next Steps
 
-(PH) After you've created the scaffolding for your race, you can dive into the specific features of HAR!
+After you've created the scaffolding for your race, you can dive into the specific features of HAR!
 
 ## Intermediate Topics
 
-(TBD)
+These are some of the core features of Humanoid Alien Races and that which is used most often to make a race unique:
+
+* [[General Settings]] - Sets most of a race's core features. Includes color channels, body addons (additional drawn textures), age settings, and so on.
+* [[Graphic Paths]] - Allows you to use custom graphics for heads, bodies, skulls, and skeletons.
+* [[Style Settings]] - (1.3) Allows you to add, restrict, or disable categories for hair, beards, and tattoos.
+* [[Thought Settings]] - Allows you to restrict or replace thoughts.
+* (PH)
 
 ## Advanced Topics
 
-(TBD)
+* (PH) Creating Custom Factions
