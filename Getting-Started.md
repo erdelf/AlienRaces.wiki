@@ -37,6 +37,9 @@ For more advanced users with races that are highly divergent from human norms, i
     <label>colonist</label>
     <race>ExampleAlien</race>
     <defaultFactionType>PlayerColony</defaultFactionType>
+
+    <!-- This is a required field. 13~21 is the default value for Crashlanded player colonists. -->
+    <initialResistanceRange>13~21</initialResistanceRange>
 </PawnKindDef>
 ```
 
