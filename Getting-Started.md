@@ -73,7 +73,14 @@ These are some of the core features of Humanoid Alien Races and that which is us
 * [[Graphic Paths]] - Allows you to use custom graphics for heads, bodies, skulls, and skeletons.
 * [[Style Settings]] - (1.3) Allows you to add, restrict, or disable categories for hair, beards, and tattoos.
 * [[Thought Settings]] - Allows you to restrict or replace thoughts.
-* (PH)
+* [[Relation Settings]] - Allows you to disable or adjust the chances of specific family relations generating for your race, as well as rename specific relationships.
+* [[Race Restriction]] -- Allows you to allow or disallow research projects, apparel, weapons, buildings, recipes, plants, traits, food, animal handling, and WorkGivers. Also lets you add Learning Helper entries triggers when a member of your race joins the colony.
+* [[Compatibility]] - Allows you to set certain properties for your race for compatibility with certain mods.
+* [[Backstories]] - Allows you to create custom backstories for your race.
+* [[PawnBios|PawnBioDef]] - Allows you to create preset characters for your race with specific names and backstories.
+* [[Royalty Compatibility|Royalty-Compatibility]] - Instructions on making your race compatible with Royalty DLC mechanics.
+* [[Miscellaneous|Misc]] - Additional customization options for custom races.
+* [[New Modder Tips & Resources|New-Modder-Tips-and-Resources]] - Helpful information for new modders.
 
 ## Advanced Topics
 
