@@ -63,7 +63,7 @@ A repository with a working example of the above along with some additional comm
 
 # Next Steps
 
-After you've created the scaffolding for your race, you can dive into the specific features of HAR!
+After you've created the scaffolding for your race, you can dive into the specific features of HAR! If you are a new modder in general, be sure to check out the [[New Modder Tips & Resources|New-Modder-Tips-and-Resources]] as well!
 
 ## Intermediate Topics
 
@@ -80,7 +80,6 @@ These are some of the core features of Humanoid Alien Races and that which is us
 * [[PawnBios|PawnBioDef]] - Allows you to create preset characters for your race with specific names and backstories.
 * [[Royalty Compatibility|Royalty-Compatibility]] - Instructions on making your race compatible with Royalty DLC mechanics.
 * [[Miscellaneous|Misc]] - Additional customization options for custom races.
-* [[New Modder Tips & Resources|New-Modder-Tips-and-Resources]] - Helpful information for new modders.
 
 ## Advanced Topics
 
