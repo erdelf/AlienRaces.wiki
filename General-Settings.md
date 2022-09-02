@@ -358,7 +358,7 @@ Adding a list entry using one of the above names will override it. Note that if 
 
 <table>
 <thead>
-<tr><th align="left">Setting</th><th align="left">Default Value</th><th align="left">Description</th></tr>
+<tr><th align="left">Setting</th><th align="left">Default</th><th align="left">Description</th></tr>
 </thead>
 <tbody>
 <tr><td>
@@ -398,10 +398,10 @@ Note that if you are using HD Pawn Rendering, Vanilla Expanded Framework, or sim
 </aliencrowntypes>
 ```
 </td><td>
-<code>Average_Normal</code>
+(See Desc.)
 </td><td>
 Crown types are the head shapes that are used by your race. You can use any of the six vanilla head shapes or define your own custom types. Crown types are arbitrary strings, not references to any Def. However, if a texture matching the specified type is not found, it will cause errors and crash the pawn renderer.<br/><br/>
-If you inherit your race from <code>BasePawn</code>, then by default this list will only contain <code>Average_Normal</code>. If you inherit from <code>HumanRace</code>, your race will inherit the six vanilla crown types. If you do not want this behavior, then you can set the <code>Inherit</code> attribute to <code>false</code>:
+If you inherit your race from <code>BasePawn</code>, then <code>aliencrowntypes</code> will default to <code>Average_Normal</code> only. If you inherit from <code>HumanRace</code>, your race will inherit the six vanilla crown types; if you do not want all of these values, then you can set the <code>Inherit</code> attribute to <code>false</code>:
 
 ```xml
 <aliencrowntypes Inherit="False">
