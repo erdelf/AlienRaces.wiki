@@ -19,7 +19,7 @@ Some basic settings for your race will be set here.
 
 <table>
 <thead>
-<tr><th align="left">Setting</th><th align="left">Default Value</th><th align="left">Description</th></tr>
+<tr><th align="left">Setting</th><th align="left">Default</th><th align="left">Description</th></tr>
 </thead>
 <tbody>
 <tr><td>
@@ -154,7 +154,7 @@ If set, makes it so that members of your race can only sleep on the specified be
 <maxDamageForSocialfight>6</maxDamageForSocialfight>
 ```
 </td><td>
-<code>int.MaxValue</code>
+<code>INTMAX</code>
 </td><td>
 Allows you to limit the amount of melee damage a member of your race can inflict with a single attack in a social fight. Useful for races with powerful unarmed attacks, as ones significantly more powerful than human attacks might inflict serious damage in a social fight.
 </td></tr>
@@ -278,6 +278,84 @@ All tags in this section go into the <code>alienPartGenerator</code> tag, which 
   </alienRace>
 </AlienRace.ThingDef_AlienRace>
 ```
+
+### Color Channels
+
+Sets the color color channels for your race. Color values for each channel are chosen upon pawn generation, so they will be consistent for that pawn throughout its existence.
+
+```xml
+<colorChannels>
+  <li>
+    <name>skin</name>
+    <first Class="AlienRace.ColorGenerator_SkinColorMelanin">
+      <minMelanin>0</minMelanin>
+      <maxMelanin>1</maxMelanin>
+    </first>
+    <second Class="AlienRace.ColorGenerator_CustomAlienChannel">
+      <colorChannel>skin_1</colorChannel>
+    </second>
+  </li>
+  <li>
+    <name>hair</name>
+    <first Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(0.000, 1.000, 0.000, 1.000)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(0, 128, 255, 255)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(0.000, 0.000, 1.000, 1.000)</only>
+        </li>
+      </options>
+    </first>
+    <second Class="ColorGenerator_Single">
+      <color>RGBA(128, 255, 0, 255)</color>
+    </second>
+  </li>
+</colorChannels>
+```
+
+The <code>second</code> part of each channel is not used by default, but is still required. Setting it to white is recommended if you don't intend to use it.
+
+By default, the four color channels are automatically created for vanilla compatibility:
+
+<table>
+<thead>
+<tr><th align="left">Channel</th><th align="left">Value</th></tr>
+</thead>
+<tbody>
+<tr><td>
+<code>base</code>
+</td><td>
+No color application (white)
+</td></tr>
+<tr><td>
+<code>skin</code>
+</td><td>
+Skin color (melanin-based)
+</td></tr>
+<tr><td>
+<code>hair</code>
+</td><td>
+Hair color (vanilla palette)
+</td></tr>
+<tr><td>
+<code>tattoo</code>
+</td><td>
+Tattoo color (vanilla palette)
+</td></tr>
+</tbody>
+</table>
+
+Adding a list entry using one of the above names will override it. Note that if you inherited your race from <code>HumanRace</code>, it will inherit a list entry for <code>skin</code> already; if you want to specify your own, then you should add <code>Inherit="False"</code> to the <code>colorChannels</code> tag.
+
+### Additional Settings
+
 <table>
 <thead>
 <tr><th align="left">Setting</th><th align="left">Default Value</th><th align="left">Description</th></tr>
@@ -373,9 +451,15 @@ If set to <code>true</code>, will use male and female texture variants for the p
 
 ```xml
 <customDrawSize>(1.5, 1.5)</customDrawSize>
-<customHeadDrawSize>(1.25, 1.25)</customHeadDrawSize>
-<customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
-<customPortraitHeadDrawSize>(0.7, 0.7)</customPortraitHeadDrawSize>
+<customHeadDrawSize>
+  (1.25, 1.25)
+</customHeadDrawSize>
+<customPortraitDrawSize>
+  (0.8, 0.8)
+</customPortraitDrawSize>
+<customPortraitHeadDrawSize>
+  (0.7, 0.7)
+</customPortraitHeadDrawSize>
 ```
 </td><td>
 <code>(1.0, 1.0)</code>
@@ -427,79 +511,6 @@ Determines the <code>BodyPartDef</code> that should be used to determine whether
 <code>40</code>
 </td><td>
 Determines the age at which members of your race have their hair turn gray.
-</td></tr>
-<tr><td>
-
-```xml
-<colorChannels>
-  <li>
-    <name>skin</name>
-    <first Class="AlienRace.ColorGenerator_SkinColorMelanin">
-      <minMelanin>0</minMelanin>
-      <maxMelanin>1</maxMelanin>
-    </first>
-    <second Class="AlienRace.ColorGenerator_CustomAlienChannel">
-      <colorChannel>skin_1</colorChannel>
-    </second>
-  </li>
-  <li>
-    <name>hair</name>
-    <first Class="ColorGenerator_Options">
-      <options>
-        <li>
-          <weight>10</weight>
-          <only>RGBA(0.000, 1.000, 0.000, 1.000)</only>
-        </li>
-        <li>
-          <weight>10</weight>
-          <only>RGBA(0, 128, 255, 255)</only>
-        </li>
-        <li>
-          <weight>10</weight>
-          <only>RGBA(0.000, 0.000, 1.000, 1.000)</only>
-        </li>
-      </options>
-    </first>
-    <second Class="ColorGenerator_Single">
-      <color>RGBA(128, 255, 0, 255)</color>
-    </second>
-  </li>
-</colorChannels>
-```
-</td><td>
-(See Desc.)
-</td><td>
-Sets the color color channels for your race. Color values for each channel are chosen upon pawn generation, so they will be consistent for that pawn throughout its existence.<br/><br/>
-The <code>second</code> part of each channel is not used by default, but is still required. Setting it to white is recommended if you don't intend to use it.<br/><br/>
-By default, the four color channels are automatically created for vanilla compatibility:<br/><br/>
-<table>
-<thead>
-<tr><th align="left">Channel</th><th align="left">Value</th></tr>
-</thead>
-<tbody>
-<tr><td>
-<code>base</code>
-</td><td>
-No color application (white)
-</td></tr>
-<tr><td>
-<code>skin</code>
-</td><td>
-Skin color (melanin-based)
-</td></tr>
-<tr><td>
-<code>hair</code>
-</td><td>
-Hair color (vanilla palette)
-</td></tr>
-<tr><td>
-<code>tattoo</code>
-</td><td>
-Tattoo color (vanilla palette)
-</td></tr>
-</tbody>
-</table>
-<br/>Adding a list entry using one of the above names will override it. Note that if you inherited your race from <code>HumanRace</code>, it will inherit a list entry for <code>skin<code> already; if you want to specify your own, then you should add <code>Inherit="False"</code> to the <code>colorChannels</code> tag.
 </td></tr>
 </table>
 
