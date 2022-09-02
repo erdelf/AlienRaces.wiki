@@ -4,11 +4,11 @@ All of the settings specified in this page go inside the `<generalSettings>` tag
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
-    <alienRace>
-        <generalSettings>
-            <!-- General settings go here. -->
-        </generalSettings>
-    </alienRace>
+  <alienRace>
+    <generalSettings>
+      <!-- General settings go here. -->
+    </generalSettings>
+  </alienRace>
 </AlienRace.ThingDef_AlienRace>
 ```
 
@@ -36,31 +36,31 @@ Sets the gender balance of your race. (For example, a <code>maleGenderProbabilit
 
 ```xml
 <forcedRaceTraitEntries>
-    <li>
-        <defName>NaturalMood</defName>
-        <degree>2</degree>
-        <chance>50</chance>
-        <commonalityMale>50</commonalityMale>
-        <commonalityFemale>20</commonalityFemale>
-    </li>
-    <li>
-        <defName>Nerves</defName>
-        <degree>2</degree>
-        <chance>50</chance>
-        <commonalityMale>50</commonalityMale>
-    </li>
-    <li>
-        <defName>Beauty</defName>
-        <degree>2</degree>
-        <chance>50</chance>
-    </li>
-    <li>
-        <defName>Gay</defName>
-        <chance>50</chance>
-    </li>
-    <li>
-        <defName>Psychopath</defName>
-    </li>
+  <li>
+    <defName>NaturalMood</defName>
+    <degree>2</degree>
+    <chance>50</chance>
+    <commonalityMale>50</commonalityMale>
+    <commonalityFemale>20</commonalityFemale>
+  </li>
+  <li>
+    <defName>Nerves</defName>
+    <degree>2</degree>
+    <chance>50</chance>
+    <commonalityMale>50</commonalityMale>
+  </li>
+  <li>
+    <defName>Beauty</defName>
+    <degree>2</degree>
+    <chance>50</chance>
+  </li>
+  <li>
+    <defName>Gay</defName>
+     <chance>50</chance>
+  </li>
+  <li>
+    <defName>Psychopath</defName>
+  </li>
 </forcedRaceTraitEntries>
 ```
 </td><td>
@@ -72,18 +72,18 @@ Adds forced traits to your race, optionally with a specified chance and/or gende
 
 ```xml
 <disallowedTraits>
-    <li>
-        <defName>Beauty</defName>
-        <degree>2</degree>
-        <chance>50</chance>
-    </li>
-    <li>
-        <defName>Gay</defName>
-        <chance>50</chance>
-    </li>
-    <li>
-        <defName>Psychopath</defName>
-    </li>
+  <li>
+    <defName>Beauty</defName>
+    <degree>2</degree>
+    <chance>50</chance>
+  </li>
+  <li>
+    <defName>Gay</defName>
+    <chance>50</chance>
+  </li>
+  <li>
+    <defName>Psychopath</defName>
+  </li>
 </disallowedTraits>
 ```
 </td><td>
@@ -116,19 +116,19 @@ Disables age-related ailments from affecting your race, such as Bad Back, Frail,
 
 ```xml
 <chemicalSettings>
-    <li>
-        <chemical>Smokeleaf</chemical>
-        <reactions>
-            <li Class="IngestionOutcomeDoer_GiveHediff">
-                <hediffDef>LungFailure</hediffDef>
-                <severity>0.75</severity>
-            </li>
-        </reactions>
-    </li>
-    <li>
-        <chemical>Luciferium</chemical>
-        <ingestible>false</ingestible>
-    </li>
+  <li>
+    <chemical>Smokeleaf</chemical>
+    <reactions>
+      <li Class="IngestionOutcomeDoer_GiveHediff">
+        <hediffDef>LungFailure</hediffDef>
+        <severity>0.75</severity>
+      </li>
+    </reactions>
+  </li>
+  <li>
+    <chemical>Luciferium</chemical>
+    <ingestible>false</ingestible>
+  </li>
 </chemicalSettings>
 ```
 </td><td>
@@ -182,8 +182,8 @@ If set to <code>true</code>, then humans will not have xenophobic or xenophilic 
 
 ```xml
 <notXenophobistTowards>
-    <li>OtherAlien</li>
-    <li>AnotherAlien</li>
+  <li>OtherAlien</li>
+  <li>AnotherAlien</li>
 </notXenophobistTowards>
 ```
 </td><td>
@@ -215,13 +215,13 @@ If set to <code>true</code>, copies all entries from the HumanRace <code>recipes
 
 ```xml
 <lovinIntervalHoursFromAge>
-    <points>
-        <li>(16, 1.5)</li>
-        <li>(22, 1.5)</li>
-        <li>(30, 4)</li>
-        <li>(50, 12)</li>
-        <li>(75, 36)</li>
-    </points>
+  <points>
+    <li>(16, 1.5)</li>
+    <li>(22, 1.5)</li>
+    <li>(30, 4)</li>
+    <li>(50, 12)</li>
+    <li>(75, 36)</li>
+  </points>
 </lovinIntervalHoursFromAge>
 ```
 </td><td>
@@ -243,15 +243,15 @@ Determines whether your race sleeps on beds at all. If set to <code>false</code>
 
 ```xml
 <factionRelations>
-    <li>
-        <factions>
-           <li>FactionExample</li>
-        </factions>
-        <goodwill>
-           <min>-100</min>
-           <max>100</max>
-        </goodwill>
-    </li>               
+  <li>
+    <factions>
+      <li>FactionExample</li>
+    </factions>
+    <goodwill>
+      <min>-100</min>
+      <max>100</max>
+    </goodwill>
+  </li>               
 </factionRelations>
 ```
 </td><td>
@@ -269,152 +269,239 @@ All tags in this section go into the <code>alienPartGenerator</code> tag, which 
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
-    <alienRace>
-        <generalSettings>
-            <alienPartGenerator>
-                <!-- Alien part generator settings go here -->
-            </alienPartGenerator>
-        </generalSettings>
-    </alienRace>
+  <alienRace>
+    <generalSettings>
+      <alienPartGenerator>
+        <!-- Alien part generator settings go here -->
+      </alienPartGenerator>
+    </generalSettings>
+  </alienRace>
 </AlienRace.ThingDef_AlienRace>
 ```
-
-The first setting in here is the `crownTypes` for the headpath search (this will be further explained in [[graphic paths | Graphic-Paths]]. It is a list and per default set to only contain `Average_Normal`. It is a great way to add more variants of head shapes.
-
-```xml
-                <aliencrowntypes>
-                    <li>Average_Normal</li>
-                    <li>Test_letsWriteSomethingElseHere</li>
-                </aliencrowntypes>
-```
-
-Then we have the allowed `bodyTypes`. This is really helpful if you don't want to use all vanilla bodytypes.
-If you enter a list, the `bodyTypes` of your race will be restricted to the listed ones.
-
-Alternatively, you can also [[specify a custom bodyType specific to your race|Misc#custom-bodytypes]].
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Default Value</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
 
 ```xml
-            <alienbodytypes>
-                <li>Hulk</li>
-                <li>Thin</li>
-                <li>YourRaceBody</li>
-            </alienbodytypes>
+<borderScale>2.0</borderScale>
 ```
-
-Next is `useGenderedHeads` and `useGenderedBodies`. This basically just says if males and females should have different paths to heads or bodies. There are two states; `true` or `false`. _(Default beeing true and false respectively)_
+</td><td>
+<code>1.0</code>
+</td><td>
+<strong>RimWorld v1.3 and later</strong><br/><br/>
+Sets the physical dimensions of the pawn atlas (render cache) for your race. Increasing this is only necessary if you have very large drawSizes or BodyAddons that get clipped off.<br/><br/>
+Note that if you are using HD Pawn Rendering, Vanilla Expanded Framework, or similar mods to disable the pawn render cache, then this setting will have no effect (but also won't be necessary).
+</td></tr>
+<tr><td>
 
 ```xml
-            <useGenderedHeads>false</useGenderedHeads>
-            <useGenderedBodies>true</useGenderedBodies>
+<atlasScale>2</atlasScale>
 ```
-
-It is also possible to set a `customDrawSize`. This will change the size of the pawn being drawn, **with (1.0, 1.0) being default values**. There is also a separate value for portrait draw size. You can also set the head sizes if you want different ones for the heads.
+</td><td>
+<code>1</code>
+</td><td>
+<strong>RimWorld v1.3 and later</strong><br/><br/>
+Sets the resolution scale of the pawn atlas (render cache). Increasing this value will reduce the blurriness of pawns, especially when you are using mods such as Camera+ to zoom in further than vanilla would normally allow. However, this will also result in an exponential increase in the amount of memory taken up by your pawns.<br/><br/>
+Note that if you are using HD Pawn Rendering, Vanilla Expanded Framework, or similar mods to disable the pawn render cache, then this setting will have no effect (but also won't be necessary).
+</td></tr>
+<tr><td>
 
 ```xml
-            <customDrawSize>(1.5, 1.5)</customDrawSize>
-            <customHeadDrawSize>(1.25, 1.25)</customHeadDrawSize>
-            <customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
-            <customPortraitHeadDrawSize>(0.7, 0.7)</customPortraitHeadDrawSize>
+<aliencrowntypes>
+  <li>Average_Normal</li>
+  <li>Average_Wide</li>
+  <li>Average_Pointy</li>
+  <li>Narrow_Normal</li>
+  <li>Narrow_Pointy</li>
+  <li>Narrow_Wide</li>
+</aliencrowntypes>
 ```
-
-With custom drawsizes there is also sometimes the problem of misaligned heads.
+</td><td>
+<code>Average_Normal</code>
+</td><td>
+Crown types are the head shapes that are used by your race. You can use any of the six vanilla head shapes or define your own custom types. Crown types are arbitrary strings, not references to any Def. However, if a texture matching the specified type is not found, it will cause errors and crash the pawn renderer.<br/><br/>
+If you inherit your race from <code>BasePawn</code>, then by default this list will only contain <code>Average_Normal</code>. If you inherit from <code>HumanRace</code>, your race will inherit the six vanilla crown types. If you do not want this behavior, then you can set the <code>Inherit</code> attribute to <code>false</code>:
 
 ```xml
-            <headOffset>(0.25, 0.15)</headOffset>
+<aliencrowntypes Inherit="False">
+  <li>MyCustomCrownType</li>
+</aliencrowntypes>
 ```
-
-There's also the option to do it per facing.
+</td></tr>
+<tr><td>
 
 ```xml
-          <headOffsetDirectional>
-            <north>(0.0, 0.1)</north>
-            <south>(0.0, 0.1)</south>
-            <east>(-0.1, 0.1)</east>
-            <west>(0.1, 0.1)</west>
-          </headOffsetDirectional>
+<alienbodytypes>
+  <li>Male</li>
+  <li>Female</li>
+  <li>Thin</li>
+  <li>Hulk</li>
+  <li>Fat</li>
+</alienbodytypes>
 ```
-
-
-In case the race also has a custom head body part, you can specify it here.
+</td><td>
+(As Shown)
+</td><td>
+Specifies the body shapes that can be used by your race. These values are the <code>defName</code>s of <code>BodyTypeDef</code>s. Vanilla body types can be seen in <code>Core/Defs/Misc/BodyTypeDefs</code>.<br/><br/>
+You can create custom body shapes by defining your own <code>BodyTypeDef</code>s and listing them here.<br/><br/>
+As with crown types, if you inherited your race from <code>HumanRace</code>, then you will also inherit all five vanilla body types (as well as any modded body types that are patched into humans). In order to prevent this, you need to use <code>Inherit="False"</code> (see above).
+</td></tr>
+<tr><td>
 
 ```xml
-            <headBodyPartDef>AlienHead</headBodyPartDef>
+<useGenderedHeads>false</useGenderedHeads>
 ```
+</td><td>
+<code>true</code>
+</td><td>
+If set to <code>false</code>, uses the same textures for male and female pawn heads. Vanilla humans use gendered heads; if you disable this, then you will need to provide custom head textures as all vanilla head textures are gendered.
+</td></tr>
+<tr><td>
 
-You can also define at which age the hair of your pawns gets grey/gray. *(human: `40`)*
 ```xml
-            <getsGreyAt>50</getsGreyAt> 
+<useGenderedBodies>true</useGenderedBodies>
 ```
+</td><td>
+<code>false</code>
+</td><td>
+If set to <code>true</code>, will use male and female texture variants for the pawn body. Vanilla humans do not use gendered bodies; if you enable this, then you will need to provide custom body textures as all vanilla body textures are non-gendered.
+</td></tr>
+<tr><td>
 
-For consistent coloring on the pawn, a channel system was introduced.
-You can declare the channels here and they will be used for hair and skin, and you can use them in the coloring for the bodyaddons.
-The colorgenerators are only evaluated once per pawn, so they will be consistent across the pawn.
-The following 4 channels are predefined but can be overriden, just use the same name in your xml like in the example:
+```xml
+<customDrawSize>(1.5, 1.5)</customDrawSize>
+<customHeadDrawSize>(1.25, 1.25)</customHeadDrawSize>
+<customPortraitDrawSize>(0.8, 0.8)</customPortraitDrawSize>
+<customPortraitHeadDrawSize>(0.7, 0.7)</customPortraitHeadDrawSize>
+```
+</td><td>
+<code>(1.0, 1.0)</code>
+</td><td>
+Allow you to scale the size of your race's pawn heads and bodies smaller or larger. Headwear and apparel will always match the drawSize of the head and body, respectively.<br/><br/>
+Note that changing the drawSize of heads or bodies may cause rendering misalignment due to the fact that the scale is done with the center of the texture as the anchor point. See <code>headOffset</code> below.
+</td></tr>
+<tr><td>
 
-| Channel       | Value         |
-| ------------- |:-------------:|
-| base          | no recoloring |
-| skin          | skin color    |
-| hair          | hair color    |
-| tattoo        | tattoo color  |
+```xml
+<headOffset>(0.25, 0.15)</headOffset>
+```
+</td><td>
+<code>(0.0, 0.0)</code>
+</td><td>
+Changes the relative position of the head relative to the body, usually used to correct alignment issues caused by changing head or body drawSize.
+</td></tr>
+<tr><td>
 
-The color system works on a 0.0 to 1.0 scale, in RGBA.
+```xml
+<headOffsetDirectional>
+    <north>(0.0, 0.1)</north>
+    <south>(0.0, 0.1)</south>
+    <east>(-0.1, 0.1)</east>
+    <west>(0.1, 0.1)</west>
+</headOffsetDirectional>
+```
+</td><td>
+<code>(0.0, 0.0)</code>
+</td><td>
+Changes the relative position of the head relative to the body, adjusting each direction individually. Omitting a direction will cause it to default to <code>0.0, 0.0</code>.
+</td></tr>
+<tr><td>
 
-RGB means Red, Green, Blue, and A means Alpha, or Opacity. This makes Red (1.000, 0.000, 0.000, 1). This can be exchanged for a 0-255 scale, meaning the color blue would be (0,0,255,255). Remember this, as it's a common problem.
+```xml
+<headBodyPartDef>AlienHead</headBodyPartDef>
+```
+</td><td>
+<code>Head</code>
+</td><td>
+Determines the <code>BodyPartDef</code> that should be used to determine whether your race's pawns have been visually decapitated.
+</td></tr>
+<tr><td>
 
+```xml
+<getsGreyAt>50</getsGreyAt>
+```
+</td><td>
+<code>40</code>
+</td><td>
+Determines the age at which members of your race have their hair turn gray.
+</td></tr>
+<tr><td>
 
 ```xml
 <colorChannels>
-    <li>
-        <name>skin</name>
-        <first Class="ColorGenerator_Options">
-            <options>
-                <li>
-                    <weight>10</weight>
-                    <only>RGBA(0.000, 1.000, 0.000, 1.000)</only>
-                </li>
-                <li>
-                    <weight>10</weight>
-                    <only>RGBA(0.000, 0.500, 1.000, 1.000)</only>
-                </li>
-                <li>
-                    <weight>10</weight>
-                    <only>RGBA(0.000, 0.000, 1.000, 1.000)</only>
-                </li>
-            </options>
-        </first>
-        <second Class="ColorGenerator_Options">
-            <options>
-                <li>
-                    <weight>10</weight>
-                    <only>RGBA(0.500, 1.000, 0.000, 1.000)</only>
-                </li>
-            </options>
-        </second>
-    </li>
+  <li>
+    <name>skin</name>
+    <first Class="AlienRace.ColorGenerator_SkinColorMelanin">
+      <minMelanin>0</minMelanin>
+      <maxMelanin>1</maxMelanin>
+    </first>
+    <second Class="AlienRace.ColorGenerator_CustomAlienChannel">
+      <colorChannel>skin_1</colorChannel>
+    </second>
+  </li>
+  <li>
+    <name>hair</name>
+    <first Class="ColorGenerator_Options">
+      <options>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(0.000, 1.000, 0.000, 1.000)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(0, 128, 255, 255)</only>
+        </li>
+        <li>
+          <weight>10</weight>
+          <only>RGBA(0.000, 0.000, 1.000, 1.000)</only>
+        </li>
+      </options>
+    </first>
+    <second Class="ColorGenerator_Single">
+      <color>RGBA(128, 255, 0, 255)</color>
+    </second>
+  </li>
 </colorChannels>
 ```
-
-You can also refer to a different channel while declaring a new one, for example if you wanted to have the hair channel have the same first color as the second skin channel color, you would declare it like this.
-
-```xml
-<colorChannels>
-    <li>
-        <name>hair</name>
-        <first Class="AlienRace.ColorGenerator_CustomAlienChannel">
-            <colorChannel>skin_2</colorChannel>
-        </first>
-        <second Class="ColorGenerator_Options">
-            <options>
-                <li>
-                    <weight>10</weight>
-                    <only>RGBA(0.500, 1.000, 0.000, 1.000)</only>
-                </li>
-            </options>
-        </second>
-    </li>
-</colorChannels>
-```
+</td><td>
+(See Desc.)
+</td><td>
+Sets the color color channels for your race. Color values for each channel are chosen upon pawn generation, so they will be consistent for that pawn throughout its existence.<br/><br/>
+The <code>second</code> part of each channel is not used by default, but is still required. Setting it to white is recommended if you don't intend to use it.<br/><br/>
+By default, the four color channels are automatically created for vanilla compatibility:<br/><br/>
+<table>
+<thead>
+<tr><th align="left">Channel</th><th align="left">Value</th></tr>
+</thead>
+<tbody>
+<tr><td>
+<code>base</code>
+</td><td>
+No color application (white)
+</td></tr>
+<tr><td>
+<code>skin</code>
+</td><td>
+Skin color (melanin-based)
+</td></tr>
+<tr><td>
+<code>hair</code>
+</td><td>
+Hair color (vanilla palette)
+</td></tr>
+<tr><td>
+<code>tattoo</code>
+</td><td>
+Tattoo color (vanilla palette)
+</td></tr>
+</tbody>
+</table>
+<br/>Adding a list entry using one of the above names will override it. Note that if you inherited your race from <code>HumanRace</code>, it will inherit a list entry for <code>skin<code> already; if you want to specify your own, then you should add <code>Inherit="False"</code> to the <code>colorChannels</code> tag.
+</td></tr>
+</table>
 
 ### BodyAddons
 
@@ -426,15 +513,15 @@ BodyAddons are listed in the <code>bodyAddons</code> tag inside of <code>alienPa
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
-    <alienRace>
-        <generalSettings>
-            <alienPartGenerator>
-                <bodyAddons>
-                    <!-- Body addons are listed here -->
-                </bodyAddons>
-            </alienPartGenerator>
-        </generalSettings>
-    </alienRace>
+  <alienRace>
+    <generalSettings>
+      <alienPartGenerator>
+        <bodyAddons>
+          <!-- Body addons are listed here -->
+        </bodyAddons>
+      </alienPartGenerator>
+    </generalSettings>
+  </alienRace>
 </AlienRace.ThingDef_AlienRace>
 ```
 
