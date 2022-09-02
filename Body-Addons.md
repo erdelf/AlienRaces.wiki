@@ -1,17 +1,40 @@
-## BodyAddons
+*(This is a sub-page of [[General Settings|General-Settings]].)*
 
-You can also add body addons to your race.
-You may be familiar with the old tail drawer; this is basically an extension of that.
-It draws additional bodyparts on the body of your race.
+BodyAddons are used to render additional visible body parts on members of your race, such as distinctive ears, tails, horns, or other distinguishing features. This feature is an extension of the tail drawer in early versions of this framework.
 
-Features of that include texture variants, alternate textures based on hediffs (like installed bodyparts), various offsets and hiding when the linked bodypart is missing.
+BodyAddons are listed in the <code>bodyAddons</code> tag inside of <code>alienPartGenerator</code>.
 
 ```xml
-            <bodyAddons>
-                <li>
-                </li>
-            </bodyAddons>
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <generalSettings>
+      <alienPartGenerator>
+        <bodyAddons>
+          <!-- Body addons are listed here -->
+        </bodyAddons>
+      </alienPartGenerator>
+    </generalSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
 ```
+
+You can create any number of BodyAddons simply by creating a <code>&lt;li&gt;</code> tag for each one:
+
+```xml
+<bodyAddons>
+  <li>
+    <!-- Settings for first BodyAddon -->
+  </li>
+  <li>
+    <!-- Settings for second BodyAddon -->
+  </li>
+  <li>
+    <!-- Settings for third BodyAddon, and so on... -->
+  </li>
+</bodyAddons>
+```
+
+## Settings
 
 First we set the path of the image
 
