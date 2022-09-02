@@ -512,6 +512,7 @@ Determines the <code>BodyPartDef</code> that should be used to determine whether
 </td><td>
 Determines the age at which members of your race have their hair turn gray.
 </td></tr>
+</tbody>
 </table>
 
 ### BodyAddons
