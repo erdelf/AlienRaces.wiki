@@ -55,6 +55,18 @@ MyBodyAddon3_north.png
 etc.
 ```
 
+Color masks can also be used for BodyAddons by using standard Graphic_Multi mask naming:
+
+```
+MyBodyAddon_northm.png
+MyBodyAddon1_northm.png
+MyBodyAddon2_northm.png
+MyBodyAddon3_northm.png
+etc.
+```
+
+BodyAddons support both single and dual color masks, using red (<code>#FF0000</code>) for the <code>first</code> color in the channel, green (<code>#00FF00</code>) for the <code>second</code> color in the channel, and black (<code>#000000</code>) for no color.
+
 ### Optional Settings
 
 <table>
