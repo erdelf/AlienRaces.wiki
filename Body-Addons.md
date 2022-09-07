@@ -321,7 +321,7 @@ By default, backstory overrides have priority over hediff-based overrides. You c
 </td><td>
 Sets the draw position offsets for this BodyAddon based on pawn facing direction.<br/><br/>
 Each list does not have to be exhaustive; for a missing body type or crown type, either the first entry in the list will be used as the default or, if the list is empty or omitted, Vector2.zero (0,0).<br/><br/>
-<code>portraitBodyTypes</code> and <portraitCrownTypes> are optional and should only be used if the alignment on portraits is off. If omitted, the regular <code>bodyTypes</code> and <code>crownTypes</code> or their defaults will be used instead.
+<code>portraitBodyTypes</code> and <code>portraitCrownTypes</code> are optional and should only be used if the alignment on portraits is off. If omitted, the regular <code>bodyTypes</code> and <code>crownTypes</code> or their defaults will be used instead.
 </td></tr>
 <tr><td>
 
