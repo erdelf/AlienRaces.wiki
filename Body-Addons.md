@@ -34,312 +34,333 @@ You can create any number of BodyAddons simply by creating a <code>&lt;li&gt;</c
 </bodyAddons>
 ```
 
-## Settings
+## Basic Settings
 
-First we set the path of the image
 
-```xml
-                <path>Things/Tails/Tail</path>
-```
-
-Now, it searches for the tail at that specific path
-
-`Things/Tails/Tail`
-
-If you want to add more texture variants, simply add a number to your textures name.
-
-`Things/Tails/Tail1`
-`Things/Tails/Tail2`
-`etc.`
-
-Let's link a bodypart to it so it can be hidden if that bodypart gets lost.
+### Texture Path (Required)
 
 ```xml
-                <bodyPart>Tail</bodyPart>
-```
-Notice that you can use a bodyPart custom label to identify it. It's helpful for bodyparts that appear twice or more in the body definition.
-```xml
-                <bodyPart>right eye</bodyPart>
+<path>Path/To/Texture/MyBodyAddon</path>
 ```
 
-Now we determine if the bodyaddon is in front or behind the body (for north any layering info is mirrored).
+Sets the path to your BodyAddon's textures. Uses the <code>Graphic_Multi</code> loader, meaning that textures are directional and the loader will look for files with <code>_north</code>, <code>_south</code>, <code>_east</code>, and <code>_west</code>, though if you omit <code>_west</code>, then the <code>_east</code> texture will automatically be mirrored. This is the only required field for a BodyAddon.<br/><br/>
 
-```xml
-                <inFrontOfBody>false</inFrontOfBody>
+You can also add variant textures for your BodyAddons simply by appending numbers to additional variants:
+
+```
+MyBodyAddon_north.png
+MyBodyAddon1_north.png
+MyBodyAddon2_north.png
+MyBodyAddon3_north.png
+etc.
 ```
 
-If you want the addon to not mirror (so north has the part in front).
+### Optional Settings
 
-```xml
-                <layerInvert>false</layerInvert>
-```
-
-For more precise aligning, use the layerOffset
-
-```xml
-                <layerOffset>0.02</layerOffset>
-```
-
-We can also angle the bodypart
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Default</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
 
 ```xml
-                <angle>20</angle>
+<bodyPart>CustomBodyPart</bodyPart>
 ```
-
-Usually the body addon is associated somewhere around the body, but it is also possible to align it with the head.
+or
 ```xml
-                <alignWithHead>true</alignWithHead>
+<bodyPart>left ear</bodyPart>
 ```
-
-You can also specify custom drawsizes for your addons, and if these are scaled with current pawn draw size.
-For horizontal rotations, those are by default switched.
-
-```xml
-                <drawSize>(1.25,0.8)</drawSize>
-                <drawSizePortrait>(1.25,0.8)</drawSizePortrait>
-                <drawRotated>false</drawRotated>
-                <scaleWithPawnDrawsize>true</scaleWithPawnDrawsize>
-```
-
-If your bodyaddon is in the lower body section, you probably want to hide it while in bed.
-```xml
-                <drawnInBed>false</drawnInBed>
-```
-
-Your bodyaddon might not make much sense being drawn when the corpse is desiccated.
-```xml
-                <drawnDesiccated>false</drawnDesiccated>
-```
-
-
-For coloring, you can use the previously declared color channels.
-Again `base` (no coloration), `skin`, `hair` and `tattoo` are automatically created.
+</td><td>
+(None)
+</td><td>
+If set, hides this BodyAddon if the specified body part is destroyed or cut off.<br/><br/>
+Can designate either the <code>def</code> or <code>label</code> node inside a race's BodyDef.
+</td></tr>
+<tr><td>
 
 ```xml
-                <colorChannel>skin</colorChannel>
+<inFrontOfBody>true</inFrontOfBody>
 ```
-
-In the case where you have multiple variants and you want multiple bodyparts to have the same variant selection, you can link your variantindex with the previous bodypart in the list.
+</td><td>
+<code>false</code>
+</td><td>
+If set to <code>true</code>, then attempts to render this BodyAddon in front of the body by default, and behind if the pawn is facing north.<br/><br/>
+Specifically, this will add <code>0.3</code> to the BodyAddon's y-axis offset while the pawn is facing south and subtract <code>0.3</code> while it is facing north.
+</td></tr>
+<tr><td>
 
 ```xml
-                <linkVariantIndexWithPrevious>true</linkVariantIndexWithPrevious>
+<layerInvert>false</layerInvert>
 ```
-
-In the case you want the body addon to change graphics based on hediffs, you can do that as well.
-You can use the hediffname as tag name.
-Variants here work independently of the original, so you don't have to keep the same number of variants.
+</td><td>
+<code>true</code>
+</td><td>
+By default, the y-axis offset of BodyAddons is inverted when a pawn is facing north. If this is set to <code>false</code>, then the y-offset will not be inverted.
+</td></tr>
+<tr><td>
 
 ```xml
-                <hediffGraphics>
-                    <BionicTail>Things/Tails/TailXBionic</BionicTail>
-                    <BionicSuperTail>Things/Tails/TailXBionicSuper</BionicSuperTail>
-                </hediffGraphics>
+<layerOffset>0.02</layerOffset>
 ```
-
-Alternatively, you can have different graphics depending on an hediff severity.
-```xml
-                <hediffGraphics>
-                    <Frostbite>
-                        <path>Things/Tails/TailMinorFrostBite</path>
-                        <severity>
-                           <a0.8>Things/Tails/TailExtremeFrostBite</a0.8>
-                           <a0.5>Things/Tails/TailMajorFrostBite</a0.5>
-                           <a0.2>Things/Tails/TailMinorFrostBite</a0.2>
-                        </severity>
-                    </Frostbite>
-                </hediffGraphics>
-```
-Notice severities are listed in a decreasing order and their tags begin with an 'a'. It's mandatory for the hediff graphics to apply properly.
-
-You can also do the same for backstory dependant graphics.
-
+</td><td>
+<code>0.0</code>
+</td><td>
+<strong>RimWorld v1.2 and earlier only</strong><br/><br/>
+Allows for precise control of y-axis offset. Replaced by the <code>offsets</code> tag in RimWorld 1.3 and later.
+</td></tr>
+<tr><td>
 
 ```xml
-                <backstoryGraphics>
-                    <YouthSoldier>Things/Tails/TailXYouthSoldier</YouthSoldier>
-                    <Winerunner>Things/Tails/TailXWinerunner</Winerunner>
-                </backstoryGraphics>
+<angle>20</angle>
 ```
-
-By default, backstory graphics are prioritized over hediff graphics, however, this order can be changed with the prioritization tag
+</td><td>
+<code>0</code>
+</td><td>
+Sets a rotational offset for this BodyAddon.<br/><br/>
+Warning: In the current version of HAR, this value is ignored (set to 0) for north facings and inverted for east facings. This feature is slightly untested and is mainly available as a code hook.
+</td></tr>
+<tr><td>
 
 ```xml
-		<prioritization>
-			<li>Hediff</li>
-			<li>Backstory</li>
-		</prioritization>
+<alignWithHead>true</alignWithHead>
 ```
-Now.. drawing additional parts on the body of course needs a few offsets to determine where you want it.
-Sadly, a lot changes between different body- and crowntypes.
-
-So, the offsets are based on pawn rotation, bodytype and crowntype.
-It's important to note that bodytype and crowntype offsets are added onto each other.
-
-You can also set directional layeroffsets here.
+</td><td>
+<code>false</code>
+</td><td>
+If set to <code>true</code>, adds the head positional offset to the draw position of this BodyAddon.
+</td></tr>
+<tr><td>
 
 ```xml
-                <offsets>
-                    <south>
-                        <layerOffset>0.25</layerOffset>
-                        <bodyTypes>
-                            <Male>(0.42,-0.22)</Male>
-                            <Female>(0.42,-0.22)</Female>
-                            <Fat>(0.42,-0.22)</Fat>
-                            <Thin>(0.42,-0.22)</Thin>
-                        </bodyTypes>
-                        <crownTypes>
-                            <Average_Normal>(0.42,-0.22)</Average_Normal>
-                        </crownTypes>
-                    </south>
-                    <north>
-                        <bodyTypes>
-                            <Male>(0,-0.55)</Male>
-                            <Female>(0,-0.55)</Female>
-                            <Fat>(0,-0.55)</Fat>
-                            <Thin>(0,-0.55)</Thin>
-                        </bodyTypes>
-                        <crownTypes>
-                            <Average_Normal>(0.55,-0.55)</Average_Normal>
-                        </crownTypes>
-                    </north>
-                    <east>
-                        <bodyTypes>
-                            <Male>(-0.42,-0.22)</Male>
-                            <Female>(-0.42,-0.22)</Female>
-                            <Fat>(-0.42,-0.22)</Fat>
-                            <Thin>(-0.42,-0.22)</Thin>
-                        </bodyTypes>
-                        <crownTypes>
-                            <Average_Normal>(-0.42, 0.22)</Average_Normal>
-                        </crownTypes>
-                    </east>
-                </offsets>
+<drawSize>(1.25,0.8)</drawSize>
 ```
-
-It is also to note that on the colonist bar in the portraits offsets are a bit different than in the normal game, so you can set the offsets separately in this section as well.
-Following is a snippet from above with slightly changed portrait offsets added.
+</td><td>
+<code>(1.0,1.0)</code>
+</td><td>
+Sets the default draw size of this BodyAddon in tile units.
+</td></tr>
+<tr><td>
 
 ```xml
-                        <bodyTypes>
-                            <Male>(0.42,-0.22)</Male>
-                            <Female>(0.42,-0.22)</Female>
-                            <Fat>(0.42,-0.22)</Fat>
-                            <Thin>(0.42,-0.22)</Thin>
-                        </bodyTypes>
-                        <portraitBodyTypes>
-                            <Male>(0.43,-0.21)</Male>
-                            <Female>(0.52,-0.12)</Female>
-                            <Fat>(0.902,-0.42)</Fat>
-                            <Thin>(0.22,-0.12)</Thin>
-                        </portraitBodyTypes>
-                        <crownTypes>
-                            <Average_Normal>(0.42,-0.22)</Average_Normal>
-                        </crownTypes>
-                        <portraitCrownTypes>
-                            <Average_Normal>(0.5,-0.2)</Average_Normal>
-                        </portraitCrownTypes>
+<drawSizePortrait>
+  (1.25,0.8)
+</drawSizePortrait>
 ```
-
-It is also possible for bodyaddons to only appear when a certain backstory is there.
-The value is the identifier, which is the defName for custom backstories.
+</td><td>
+<code>(0.0,0.0)</code>
+</td><td>
+Sets the draw size of this BodyAddon when drawn in a portrait, such as on the top colonist bar. If this value is set to the default value of <code>Vector2.zero</code>, then the regular <code>drawSize</code> will be used instead.
+</td></tr>
+<tr><td>
 
 ```xml
-                <backstoryRequirement>Backstory001</backstoryRequirement>
+<drawRotated>false</drawRotated>
 ```
-
-It is also possible to change the default shaderType for these bodyaddons (_default: **Cutout**_). Please note that if a mask is found, the framework will automatically use CutoutComplex, as it is the only one with mask support.
+</td><td>
+<code>true</code>
+</td><td>
+By default, BodyAddons will use different textures for each pawn direction. If this is set to <code>false</code>, then the North graphic will be used for all directions.
+</td></tr>
+<tr><td>
 
 ```xml
-                <shaderType>Transparent</shaderType>
+<scaleWithPawnDrawsize>
+  true
+</scaleWithPawnDrawsize>
 ```
-
-You can also make it hidden under specific clothing, based on tags or bodypartgroups.
+</td><td>
+<code>false</code>
+</td><td>
+If enabled, then the draw size of this BodyAddon is multiplied by your race's <code>customDrawSize</code>, <code>customHeadDrawSize</code>, <code>customPortraitDrawSize</code>, or <code>customPortraitHeadDrawSize</code> as appropriate.
+</td></tr>
+<tr><td>
 
 ```xml
-                <hiddenUnderApparelTag>
-                      <li>HideThisShit</li>
-                </hiddenUnderApparelTag>
-                <hiddenUnderApparelFor>
-                      <li>FullHead</li>
-                </hiddenUnderApparelFor>
+<drawnInBed>false</drawnInBed>
 ```
+</td><td>
+<code>true</code>
+</td><td>
+If disabled, then this BodyAddon will not be drawn while the pawn is lying down in a bed that normally hides the body. Typically used for torso or lower body parts.<br/><br/>
+Does not apply in sleeping spots.
+</td></tr>
+<tr><td>
 
-This is just all one bodyaddon, you can basically add as many as you want.
-Some use cases for example are tails, ears or tentacles.
-
-### Example
-If done correctly, your setup should look like the example below. Values have been omitted to encourage use of custom values, if you think something is not needed for your body addon, then omit it unless noted as required. Tag names with parentheses must be replaced with the customized tag.
 ```xml
-
-	<bodyAddons>
-		<li>
-			<path>				</path> <!--Required-->
-			<bodyPart>			</bodyPart>
-			<inFrontOfBody>			</inFrontOfBody>
-			<layerInvert>			</layerInvert>
-			<layerOffset>			</layerOffset>
-			<angle>				</angle>
-			<alignWithHead>			</alignWithHead>
-			<drawSize>			</drawSize>
-			<drawSizePortrait>		</drawSizePortrait>
-			<drawRotated>			</drawRotated>
-			<scaleWithPawnDrawsize>		</scaleWithPawnDrawsize>
-			<drawnInBed>			</drawnInBed>
-			<drawnDesiccated>		</drawnDesiccated>
-			<colorChannel>			</colorChannel>
-			<linkVariantIndexWithPrevious>		</linkVariantIndexWithPrevious>
-			
-			<offsets>
-				<south>
-					<layerOffset>		</layerOffset>
-					
-					<bodyTypes>
-						<(bodyTypeName)>		</(bodyTypeName)>
-					</bodyTypes>
-					<crownTypes>
-						<(crownTypeName)>		</(crownTypeName)>
-					</crownTypes>
-					
-					<portraitBodyTypes>
-						<(bodyTypeName)>		</(bodyTypeName)>
-					</portraitBodyTypes>
-					<portraitCrownTypes>
-						<(crownTypeName)>		</(crownTypeName)>
-					</portraitCrownTypes>
-				</south>
-				<north>
-					
-				</north>
-				<east>
-					
-				</east>
-			</offsets>
-			
-			<hediffGraphics>
-				<(hediffDefName)>	Path	</(hediffDefName)>
-				<(hediffDefName)>
-					<path>		</path>
-					<severity>
-						<a(severityDecimal))>	Path	</a(severityDecimal)>
-					</severity>
-				</(hediffDefName)>
-			</hediffGraphics>
-			<backstoryGraphics>
-				<(backstoryDefName)>	Path	</(backstoryDefName)>
-			</backstoryGraphics>
-			<prioritization>
-				<li>	</li>
-				<li>	</li>
-			</prioritization>
-
-			<backstoryRequirement>		</backstoryRequirement>
-			<shaderType>		</shaderType>
-			<hiddenUnderApparelTag>
-				  <li>		</li>
-			</hiddenUnderApparelTag>
-			<hiddenUnderApparelFor>
-				  <li>		</li>
-			</hiddenUnderApparelFor>
-		</li>
-	</bodyAddons>
+<drawnDesiccated>false</drawnDesiccated>
 ```
+</td><td>
+<code>true</code>
+</td><td>
+If disabled, then this BodyAddon will not be drawn while the pawn's corpse is in a dessicated (skeletal) state.
+</td></tr>
+<tr><td>
+
+```xml
+<colorChannel>skin</colorChannel>
+```
+</td><td>
+<code>skin</code>
+</td><td>
+Sets the color channel that should be used for this BodyAddon. See [[General Settings]] for more information about color channels.
+</td></tr>
+<tr><td>
+
+```xml
+<linkVariantIndexWithPrevious>
+  true
+</linkVariantIndexWithPrevious>
+```
+</td><td>
+<code>false</code>
+</td><td>
+If enabled and this BodyAddon has one or more variant textures, then the exact variant used will be matched to the index of the BodyAddon that directly precedes this one in the <code>bodyaddons</code> list. This can be used to match variants on paired BodyAddons such as ears or horns.
+</td></tr>
+<tr><td>
+
+```xml
+<hediffGraphics>
+  <ProstheticBodyPart>
+    Path/To/Texture
+  </ProstheticBodyPart>
+  <BionicBodyPart>
+    Path/To/Texture
+  </BionicBodyPart>
+  <Frostbite>
+    <path>Path/To/Base/Texture</path>
+    <severity>
+      <a0.8>Path/To/Extreme/Texture</a0.8>
+      <a0.5>Path/To/Major/Texture</a0.5>
+      <a0.2>Path/To/Minor/Texture</a0.2>
+    </severity>
+  </Frostbite>
+</hediffGraphics>
+```
+</td><td>
+(None)
+</td><td>
+Allows you to provide specific alternate textures for this BodyAddon if specific Hediffs are present. Typically used to provide alternate graphics for implants or bionics.<br/><br/>
+You can also specify a list if you want different textures based on hediff severity.
+</td></tr>
+<tr><td>
+
+```xml
+<backstoryGraphics>
+  <CustomBackstory>
+    Path/To/Backstory/Texture
+  </CustomBackstory>
+  <AnotherCustomBackstory>
+    Path/To/Backstory/Texture
+  </AnotherCustomBackstory>
+</backstoryGraphics>
+```
+</td><td>
+(None)
+</td><td>
+Allows you to provide specific alternate textures for this BodyAddon if the pawn has a specific backstory.
+</td></tr>
+<tr><td>
+
+```xml
+<prioritization>
+  <li>Hediff</li>
+  <li>Backstory</li>
+</prioritization>
+```
+</td><td>
+<code>Backstory</code>
+<code>Hediff</code>
+</td><td>
+By default, backstory overrides have priority over hediff-based overrides. You can use this to change that priority.
+</td></tr>
+<tr><td>
+
+```xml
+<offsets>
+  <south>
+    <layerOffset>0.25</layerOffset>
+    <bodyTypes>
+      <Male>(0.42,-0.22)</Male>
+      <Female>(0.42,-0.22)</Female>
+      <Thin>(0.42,-0.22)</Thin>
+      <Hulk>(0.42,-0.22)</Hulk>
+      <Fat>(0.42,-0.22)</Fat>
+    </bodyTypes>
+    <crownTypes>
+      <Average_Normal>(0.42,-0.22)</Average_Normal>
+      <Average_Wide>(0.42,-0.22)</Average_Normal>
+      <Average_Pointy>(0.42,-0.22)</Average_Normal>
+    </crownTypes>
+    <portraitBodyTypes>
+      <Male>(0.42,-0.22)</Male>
+      <Female>(0.42,-0.22)</Female>
+      <Thin>(0.42,-0.22)</Thin>
+      <Hulk>(0.42,-0.22)</Hulk>
+      <Fat>(0.42,-0.22)</Fat>
+    </portraitBodyTypes>
+    <portraitCrownTypes>
+      <Average_Normal>(0.42,-0.22)</Average_Normal>
+      <Average_Wide>(0.42,-0.22)</Average_Normal>
+      <Average_Pointy>(0.42,-0.22)</Average_Normal>
+    </portraitCrownTypes>
+  </south>
+  <north>
+    <!-- same structure repeated -->
+  </north>
+  <east>
+    <!-- same structure repeated -->
+  </east>
+  <west>
+    <!-- optional, mirrors east if omitted -->
+  </west>
+</offsets>
+```
+</td><td>
+(See Desc.)
+</td><td>
+Sets the draw position offsets for this BodyAddon based on pawn facing direction.<br/><br/>
+Each list does not have to be exhaustive; for a missing body type or crown type, either the first entry in the list will be used as the default or, if the list is empty or omitted, Vector2.zero (0,0).<br/><br/>
+<code>portraitBodyTypes</code> and <portraitCrownTypes> are optional and should only be used if the alignment on portraits is off. If omitted, the regular <code>bodyTypes</code> and <code>crownTypes</code> or their defaults will be used instead.
+</td></tr>
+<tr><td>
+
+```xml
+<backstoryRequirement>
+  CustomBackstory
+</backstoryRequirement>
+```
+</td><td>
+(None)
+</td><td>
+If set, this BodyAddon will only be drawn if the pawn has the specified backstory.
+</td></tr>
+<tr><td>
+
+```xml
+<shaderType>Transparent</shaderType>
+```
+</td><td>
+<code>Cutout</code>
+</td><td>
+Sets the ShaderType for this BodyAddon. If a color mask is used for this BodyAddon, this value will be overridden with <code>CutoutComplex</code>.<br/><br/>
+<strong>RimWorld v1.3 and later</strong>: Due to the pawn atlas (render cache), this may not behave exactly as expected as it will determine the shader used to draw this BodyAddon to the atlas instead of to the actual world. As such, relying on it to use special ShaderTypes such as <code>TransparentPostLight</code> may not do what you want it to.
+</td></tr>
+<tr><td>
+
+```xml
+<hiddenUnderApparelTag>
+    <li>CustomApparelTag</li>
+</hiddenUnderApparelTag>
+<hiddenUnderApparelFor>
+    <li>FullHead</li>
+    <li>UpperHead</li>
+</hiddenUnderApparelFor>
+```
+</td><td>
+(None)
+</td><td>
+Used to hide this BodyAddon if the pawn is wearing apparel with the specified apparelTags or that cover the specified BodyPartGroups.
+</td></tr>
+</tbody>
+</table>
