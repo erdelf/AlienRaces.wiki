@@ -189,7 +189,7 @@ If set to <code>true</code>, then humans will not have xenophobic or xenophilic 
 </td><td>
 (None)
 </td><td>
-Allows you to specify races that your race will not consider a different race for Xenophobia or Xenophilia. Also allows romantic interactions between your race and the specified race(s).<br/><br/>Generally used to designate genetically similar subraces.
+Allows you to specify races that your race will not consider a different race for Xenophobia or Xenophilia.<br/><br/>Generally used to designate genetically similar subraces.
 </td></tr>
 <tr><td>
 
