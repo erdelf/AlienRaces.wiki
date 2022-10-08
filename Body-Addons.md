@@ -140,7 +140,19 @@ Warning: In the current version of HAR, this value is ignored (set to 0) for nor
 </td><td>
 <code>false</code>
 </td><td>
+<strong>This field is obsolete and should no longer be used. Please see defaultOffset below.</strong> This field no longer works correctly in the 1.4 preview version of HAR at all.<br />
+<br />
 If set to <code>true</code>, adds the head positional offset to the draw position of this BodyAddon.
+</td></tr>
+<tr><td>
+
+```xml
+<defaultOffset>Center</defaultOffset>
+```
+</td><td>
+<code>Center</code>
+</td><td>
+Sets the offset to use with this BodyAddon. Available options are `Center` (default), `Head`, and `Tail`.
 </td></tr>
 <tr><td>
 
