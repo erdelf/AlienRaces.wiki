@@ -8,7 +8,7 @@ This is a loose collection of notes on what has changed with RimWorld 1.4 and Bi
 
 ## `BackstoryDef`
 
-BackstoryDefs are now vanilla Def types, and vanilla backstories are now stored as Defs along with all other XML. However, vanilla has a smaller feature set than HAR backstories, so HAR backstories are down AlienBackstoryDefs, which are a subclass of the vanilla BackstoryDef. They are different in the following ways:
+BackstoryDefs are now vanilla Def types, and vanilla backstories are now stored as Defs along with all other XML. However, vanilla has a smaller feature set than HAR backstories, so HAR backstories are now AlienBackstoryDefs, which are a subclass of the vanilla BackstoryDef. They are different in the following ways:
 
 * `baseDescription` is now `baseDesc`
 * `forcedTraits` is now vanilla and does not allow for a chance factor. HAR's field with the chance field intact is now `forcedTraitsChance`
