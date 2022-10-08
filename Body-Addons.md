@@ -150,7 +150,8 @@ If set to <code>true</code>, adds the head positional offset to the draw positio
 </td><td>
 <code>Center</code>
 </td><td>
-Sets the offset to use with this BodyAddon. Available options are <code>Center</code> (default), <code>Head</code>, and <code>Tail</code>. Unlike <code>alignWithHead</code>, this value does not adjust to head offsets.
+Sets the offset to use with this BodyAddon. Available options are <code>Center</code> (default), <code>Head</code>, and <code>Tail</code>.<br /><br />
+Unlike <code>alignWithHead</code>, this value does not adjust to head offsets. If you use <code>alignWithHead</code>, leaving this on <code>Center</code> is recommended.
 </td></tr>
 <tr><td>
 
