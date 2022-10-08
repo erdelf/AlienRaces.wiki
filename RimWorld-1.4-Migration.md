@@ -35,6 +35,12 @@ PawnKindDefs no longer have a `baseRecruitDifficulty` field. On closer inspectio
 
 `StockGenerator_WeaponsRanged`, `StockGenerator_WeaponsMelee`, `StockGenerator_Clothes`, and `StockGenerator_Art` no longer exist, and vanilla usages of these StockGenerators are now using `StockGenerator_MarketValue`. If you have custom traders, please check out the vanilla Defs under `Defs/TraderKindDefs` for examples of the new usage.
 
+## `StatDef`
+
+`ToxicSensitivity` no longer exists. It has been replaced by `ToxicResistance` and `ToxicEnvironmentResistance`. The former works exactly as ToxicSensitivity did before except the value is inverted, with humans defaulting to 0f and 1f making a pawn immune to all toxic effects. The latter is only used against certain toxic effects, such as toxic fallout, rot stink, and potentially some chemical or biological attacks in Biotech (speculation) and is generally intended for apparel.
+
+Note that the two stack multiplicatively: if a pawn has both 0.5 ToxicResistance and 0.5 ToxicEnvironmentResistance, then they will suffer 75% less buildup/damage from environmental effects such as toxic fallout. Having 1f in either value will make them completely immune.
+
 # Vanilla Code Updates
 
 (PH)
