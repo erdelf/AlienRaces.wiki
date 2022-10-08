@@ -19,6 +19,49 @@ BackstoryDefs are now vanilla Def types, and vanilla backstories are now stored 
 * Vanilla BackstoryDefs have a `shuffleable` field. If set to false, it will not be randomly selected and can only be used by `SolidBio` entries. All backer pawn backstories have this set to false.
 * Vanilla BackstoryDefs have a `possessions` field. If an item is specified here, then it will be added to starting resources on a new game start if this pawn is used as a starting colonist. Note that during pawn generation, this item will only be used if inventory items are not pre-generated for a pre-existing addiction, baby food need (for babies), or hemogen need (for hemophages); those take higher priority.
 
+Here is an example of a backstory converted for use in 1.4:
+
+```xml
+<!-- Sun caste engineer -->
+<AlienRace.AlienBackstoryDef>
+  <defName>Heruan_Adulthood_Engineer</defName>
+  <slot>Adulthood</slot>
+  <title>Sun caste engineer</title>
+  <titleShort>engineer</titleShort>
+  <baseDesc>[PAWN_nameDef] served as a ship engineer for the Expedition.
+    [PAWN_pronoun] was adept at the operation and maintenance of ship systems
+    as well as the maintenance of tools of the trade.</baseDesc>
+  <skillGains>
+    <li>
+      <key>Construction</key>
+      <value>3</value>
+    </li>
+    <li>
+      <key>Crafting</key>
+      <value>3</value>
+    </li>
+    <li>
+      <key>Medicine</key>
+      <value>-1</value>
+    </li>
+  </skillGains>
+  <forcedTraitsChance>
+    <li>
+      <defName>Industriousness</defName>
+      <degree>1</degree>
+      <chance>50</chance>
+    </li>
+  </forcedTraitsChance>
+  <spawnCategories>
+    <li>Heruan</li>
+    <li>Heruan_Adulthood</li>
+    <li>Heruan_SunAdulthood</li>
+  </spawnCategories>
+  <bodyTypeMale>Male</bodyTypeMale>
+  <bodyTypeFemale>Female</bodyTypeFemale>
+</AlienRace.AlienBackstoryDef>
+```
+
 ## CrownTypes
 
 Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crowntypes, which were previously just a string. These have a gender field and texture path field; custom crowntypes will now require new HeadTypeDefs. Please check out the vanilla Defs, as HAR will likely be switching over to use these soon.
