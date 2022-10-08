@@ -15,4 +15,5 @@
 12. [[Race Settings| Race-Settings]]
 13. [[Royalty Compatibility| Royalty Compatibility]]   
 14. [[Misc | Misc]]
-15. [[New Modder Tips & Resources| New-Modder-Tips-and-Resources]]
+15. [[New Modder Tips & Resources | New-Modder-Tips-and-Resources]]
+16. [[RimWorld 1.4 Migration Guide | RimWorld-1.4-Migration]]
