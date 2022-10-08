@@ -1,0 +1,94 @@
+# (WIP) RimWorld 1.4 Migration Guide
+
+This is a loose collection of notes on what has changed with RimWorld 1.4 and Biotech's release. **THIS IS A WORK IN PROGRESS!** If you have any questions, if something doesn't match up, or you've found something we've overlooked, please join us on the [Alien Races Discord](http://discord.gg/XMCRj46)!
+
+## HAR Updates
+
+(PH) Color generation for skin and hair may not be working as intended due to new Biotech code that controls skin and hair color. More information is needed.
+
+## Vanilla XML Updates
+
+### `BackstoryDef`
+
+BackstoryDefs are now vanilla Def types, and vanilla backstories are now stored as Defs along with all other XML. However, vanilla has a smaller feature set than HAR backstories, so HAR backstories are down AlienBackstoryDefs, which are a subclass of the vanilla BackstoryDef. They are different in the following ways:
+
+* `baseDescription` is now `baseDesc`
+* `forcedTraits` is now vanilla and does not allow for a chance factor. HAR's field with the chance field intact is now `forcedTraitsChance`
+* `disallowedTraits` is now vanilla and does not allow for a chance factor. HAR's field with the chance field intact is now `disallowedTraitsChance`
+* `skillGains` are now a vanilla Dictionary, and thus use `key` and `value` instead of `defName` and `amount`. At the time of this writing, failing to change these keys will result in a massive red error cascade in Dictionary.
+* Vanilla BackstoryDefs have a `shuffleable` field. If set to false, it will not be randomly selected and can only be used by `SolidBio` entries. All backer pawn backstories have this set to false.
+* Vanilla BackstoryDefs have a `possessions` field. If an item is specified here, then it will be added to starting resources on a new game start if this pawn is used as a starting colonist. Note that during pawn generation, this item will only be used if inventory items are not pre-generated for a pre-existing addiction, baby food need (for babies), or hemogen need (for hemophages); those take higher priority.
+
+### CrownTypes
+
+Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crowntypes, which were previously just a string. These have a gender field and texture path field; custom crowntypes will now require new HeadTypeDefs. Please check out the vanilla Defs, as HAR will likely be switching over to use these soon.
+
+### `FactionDef`
+
+FactionDefs no longer have a `geneticVariance` or `centralMelanin` field. They have been supplanted by the `melaninRange` field.
+
+Note that previously, the default value for `geneticVariance` was 1f and `centralMelanin` was 0.5f, which were clamped to `0~1` in code. This means that amongst other things, `geneticVariance` values above 0.5f actually didn't do anything with the default centralMelanin value. The new `melaninRange` field defaults to `0~1` for humans and gives more direct control over skin color ranges.
+
+### `PawnKindDef`
+
+PawnKindDefs no longer have a `baseRecruitDifficulty` field. On closer inspection, this value was required but not actually used by any live code in 1.3. It can safely be deleted.
+
+### `TraderKindDef`
+
+`StockGenerator_WeaponsRanged`, `StockGenerator_WeaponsMelee`, `StockGenerator_Clothes`, and `StockGenerator_Art` no longer exist, and vanilla usages of these StockGenerators are now using `StockGenerator_MarketValue`. If you have custom traders, please check out the vanilla Defs under `Defs/TraderKindDefs` for examples of the new usage.
+
+## Vanilla Code Updates
+
+(PH)
+
+## Biotech / Children Compatibility
+
+Biotech children and babies do not use downscaled body graphics, but two dedicated BodyTypeDefs. You can add conditional support for them like so:
+
+```xml
+<alienbodytypes>
+  <li>...</li>
+  <li MayRequire="Ludeon.RimWorld.Biotech">Baby</li>
+  <li MayRequire="Ludeon.RimWorld.Biotech">Child</li>
+</alienbodytypes>
+```
+
+LifeStageDefs now have a `workerClass` field contingent on Biotech being loaded that controls various aspects of the pawn on generation and when lifestages change:
+
+```xml
+  <LifeStageDef ParentName="HumanlikeAdolescent">
+    <defName>HumanlikeTeenager</defName>
+    <label>teenager</label>
+    <workerClass MayRequire="Ludeon.RimWorld.Biotech">LifeStageWorker_HumanlikeAdult</workerClass>
+    <!-- ... -->
+  </LifeStageDef>
+```
+
+Race age generation curves need to be adjusted to allow for babies and children. This can be done conditionally, the new human ageGenerationCurve looks like this:
+
+```xml
+<ageGenerationCurve>
+  <points>
+    <li MayRequire="Ludeon.RimWorld.Biotech">(0,0)</li>
+    <li MayRequire="Ludeon.RimWorld.Biotech">(0.001,43)</li>
+    <li MayRequire="Ludeon.RimWorld.Biotech">(8,86)</li>
+    <li MayRequire="Ludeon.RimWorld.Biotech">(12.5,118)</li>  <!-- Exclude 12.5-13 years to avoid spawning pawns who are very close to becoming adults -->  
+    <li MayRequire="Ludeon.RimWorld.Biotech">(12.51,0)</li>  
+    <li MayRequire="Ludeon.RimWorld.Biotech">(13,0)</li>      
+    <li MayRequire="Ludeon.RimWorld.Biotech">(13.001,122)</li><!-- End exclude -->
+    <li MayRequire="Ludeon.RimWorld.Biotech">(13.999,130)</li>
+    <li>(14,0)</li>
+    <li MayRequire="Ludeon.RimWorld.Biotech">(14.001,130)</li>
+    <li>(16,100)</li>
+    <li>(50,100)</li>
+    <li>(60,30)</li>
+    <li>(70,18)</li>
+    <li>(80,10)</li>
+    <li>(90,3)</li>
+    <li>(100,0)</li>
+  </points>
+</ageGenerationCurve>
+```
+## Xenotypes and GeneDefs
+
+(PH)
