@@ -140,9 +140,7 @@ Warning: In the current version of HAR, this value is ignored (set to 0) for nor
 </td><td>
 <code>false</code>
 </td><td>
-<strong>This field is obsolete and should no longer be used. Please see defaultOffset below.</strong> This field no longer works correctly in the 1.4 preview version of HAR at all.<br />
-<br />
-If set to <code>true</code>, adds the head positional offset to the draw position of this BodyAddon.
+If set to <code>true</code>, adds the head positional offset to the draw position of this BodyAddon. This adjusts to different head offset values.
 </td></tr>
 <tr><td>
 
@@ -152,7 +150,7 @@ If set to <code>true</code>, adds the head positional offset to the draw positio
 </td><td>
 <code>Center</code>
 </td><td>
-Sets the offset to use with this BodyAddon. Available options are `Center` (default), `Head`, and `Tail`.
+Sets the offset to use with this BodyAddon. Available options are <code>Center</code> (default), <code>Head</code>, and <code>Tail</code>. Unlike <code>alignWithHead</code>, this value does not adjust to head offsets.
 </td></tr>
 <tr><td>
 
