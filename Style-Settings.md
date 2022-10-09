@@ -1,72 +1,125 @@
-# Style Settings
+StyleSettings are used to customize or disable hair styles, beards, or tattoos for your race. This replaces <code>hairSettings</code> for RimWorld 1.2 and earlier.
 
-All of the tags on this page, go in the tag 'styleSettings'
+StyleSettings are used by adding a <code>styleSettings</code> tag inside of <code>alienRace</code>.
 
 ```xml
-        <styleSettings>
-
-        </styleSettings>
-```
-## Basic Settings
-Some basic settings for your race will be set here.
-
-Key is for hair, tattoos & beards. They're represented as HairDef, TattooDef, BeardDef.
-```xml
-            <Key>HairDef</Key>
-```
-How to define if it has each _style_.
-```xml
-            <key>HairDef</key>
-            <value>
-                <hasStyle>false</hasStyle>
-            </value>
-```
-Style tags override
-It is also possible to set custom style tags. Set the respective tags in your HairDefs.
-
-Core defs at `RimWorld\Data\Core\Defs\Misc\HairDefs\HairsGeneral.xml`
-```xml
-            <key>HairDef</key>
-            <value>
-                <hasStyle>true</hasStyle>
-                <styleTagsOverride>
-                    <li>Example_HairCategory</li>
-                </styleTagsOverride>
-            </value>
-```
-Shader. I don't know how this works but its in the code so it might be like shaderType.
-```xml
-            <key>HairDef</key>
-            <value>
-                <hasStyle>true</hasStyle>
-                <shaderType>shaderName</shaderType>
-            </value>
-```
-Full example.
-```xml
-            <styleSettings>
-                <li>
-                    <key>HairDef</key>
-                    <value>
-                        <hasStyle>false</hasStyle>
-                    </value>
-                </li>
-                <li>
-                    <key>TattooDef</key>
-                    <value>
-                        <hasStyle>false</hasStyle>
-                    </value>
-                </li>
-                <li>
-                    <key>BeardDef</key>
-                    <value>
-                        <hasStyle>true</hasStyle>
-                        <styleTagsOverride>
-                            <li>Example_HairCategory</li>
-                        </styleTagsOverride>
-                    </value>
-                </li>
-            </styleSettings>
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <styleSettings>
+      <!-- Style settings are listed here -->
+    </styleSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
 ```
 
+StyleSettings can have an entry for each non-abstract <code>StyleItemDef</code> subclass. In vanilla RimWorld, this includes <code>HairDef</code>, <code>BeardDef</code>, and <code>TattooDef</code> as follows:
 
+```xml
+<styleSettings>
+  <li>
+    <key>HairDef</key>
+    <value>
+      <!-- options for HairDef usage -->
+    </value>
+  </li>
+  <li>
+    <key>BeardDef</key>
+    <value>
+      <!-- options for BeardDef usage -->
+    </value>
+  </li>
+  <li>
+    <key>TattooDef</key>
+    <value>
+      <!-- options for TattooDef usage -->
+    </value>
+  </li>
+</styleSettings>
+```
+
+These are all optional; ones that are omitted will allow all style items for that Def (as humans).
+
+## Settings
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Default</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<hasStyle>true</bodyPart>
+```
+</td><td>
+<code>true</code>
+</td><td>
+If set to false, disables the associated StyleItemDef for this race. Note that this is <em>not</em> the same as having Bald hair or NoBeard beards, this disables that entire system from your race.
+</td></tr>
+<tr><td>
+
+```xml
+<genderRespected>true</genderRespected>
+```
+</td><td>
+<code>true</code>
+</td><td>
+<strong>RimWorld 1.4 and later only.</strong><br/><br/>
+
+If set to false, members of your race will ignore gender tags for this style item.
+</td></tr>
+<tr><td>
+
+```xml
+<styleTags>
+  <li>Urban</li>
+  <li>Royal</li>
+</styleTags>
+```
+</td><td>
+(None)
+</td><td>
+If set, restrictions the desired style variations for your race to the specified style tags. These are associated with <code>StyleItemCategoryDef</code> entries (under <code>Defs/Misc/HairDefs/StyleItemCategoryDefs.xml</code> in Core).
+</td></tr>
+<tr><td>
+
+```xml
+<styleTagOverrides>
+  <li>Urban</li>
+  <li>Royal</li>
+</styleTagOverrides>
+```
+</td><td>
+(None)
+</td><td>
+If set, restrictions the desired style variations for your race to the specified style tags.<br /><br />
+
+If overrides are used, then these are applied in a destructive prefix and the vanilla <code>WantsToUseStyle</code> code is not run.
+</td></tr>
+<tr><td>
+
+```xml
+<bannedTags>
+  <li>Punk</li>
+</bannedTags>
+```
+</td><td>
+(None)
+</td><td>
+<strong>RimWorld 1.4 and later only.</strong><br/><br/>
+
+If set, disallows the specified style tags for your race.
+</td></tr>
+<tr><td>
+
+```xml
+<shader>Transparent</shader>
+```
+</td><td>
+(Varies)
+</td><td>
+Overrides the shader type used to draw this style item. For hair and beards, the default shader is <code>Transparent</code>. For tattos, the default shader is <code>CutoutSkinOverlay</code>.
+</td></tr>
+
+</tbody>
+</table>
