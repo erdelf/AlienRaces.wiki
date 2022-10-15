@@ -64,7 +64,29 @@ Here is an example of a backstory converted for use in 1.4:
 
 ## CrownTypes
 
-Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crowntypes, which were previously just a string. These have a gender field and texture path field; custom crowntypes will now require new HeadTypeDefs. Please check out the vanilla Defs, as HAR will likely be switching over to use these soon.
+Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crowntypes, which were previously just a string. These have a gender field and a texture path field; custom crowntypes will now require new HeadTypeDefs. The `<aliencrowntypes>` tag is now the `<headtypes>` tag as well, and the default value for `HumanRace` is now:
+
+```xml
+<alienPartGenerator>
+  <headTypes>
+    <li>Male_AverageNormal</li>
+    <li>Male_AverageWide</li>
+    <li>Male_AveragePointy</li>
+    <li>Male_NarrowNormal</li>
+    <li>Male_NarrowPointy</li>
+    <li>Male_NarrowWide</li>
+    <li>Female_AverageNormal</li>
+    <li>Female_AverageWide</li>
+    <li>Female_AveragePointy</li>
+    <li>Female_NarrowNormal</li>
+    <li>Female_NarrowPointy</li>
+    <li>Female_NarrowWide</li>
+  </headTypes>
+</alienPartGenerator>
+```
+
+**Note*:: Vanilla `HeadTypeDef` defNames and file names do not match. For example, the texture `Male_Average_Normal.png` is used by the `Male_AverageNormal` Def.
+
 
 ## `FactionDef`
 
