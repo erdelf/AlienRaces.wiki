@@ -89,6 +89,9 @@ Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crownty
 
 If you were using `crownTypes` offsets inside BodyAddons, that field has been renamed to `headTypes` as well.
 
+## alienbodytypes
+
+`alienbodytypes` in `alienPartGenerator` has been renamed to `bodytypes`.
 
 ## `FactionDef`
 
