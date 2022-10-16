@@ -62,9 +62,9 @@ Here is an example of a backstory converted for use in 1.4:
 </AlienRace.AlienBackstoryDef>
 ```
 
-## CrownTypes
+## Crown Types
 
-Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crowntypes, which were previously just a string. These have a gender field and a texture path field; custom crowntypes will now require new HeadTypeDefs. The `<aliencrowntypes>` tag is now the `<headtypes>` tag as well, and the default value for `HumanRace` is now:
+Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crowntypes, which were previously just a string. These have a gender field and a texture path field; custom crowntypes will now require new HeadTypeDefs. The `<aliencrowntypes>` tag is now the `<headTypes>` tag as well, and the default value for `HumanRace` is now:
 
 ```xml
 <alienPartGenerator>
@@ -89,7 +89,7 @@ Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crownty
 
 If you were using `crownTypes` offsets inside BodyAddons, that field has been renamed to `headTypes` as well.
 
-## alienbodytypes
+## Body Types
 
 `alienbodytypes` in `alienPartGenerator` has been renamed to `bodytypes`.
 
