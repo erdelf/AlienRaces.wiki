@@ -93,6 +93,20 @@ If you were using `crownTypes` offsets inside BodyAddons, that field has been re
 
 `alienbodytypes` in `alienPartGenerator` has been renamed to `bodytypes`.
 
+## Graphic Paths
+
+You no longer need to add`<li>`and`</li>`in `graphicPaths`.
+
+```xml
+<graphicPaths>
+  <body>TestPawn/Base/</body>
+  <head>TestPawn/Head/</head>
+  <skeleton>TestPawn/Dessicated/</skeleton>
+  <skull>TestPawn/Skull/</skull>
+  <stump>TestPawn/Stump</stump>
+</graphicPaths>
+```
+
 ## `FactionDef`
 
 FactionDefs no longer have a `geneticVariance` or `centralMelanin` field. They have been supplanted by the `melaninRange` field.
