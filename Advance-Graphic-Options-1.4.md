@@ -3,7 +3,7 @@ Graphics can be picked from any combination of options through a tree and branch
 Each graphic will match across a selection of subgraphic options and descend a layer before checking for more subgraphics until there is no more matching subgraphic options.
 
 ## Basic Layout
-Graphic paths can be written out in two ways:
+Graphic options can be written in two ways:
 
 Long form
 ```xml
@@ -75,14 +75,14 @@ Multiple subgraphics can be connected together on the same layer and in deeper l
       <path>Texture Path</path>
 
       <!--Sub-Subgraphic 1-->
-      <lifeStageAgeGraphics>
+      <ageGraphics>
 
         <!--Individual LifeStageAge 1-->
         <lifeStageAgeDef>Texture Path</lifeStageAgeDef>
 
         <!--Individual LifeStageAge 2-->
         <lifeStageAgeDef2>Texture Path</lifeStageAgeDef2>
-      </lifeStageAgeGraphics>
+      </ageGraphics>
     </hediffName>
 
     <!--indiviual hediff 2-->
