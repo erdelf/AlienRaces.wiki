@@ -91,7 +91,7 @@ If you were using `crownTypes` offsets inside BodyAddons, that field has been re
 
 ## Body Types
 
-`alienbodytypes` in `alienPartGenerator` has been renamed to `bodytypes`.
+`alienbodytypes` in `alienPartGenerator` has been renamed to `bodyTypes`.
 
 ## Graphic Paths
 
