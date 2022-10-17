@@ -29,6 +29,9 @@ Body Addons:
 ```xml
 <bodyAddons>
   <li>
+    <!--additional body addon specific content
+    ...
+    -->
     <path>Texture Path</path>
     <subgraphics>
       ...
