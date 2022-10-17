@@ -174,8 +174,10 @@ Hediff Severity
 </severity>
 ```
 </td><td>
-Hediff severity is only available as a subgraphic of Hediff.
-The tag is the letter "a" plus the decimal value of the hediff severity.
+Hediff severity is only available as a subgraphic of Hediff. 
+
+The tag is the letter "a" plus the decimal value of the hediff severity. 
+
 This is in <strong>descending</strong> order
 </td></tr>
 <tr><td>
@@ -288,8 +290,10 @@ Damage/Hitpoints
 </damageGraphics>
 ```
 </td><td>
-Hitpoint thresholds, needs an assigned bodypart to work
-The tag is the letter "a" plus the value of the hitpoint threshold.
+Hitpoint thresholds, needs an assigned bodypart to work. 
+
+The tag is the letter "a" plus the value of the hitpoint threshold. 
+
 Graphics are in <strong>ascending</strong> hitpoint order
 </td></tr>
 </tbody>
