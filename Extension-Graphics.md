@@ -17,6 +17,7 @@ Long form: Used for extended graphics that contain subgraphics
   <subgraphics>
     ...
   </subgraphics>
+  <!--<prioritzation> if not using default values-->
 </graphicOptions>
 ```
 Short form: Used for graphics that only has itself as a potential texture path
@@ -226,7 +227,7 @@ etc.
 
 All Extension Graphics support both single and dual color masks, using red (<code>#FF0000</code>) for the <code>first</code> color in the channel, green (<code>#00FF00</code>) for the <code>second</code> color in the channel, and black (<code>#000000</code>) for no color.
 
-## Empty Texture Path
+### Empty Texture Path
 A texture path can be left empty inside the xml. If the final matching subgraphic has no path defined, then the search will return back one level and continue to find a subgraphic match in the next branch.
 
 ```xml
