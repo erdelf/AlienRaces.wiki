@@ -396,7 +396,7 @@ For example, the following <code>BodyAddon</code> might be used for a race with 
           <Thin>ChickenRace/Pawn/Tail/SkinnyHenTail</Thin>
         </bodytypeGraphics>
         <traitGraphics>
-          <Beautiful>ChickenRace/Pawn/Tail/GoregousHenTail</Beautiful>
+          <Beautiful>ChickenRace/Pawn/Tail/GorgeousHenTail</Beautiful>
         </traitGraphics>
       </Female>
     </genderGraphics>
