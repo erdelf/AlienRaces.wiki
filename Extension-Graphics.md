@@ -2,7 +2,9 @@
 
 **RimWorld / Alien Races 1.4 Only** - This feature is not availble for RimWorld 1.3 and earlier.
 
-Extended Graphics are an expansion of the old <code>hediffGraphics</code> alternate textures for [[Body Addons|Body-Addons]]:
+Extension Graphics are an expansion of the old <code>hediffGraphics</code> alternate textures for [[Body Addons|Body-Addons]]. This system allows you to specify alternative textures for various parts of Alien Races pawns based on a number of different and potentially nested conditions.
+
+They can be added to Body Addons by adding the extended settings directly to <code>BodyAddon</code> list entries:
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
