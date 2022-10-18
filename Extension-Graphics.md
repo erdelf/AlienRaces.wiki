@@ -2,9 +2,33 @@
 
 **RimWorld / Alien Races 1.4 Only** - This feature is not availble for RimWorld 1.3 and earlier.
 
-Extension Graphics are an expansion of the old <code>hediffGraphics</code> alternate textures for [[Body Addons|Body-Addons]]. This system allows you to specify alternative textures for various parts of Alien Races pawns based on a number of different and potentially nested conditions.
+Extended Graphics are an expansion of the old <code>hediffGraphics</code> alternate textures for [[Body Addons|Body-Addons]]:
 
-They can be added to Body Addons by adding the extended settings directly to <code>BodyAddon</code> list entries:
+Graphics can be picked from any combination of subgraphic options through a tree and branch selection method.
+Each graphic will match across a selection of subgraphic options and descend a layer before checking for more subgraphics until there is no more matching subgraphic options.
+## Basic Layout
+Extended Graphics can be written in two ways:
+
+Long form: Used for extended graphics that contain subgraphics
+```xml
+<graphicOptions>
+  <path>Texture Path</path>
+  <!--Base Settings here-->
+  <subgraphics>
+    ...
+  </subgraphics>
+</graphicOptions>
+```
+Short form: Used for graphics that only has itself as a potential texture path
+```xml
+<graphicOptions>Texture Path</graphicOptions>
+```
+### GraphicOptions
+GraphicOptions is a generic name that is to be replaced with the context of use.
+
+The first level is referred to as the root-level.
+
+When Extended graphics is used for a body addon, "graphicOptions" is replaced with "li" and function identical to [Body Addons](https://github.com/erdelf/AlienRaces/wiki/Body-Addons):
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
@@ -14,6 +38,7 @@ They can be added to Body Addons by adding the extended settings directly to <co
         <bodyAddons>
           <li>
             <path>Path/To/Base/Texture</path>
+            <!--Body addon specific settings here-->
             <!-- extended graphics settings here -->
           </li>
         </bodyAddons>
@@ -23,7 +48,9 @@ They can be added to Body Addons by adding the extended settings directly to <co
 </AlienRace.ThingDef_AlienRace>
 ```
 
-Extended Graphics can also be used instead of simple path strings in [[Graphic Paths|Graphic-Paths]] fields:
+Extended Graphics can also be used instead of simple path strings in [[Graphic Paths|Graphic-Paths]] fields.
+
+"GraphicOptions" is replaced with the term "head", "body", "skull", etc. depending on the referenced field:
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
@@ -53,6 +80,47 @@ Extended Graphics can also be used instead of simple path strings in [[Graphic P
     </graphicPaths>
   </alienRace>
 </AlienRace.ThingDef_AlienRace>
+```
+Note that if using extended graphics, a folder cannot be referenced as the texture path, individual body/head paths must be constructed in the subgraphic tree.
+
+### Subgraphics
+Subgraphics contains deeper levels of Extended Graphics, but the name "subgraphics" is replaced with the criteria from a list of possible subgraphics and "graphicOptions" is replaced with the context of the subgraphic (see Nested Settings for subgraphic options)
+```xml
+<rootLevel>
+  <path>Texture Path</path>
+  <hediffGraphics>
+    <!--hediffName is replaced with the actual hediff name-->
+    <hediffName>Texture Path</hediffName>
+  </hediffGraphics>
+</rootLevel>
+```
+Multiple subgraphics can be connected together on the same layer and in deeper layers
+```xml
+<rootLevel>
+  <path>Texture Path</path>
+  <!--Base Settings-->
+  <!--Subgraphic category 1-->
+  <hediffGraphics>
+    <!--individual hediff 1-->
+    <hediffName>
+      <path>Texture Path</path>
+      <!--Sub-Subgraphic 1-->
+      <ageGraphics>
+        <!--Individual LifeStageAge 1-->
+        <lifeStageDef>Texture Path</lifeStageDef>
+        <!--Individual LifeStageAge 2-->
+        <lifeStageDef2>Texture Path</lifeStageDef2>
+      </ageGraphics>
+    </hediffName>
+    <!--indiviual hediff 2-->
+    <hediffName2>Texture Path</hediffName2>
+  </hediffGraphics>
+  <!--Subgraphic category 2-->
+  <backstoryGraphics>
+    <!--individual backstory 1-->
+    <backstoryName>Texture Path</backstoryName>
+  </backstoryGraphics>
+</rootLevel>
 ```
 
 ## Base Settings
@@ -158,6 +226,27 @@ etc.
 
 All Extension Graphics support both single and dual color masks, using red (<code>#FF0000</code>) for the <code>first</code> color in the channel, green (<code>#00FF00</code>) for the <code>second</code> color in the channel, and black (<code>#000000</code>) for no color.
 
+## Empty Texture Path
+A texture path can be left empty inside the xml. If the final matching subgraphic has no path defined, then the search will return back one level and continue to find a subgraphic match in the next branch.
+
+```xml
+<graphicOptions>
+  <path>Texture Path</path>
+  <hediffGraphics>
+    <!--check if hediff 1 is applicable-->
+    <hediffName1>
+      <!--no texture path defined here, check subgraphics-->
+      <path/>
+      <ageGraphics>
+        <!--Check if pawn matches lifestage defined in subgraphic-->
+        <lifeStageAgeDef>Texture Path</lifeStageAgeDef>
+      </ageGraphics>
+    </hediffName1>
+    <!--if no subgraphics in hediff 1 are available, check if hediff 2 is applicable-->
+    <hediffName2>Texture Path</hediffName2>
+  </hediffGraphics>
+</graphicOptions>
+```
 
 ## Nested Settings
 
@@ -185,7 +274,9 @@ The following settings are all optional and can be used at any layer of nesting:
 </hediffGraphics>
 ```
 </td><td>
-Use this alternate graphic if the specified <code>HediffDef</code> is detected on the pawn. If a <code>bodyPart</code> is specified on the root node, then the specified Hediff must be on the linked body part for this to activate.
+Use this alternate graphic if the specified <code>HediffDef</code> is detected on the pawn. If a <code>bodyPart</code> is specified on the root node, then the specified Hediff must be on the linked body part for this to activate.<br/><br/>
+
+Note: if being used for a missing body part hediff, this needs to be in the first level of subgraphics under the root level
 </td></tr>
 <tr><td>
 
@@ -204,7 +295,7 @@ Use this alternate graphic if the specified <code>HediffDef</code> is detected o
 </hediffGraphics>
 ```
 </td><td>
-An additional <code>severity</code> field can be used to specify additional alternate textures based on the severity of the specified <code>HediffDef</code>. A specific alternate texture will be used if the severity of the Hediff is at or above the specified severity. It should be in descending order.<br/><br/>
+An additional <code>severity</code> field can be used to specify additional alternate textures based on the severity of the specified <code>HediffDef</code>. This can only be used as a subgraphic underneath a hediffGraphics. A specific alternate texture will be used if the severity of the Hediff is at or above the specified severity. It should be in <strong>descending</strong> order.<br/><br/>
 
 Note: The first character of the severity value tag must be a letter and will be discarded. This is due to XML tag name rules.
 </td></tr>
@@ -334,19 +425,19 @@ If the pawn is currently at the specified <code>LifeStageDef</code>, then this a
 </damageGraphics>
 ```
 </td><td>
-If the pawn's <code>bodyPart</code> is at or below the specified hit point level, then this alternate graphic will be used. This alternate requires that a <code>bodyPart</code> be set on the root tag to work, and should be in ascending order.<br/><br/>
+If the pawn's <code>bodyPart</code> is at or below the specified hit point level, then this alternate graphic will be used. This alternate requires that a <code>bodyPart</code> be set on the root tag to work, and should be in <strong>ascending</strong> order.<br/><br/>
                                                                                                                                                                                                         
 Note: The first character of the severity value tag must be a letter and will be discarded. This is due to XML tag name rules.
 </td></tr>
 </tbody>
 </table>
 
-### Prioritization
+## Prioritization
 
-The priority of the different alternate graphic types can be modified:
+Within the root layer, a prioritization order can be defined, this will dictate which order the subgraphic categories should be checked and is sorted in "first to last" order:
 
 ```xml
-<body>
+<rootLevel>
   <path>Path/To/Base/Texture</path>
   <!-- extension graphics options -->
 
@@ -362,7 +453,7 @@ The priority of the different alternate graphic types can be modified:
     <li>Damage</li>
   </prioritization>
 
-</body>
+</rootLevel>
 ```
 
 The default priority list is as shown above.
