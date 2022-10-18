@@ -387,3 +387,7 @@ Used to hide this BodyAddon if the pawn is wearing apparel with the specified ap
 </td></tr>
 </tbody>
 </table>
+
+## Extension Graphics (1.4)
+
+In RimWorld 1.4 and later, [[Extension Graphics|Extension-Graphics]] can be used on Body Addons. This is an expansion of the <code>hediffGraphics</code> system.
