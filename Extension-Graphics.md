@@ -4,8 +4,8 @@
 
 Extended Graphics are an expansion of the old <code>hediffGraphics</code> alternate textures for [[Body Addons|Body-Addons]]:
 
-Graphics can be picked from any combination of subgraphic options through a tree and branch selection method.
-Each graphic will match across a selection of subgraphic options and descend a layer before checking for more subgraphics until there is no more matching subgraphic options.
+Graphics can be picked from any combination of subgraphic options through a [Tree Structure](https://en.wikipedia.org/wiki/Tree_structure) selection method.
+Each graphic will find a match across a selection of subgraphic options and descend a layer checking for more subgraphics until there is no more matching subgraphic options.
 ## Basic Layout
 Extended Graphics can be written in two ways:
 
