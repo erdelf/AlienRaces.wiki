@@ -435,6 +435,8 @@ As with crown types, if you inherited your race from <code>HumanRace</code>, the
 </td><td>
 <code>true</code>
 </td><td>
+<strong>RimWorld 1.3 and earlier only</strong> - This has been removed in 1.4. To use non-gendered heads, you can either use [[Extension Graphics|Extension-Graphics]] to override gendered textures or create custom <code>HeadTypeDef</code>s with no gender lock.<br/><br/>
+
 If set to <code>false</code>, uses the same textures for male and female pawn heads. Vanilla humans use gendered heads; if you disable this, then you will need to provide custom head textures as all vanilla head textures are gendered.
 </td></tr>
 <tr><td>
@@ -445,6 +447,8 @@ If set to <code>false</code>, uses the same textures for male and female pawn he
 </td><td>
 <code>false</code>
 </td><td>
+<strong>RimWorld 1.3 and earlier only</strong> - This has been removed in 1.4. To use gendered bodies, you can use [[Extension Graphics|Extension-Graphics]] to specify gendered textures.<br/><br/>
+
 If set to <code>true</code>, will use male and female texture variants for the pawn body. Vanilla humans do not use gendered bodies; if you enable this, then you will need to provide custom body textures as all vanilla body textures are non-gendered.
 </td></tr>
 <tr><td>
