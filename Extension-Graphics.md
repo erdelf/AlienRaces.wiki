@@ -2,34 +2,11 @@
 
 **RimWorld / Alien Races 1.4 Only** - This feature is not availble for RimWorld 1.3 and earlier.
 
-Extended Graphics are an expansion of the old <code>hediffGraphics</code> alternate textures for [[Body Addons|Body-Addons]]:
+Extension Graphics are an expansion of the old <code>hediffGraphics</code> alternate textures for [[Body Addons|Body-Addons]] that uses a [tree structure](https://en.wikipedia.org/wiki/Tree_structure) to specify a large variety of potential alternate graphics.
 
-Graphics can be picked from any combination of subgraphic options through a [Tree Structure](https://en.wikipedia.org/wiki/Tree_structure) selection method.
-Each graphic will find a match across a selection of subgraphic options and descend a layer checking for more subgraphics until there is no more matching subgraphic options.
 ## Basic Layout
-Extended Graphics can be written in two ways:
 
-Long form: Used for extended graphics that contain subgraphics
-```xml
-<graphicOptions>
-  <path>Texture Path</path>
-  <!--Base Settings here-->
-  <subgraphics>
-    ...
-  </subgraphics>
-  <!--<prioritzation> if not using default values-->
-</graphicOptions>
-```
-Short form: Used for graphics that only has itself as a potential texture path
-```xml
-<graphicOptions>Texture Path</graphicOptions>
-```
-### GraphicOptions
-GraphicOptions is a generic name that is to be replaced with the context of use.
-
-The first level is referred to as the root-level.
-
-When Extended graphics is used for a body addon, "graphicOptions" is replaced with "li" and function identical to [Body Addons](https://github.com/erdelf/AlienRaces/wiki/Body-Addons):
+The primary use of Extension Graphics are in [Body Addons](https://github.com/erdelf/AlienRaces/wiki/Body-Addons), where they replace the aforementioned <code>hediffGraphics</code> options:
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
@@ -39,8 +16,7 @@ When Extended graphics is used for a body addon, "graphicOptions" is replaced wi
         <bodyAddons>
           <li>
             <path>Path/To/Base/Texture</path>
-            <!--Body addon specific settings here-->
-            <!-- extended graphics settings here -->
+            <!-- Extension Graphics settings here -->
           </li>
         </bodyAddons>
       </alienPartGenerator>
@@ -49,80 +25,38 @@ When Extended graphics is used for a body addon, "graphicOptions" is replaced wi
 </AlienRace.ThingDef_AlienRace>
 ```
 
-Extended Graphics can also be used instead of simple path strings in [[Graphic Paths|Graphic-Paths]] fields.
-
-"GraphicOptions" is replaced with the term "head", "body", "skull", etc. depending on the referenced field:
+Extension Graphics can also be used instead of simple path strings in [[Graphic Paths|Graphic-Paths]] fields:
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
   <alienRace>
     <graphicPaths>
       <body>
-        <!-- extended graphics settings here -->
+        <!-- Extension Graphics settings here -->
       </body>
       <bodyMasks>
-        <!-- extended graphics settings here -->
+        <!-- Extension Graphics settings here -->
       </bodyMasks>
       <head>
-        <!-- extended graphics settings here -->
+        <!-- Extension Graphics settings here -->
       </head>
       <headMasks>
-        <!-- extended graphics settings here -->
+        <!-- Extension Graphics settings here -->
       </headMasks>
       <skeleton>
-        <!-- extended graphics settings here -->
+        <!-- Extension Graphics settings here -->
       </skeleton>
       <skull>
-        <!-- extended graphics settings here -->
+        <!-- Extension Graphics settings here -->
       </skull>
       <stump>
-        <!-- extended graphics settings here -->
+        <!-- Extension Graphics settings here -->
       </stump>
     </graphicPaths>
   </alienRace>
 </AlienRace.ThingDef_AlienRace>
 ```
-Note that if using extended graphics, a folder cannot be referenced as the texture path, individual body/head paths must be constructed in the subgraphic tree.
-
-### Subgraphics
-Subgraphics contains deeper levels of Extended Graphics, but the name "subgraphics" is replaced with the criteria from a list of possible subgraphics and "graphicOptions" is replaced with the context of the subgraphic (see Nested Settings for subgraphic options)
-```xml
-<rootLevel>
-  <path>Texture Path</path>
-  <hediffGraphics>
-    <!--hediffName is replaced with the actual hediff name-->
-    <hediffName>Texture Path</hediffName>
-  </hediffGraphics>
-</rootLevel>
-```
-Multiple subgraphics can be connected together on the same layer and in deeper layers
-```xml
-<rootLevel>
-  <path>Texture Path</path>
-  <!--Base Settings-->
-  <!--Subgraphic category 1-->
-  <hediffGraphics>
-    <!--individual hediff 1-->
-    <hediffName>
-      <path>Texture Path</path>
-      <!--Sub-Subgraphic 1-->
-      <ageGraphics>
-        <!--Individual LifeStageAge 1-->
-        <lifeStageDef>Texture Path</lifeStageDef>
-        <!--Individual LifeStageAge 2-->
-        <lifeStageDef2>Texture Path</lifeStageDef2>
-      </ageGraphics>
-    </hediffName>
-    <!--indiviual hediff 2-->
-    <hediffName2>Texture Path</hediffName2>
-  </hediffGraphics>
-  <!--Subgraphic category 2-->
-  <backstoryGraphics>
-    <!--individual backstory 1-->
-    <backstoryName>Texture Path</backstoryName>
-  </backstoryGraphics>
-</rootLevel>
-```
+Note that if using Extension Graphics, paths specified in Graphics Paths must be file paths instead of folder paths. (i.e. <code>Path/To/Folder/SpecificHead</code> instead of <code>Path/To/Folder/</code>)
 
 ## Base Settings
 
@@ -155,7 +89,7 @@ Enables debugging for the specified node. If enabled, will log various bits of d
 </td><td>
 If enabled and this node has one or more variant textures, then the exact variant used will be matched to the index of the node that directly precedes this one in the list. This can be used to match variants on paired nodes such as ear or horn BodyAddons.<br/><br/>
 
-For body addons, this is resolved in the order of the body addons in their list. For graphics paths, this is resolved in the following order:<br/><br/>
+For Body Addons, this is resolved in the order of the list entries. For Graphics Paths, this is resolved in the following order:<br/><br/>
 
 <code>body &gt; bodyMasks &gt; skeleton &gt; head &gt; headMasks &gt; skull &gt; stump</code>
 </td></tr>
@@ -182,22 +116,22 @@ Sets the draw size of this graphic when used in portraits. By default or if set 
 <tr><td>
 
 ```xml
-<bodyPart>CustomBodyPart</bodyPart>
+<bodyPart>CustomBodyPartDefName</bodyPart>
 ```
-or
+and/or
 ```xml
-<bodyPart>left ear</bodyPart>
+<bodyPartLabel>left ear</bodyPartLabel>
 ```
 </td><td>
 (None)
 </td><td>
-If set, then only renders this graphics node if the specified body part is not destroyed. Typically used for Body Addons to link them to specific body parts such as ears or tails, and can either be the <code>def</code> or <code>label</code> node inside a race's BodyDef. If unspecified, then this node is always rendered.
+If set, then only renders this graphics node if the specified body part is not destroyed. Typically used for Body Addons to link them to specific body parts such as ears or tails, and can either be the <code>def</code> or <code>label</code> node inside a race's BodyDef. If both are set, then both must be matched for this graphic to be used. If unspecified, then this node is always rendered.
 </td></tr>
 </table>
 
 ## Texture Path
 
-Each of the following options can be specified in a similar fashion to [[Body Addons|Body-Addons]]. Note that texture paths are *not* strictly required for Extension Graphics as if a level is left empty, then it will automatically fall back to the level above it.
+Each of the following options can be specified in a similar fashion to [[Body Addons|Body-Addons]]. Note that texture paths are *not* strictly required for Extension Graphics as if a path is not specified for a node, then it will automatically fall back to the level above it and continue searching for valid graphics.
 
 ```xml
 <path>Path/To/Texture/MyBodyAddon</path>
@@ -226,28 +160,6 @@ etc.
 ```
 
 All Extension Graphics support both single and dual color masks, using red (<code>#FF0000</code>) for the <code>first</code> color in the channel, green (<code>#00FF00</code>) for the <code>second</code> color in the channel, and black (<code>#000000</code>) for no color.
-
-### Empty Texture Path
-A texture path can be left empty inside the xml. If the final matching subgraphic has no path defined, then the search will return back one level and continue to find a subgraphic match in the next branch.
-
-```xml
-<graphicOptions>
-  <path>Texture Path</path>
-  <hediffGraphics>
-    <!--check if hediff 1 is applicable-->
-    <hediffName1>
-      <!--no texture path defined here, check subgraphics-->
-      <path/>
-      <ageGraphics>
-        <!--Check if pawn matches lifestage defined in subgraphic-->
-        <lifeStageAgeDef>Texture Path</lifeStageAgeDef>
-      </ageGraphics>
-    </hediffName1>
-    <!--if no subgraphics in hediff 1 are available, check if hediff 2 is applicable-->
-    <hediffName2>Texture Path</hediffName2>
-  </hediffGraphics>
-</graphicOptions>
-```
 
 ## Nested Settings
 
@@ -430,36 +342,30 @@ If the pawn's <code>bodyPart</code> is at or below the specified hit point level
                                                                                                                                                                                                         
 Note: The first character of the severity value tag must be a letter and will be discarded. This is due to XML tag name rules.
 </td></tr>
+<tr><td>
+
+```xml
+<prioritization>
+  <li>Severity</li>
+  <li>Hediff</li>
+  <li>Gender</li>
+  <li>Bodytype</li>
+  <li>Headtype</li>
+  <li>Backstory</li>
+  <li>Trait</li>
+  <li>Age</li>
+  <li>Damage</li>
+</prioritization>
+```
+</td><td>
+If specified, overrides the order in which alternate graphics nodes are checked. The order listed in the example is the default order, and overriding the priority in a node does not alter the prioritization of any nested child nodes.<br/><br/>
+                                                                                                                                                                                                        
+Note: if an alternate graphic type is omitted from the list, then it will not be checked at all.
+</td></tr>
 </tbody>
 </table>
 
-## Prioritization
-
-Within the root layer, a prioritization order can be defined, this will dictate which order the subgraphic categories should be checked and is sorted in "first to last" order:
-
-```xml
-<rootLevel>
-  <path>Path/To/Base/Texture</path>
-  <!-- extension graphics options -->
-
-  <prioritization>
-    <li>Severity</li>
-    <li>Hediff</li>
-    <li>Gender</li>
-    <li>Bodytype</li>
-    <li>Headtype</li>
-    <li>Backstory</li>
-    <li>Trait</li>
-    <li>Age</li>
-    <li>Damage</li>
-  </prioritization>
-
-</rootLevel>
-```
-
-The default priority list is as shown above.
-
-### Example
+## Example
 
 All of the above settings can be tested to create entire trees of alternate textures.
 
