@@ -6,6 +6,21 @@ The development version of HAR for RimWorld 1.4 can be found here: **[Humanoid A
 
 (PH) Color generation for skin and hair may not be working as intended due to new Biotech code that controls skin and hair color. More information is needed.
 
+## `AlienRace.ThingDef_AlienRace`
+
+### General Settings
+
+`<useGenderedHeads>` and `<useGenderedBodies>` no longer exist. Please check out the documentation in [[General Settings|General-Settings]] if you require these features.
+
+### Body Addons
+`<bodyPart>` has been split into `<bodyPart>` which requires a `BodyPartDef` `defName` and `<bodyPartLabel>` which targets `label` tags. Both can be used at the same time to target a `BodyPartDef` with a specific `label`.
+
+[[Extension Graphics|Extension-Graphics]] can now be used for Body Addons.
+
+### Graphic Paths
+
+`<graphicPaths>` is no longer a list but a single node. It can also support [[Extension Graphics|Extension-Graphics]] now.
+
 # Vanilla XML Updates
 
 ## `BackstoryDef`
@@ -106,10 +121,6 @@ You no longer need to add`<li>`and`</li>`in `graphicPaths`.
   <stump>TestPawn/Stump</stump>
 </graphicPaths>
 ```
-
-## BodyAddons
-
-The `BodyPart` item located under `bodyAddons` has been changed to `BodyPartlabel`.
 
 ## `FactionDef`
 
