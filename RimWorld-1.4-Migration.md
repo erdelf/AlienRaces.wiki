@@ -107,6 +107,10 @@ You no longer need to add`<li>`and`</li>`in `graphicPaths`.
 </graphicPaths>
 ```
 
+## BodyAddons
+
+The `BodyPart` item located under `bodyAddons` has been changed to `BodyPartlabel`.
+
 ## `FactionDef`
 
 FactionDefs no longer have a `geneticVariance` or `centralMelanin` field. They have been supplanted by the `melaninRange` field.
