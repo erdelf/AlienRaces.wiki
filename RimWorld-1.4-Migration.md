@@ -2,7 +2,7 @@ This is a loose collection of notes on what has changed with RimWorld 1.4 and Bi
 
 The development version of HAR for RimWorld 1.4 can be found here: **[Humanoid Alien Races ~ Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)**
 
-# HAR Updates
+# HAR Framework Updates
 
 (PH) Color generation for skin and hair may not be working as intended due to new Biotech code that controls skin and hair color. More information is needed.
 
