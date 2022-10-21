@@ -133,7 +133,7 @@ Textures/Path/To/Custom/Textures/Female_Average_Normal_south.png
 </graphicPaths>
 ```
 
-### Using [[[Extension Graphics|Extension-Graphics]] Overrides
+### Using [[Extension Graphics|Extension-Graphics]] Overrides
 
 If you were previously using non-vanilla `crowntypes` and do not want to rename your texture files, you can use the new [[Extension Graphics|Extension-Graphics]] system to specify your alternative textures:
 
