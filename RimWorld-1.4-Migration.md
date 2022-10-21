@@ -102,9 +102,116 @@ Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crownty
 
 **Note**: Vanilla `HeadTypeDef` defNames and file names do not match. For example, the texture `Male_Average_Normal.png` is used by the `Male_AverageNormal` Def.
 
-If you were using `crownTypes` offsets inside BodyAddons, that field has been renamed to `headTypes` as well.
+If you were using `crownTypes` offsets inside BodyAddons, that field has been renamed to `headTypes` as well. There are three options for updating custom head types to 1.4:
 
-**Note**: If you only have visual differences between your different head textures, consider using variant graphics instead of creating HeadTypeDefs.
+### Using Vanilla HeadTypeDefs (Recommended for new mods)
+
+If you were using vanilla crowntype names with an optional Graphic Paths override, then all you should have to do is change your former `crowntypes` to the new `HeadTypeDef` defNames. This is the simplest way to implement custom heads, and if you only have one or two custom head textures, then changing to this method might be appealing. Remember that even if you have multiple different head textures, you can use variant textures as well.
+
+`alienPartGenerator`:
+```xml
+<headTypes Inherit="False">
+  <li>Male_AverageNormal</li>
+  <li>Female_AverageNormal</li>
+</headTypes>
+```
+
+Textures:
+```
+Textures/Path/To/Custom/Textures/Male_Average_Normal_east.png
+Textures/Path/To/Custom/Textures/Male_Average_Normal_north.png
+Textures/Path/To/Custom/Textures/Male_Average_Normal_south.png
+Textures/Path/To/Custom/Textures/Female_Average_Normal_east.png
+Textures/Path/To/Custom/Textures/Female_Average_Normal_north.png
+Textures/Path/To/Custom/Textures/Female_Average_Normal_south.png
+```
+
+`graphicPaths`:
+```xml
+<graphicPaths>
+  <head>Path/To/Custom/Textures/</head>
+</graphicPaths>
+```
+
+### Using [[[Extension Graphics|Extension-Graphics]] Overrides
+
+If you were previously using non-vanilla `crowntypes` and do not want to rename your texture files, you can use the new [[Extension Graphics|Extension-Graphics]] system to specify your alternative textures:
+
+`alienPartGenerator`:
+```xml
+<headTypes Inherit="False">
+  <li>Male_AverageNormal</li>
+  <li>Female_AverageNormal</li>
+</headTypes>
+```
+
+Textures:
+```
+Textures/Path/To/Custom/Textures/Male_Custom_east.png
+Textures/Path/To/Custom/Textures/Male_Custom_north.png
+Textures/Path/To/Custom/Textures/Male_Custom_south.png
+Textures/Path/To/Custom/Textures/Female_Custom_east.png
+Textures/Path/To/Custom/Textures/Female_Custom_north.png
+Textures/Path/To/Custom/Textures/Female_Custom_south.png
+```
+
+`graphicPaths`:
+```xml
+<graphicPaths>
+  <head>
+    <path>Path/To/Custom/Textures/</path>
+    <headtypeGraphics>
+      <Male_AverageNormal>Path/To/Custom/Textures/Male_Custom</Male_AverageNormal>
+      <Female_AverageNormal>Path/To/Custom/Textures/Female_Custom</Female_AverageNormal>
+    </headtypeGraphics>
+  </head>
+</graphicPaths>
+```
+
+You can also use this system to replicate non-gendered heads:
+```xml
+<graphicPaths>
+  <head>
+    <path>Path/To/Custom/Textures/</path>
+    <headtypeGraphics>
+      <li>
+        <headType>Male_AverageNormal</headType>
+        <genderGraphics>
+          <Male>Path/To/Custom/Textures/Ungendered_Custom</Male>
+          <Female>Path/To/Custom/Textures/Ungendered_Custom</Female>
+        </genderGraphics>
+      </li>
+    </headtypeGraphics>
+  </head>
+</graphicPaths>
+```
+
+### Custom HeadTypes
+
+Finally, you can use custom `HeadTypeDef` entries, which can make it easier to make ungendered heads. Note that if you do this, you should **NOT** use Graphic Paths overrides.
+
+`alienPartGenerator`:
+```xml
+<headTypes Inherit="False">
+  <li>MyRace_Custom</li>
+</headTypes>
+```
+
+`HeadTypeDef`:
+```xml
+<HeadTypeDef ParentName="AverageBase">
+  <defName>MyRace_Custom</defName>
+  <graphicPath>Path/To/Custom/Textures/Ungendered_Custom</graphicPath>
+  <gender>None</gender>
+</HeadTypeDef>
+```
+
+Textures:
+```
+Textures/Path/To/Custom/Textures/Ungendered_Custom_east.png
+Textures/Path/To/Custom/Textures/Ungendered_Custom_north.png
+Textures/Path/To/Custom/Textures/Ungendered_Custom_south.png
+```
 
 ## Body Types
 
