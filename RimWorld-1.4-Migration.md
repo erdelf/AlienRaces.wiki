@@ -122,6 +122,8 @@ You no longer need to add`<li>`and`</li>`in `graphicPaths`.
 </graphicPaths>
 ```
 
+Graphic Paths now also supports [[Extension Graphics|Extension-Graphics]] for conditional alternate graphics.
+
 ## `FactionDef`
 
 FactionDefs no longer have a `geneticVariance` or `centralMelanin` field. They have been supplanted by the `melaninRange` field.
