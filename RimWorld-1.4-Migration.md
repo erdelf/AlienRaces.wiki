@@ -100,9 +100,11 @@ Vanilla now has HeadTypeDefs (under `Defs\HeadTypeDefs`) associated with crownty
 </alienPartGenerator>
 ```
 
-**Note*:: Vanilla `HeadTypeDef` defNames and file names do not match. For example, the texture `Male_Average_Normal.png` is used by the `Male_AverageNormal` Def.
+**Note**: Vanilla `HeadTypeDef` defNames and file names do not match. For example, the texture `Male_Average_Normal.png` is used by the `Male_AverageNormal` Def.
 
 If you were using `crownTypes` offsets inside BodyAddons, that field has been renamed to `headTypes` as well.
+
+**Note**: If you only have visual differences between your different head textures, consider using variant graphics instead of creating HeadTypeDefs.
 
 ## Body Types
 
