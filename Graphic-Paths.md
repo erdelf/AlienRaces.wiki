@@ -1,3 +1,5 @@
+**Note**: This page is currently out of date and being rewritten Please check out the [[1.4 Migration Guide|RimWorld-1.4-Migration]] on what's changed in the meantime.
+
 # Graphic Paths
 
 All of the tags on this page, go in the tag `graphicPaths`
