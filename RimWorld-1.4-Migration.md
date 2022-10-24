@@ -1,6 +1,8 @@
 This is a loose collection of notes on what has changed with RimWorld 1.4 and Biotech's release. **THIS IS A WORK IN PROGRESS!** If you have any questions, if something doesn't match up, or you've found something we've overlooked, please join us on the [Alien Races Discord](http://discord.gg/XMCRj46)!
 
-The development version of HAR for RimWorld 1.4 can be found here: **[Humanoid Alien Races ~ Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)**
+~~The development version of HAR for RimWorld 1.4 can be found here: **[Humanoid Alien Races ~ Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)**~~
+
+The live version of HAR is now updated for 1.4 and should be used for updating race mods: **[Humanoid Alien Races - Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762)**
 
 # HAR Framework Updates
 
