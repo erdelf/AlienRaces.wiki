@@ -13,7 +13,7 @@ Xenotype and Gene integration are still in progress. For the time being, HAR rac
 ### General Settings
 
 `<useGenderedHeads>` and `<useGenderedBodies>` no longer exist. Please check out the documentation in [[General Settings|General-Settings]] if you require these features.
-Be sure to set <growthAges> for your children to experience growth moments.
+Be sure to set `<growthAges>` for your children to experience growth moments.
 
 ### Body Addons
 `<bodyPart>` has been split into `<bodyPart>` which requires a `BodyPartDef` `defName` and `<bodyPartLabel>` which targets `label` tags. Both can be used at the same time to target a `BodyPartDef` with a specific `label`.
