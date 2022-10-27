@@ -36,7 +36,11 @@ Sets the gender balance of your race. (For example, a <code>maleGenderProbabilit
 <tr><td>
 
 ```xml
-<growthAges><li>7</li><li>10</li><li>13</li></growthAges>
+<growthAges>
+  <li>7</li>
+  <li>10</li>
+  <li>13</li>
+</growthAges>
 ```
 </td><td>
 <code>7, 10, 13</code>
