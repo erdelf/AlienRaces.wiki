@@ -271,7 +271,7 @@ Biotech children and babies do not use downscaled body graphics, but two dedicat
 </alienbodytypes>
 ```
 
-LifeStageDefs now have a `workerClass` field contingent on Biotech being loaded that controls various aspects of the pawn on generation and when lifestages change:
+Human `LifeStageDef` entries have changed. There is no longer a `HumanlikeTodder` Def, and there is now a Biotech-exclusive `HumanlikePreTeenager` Def. If you use custom LifeStages, you should check out these changes. `LifeStageDef` now also has a `workerClass` field contingent on Biotech being loaded that controls various aspects of the pawn on generation and when lifestages change:
 
 ```xml
   <LifeStageDef ParentName="HumanlikeAdolescent">
