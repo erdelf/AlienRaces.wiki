@@ -32,6 +32,18 @@ Some basic settings for your race will be set here.
 </td><td>
 Sets the gender balance of your race. (For example, a <code>maleGenderProbability</code> of 0.3 means that 30% of your randomly generated race members will be male and 70% will be female.)
 </td></tr>
+
+<tr><td>
+
+```xml
+<growthAges><li>7</li><li>10</li><li>13</li></growthAges>
+```
+</td><td>
+<code>7, 10, 13</code>
+</td><td>
+Ages when a child will experience a growth moment.
+</td></tr>
+
 <tr><td>
 
 ```xml
