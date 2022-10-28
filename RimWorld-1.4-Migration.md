@@ -256,6 +256,29 @@ PawnKindDefs no longer have a `baseRecruitDifficulty` field. On closer inspectio
 
 Note that the two stack multiplicatively: if a pawn has both 0.5 ToxicResistance and 0.5 ToxicEnvironmentResistance, then they will suffer 75% less buildup/damage from environmental effects such as toxic fallout. Having 1f in either value will make them completely immune.
 
+## `SoundDef`
+
+`AudioGrain_Folder` has been "fixed" to properly only work when pointed at an entire Folder and will randomly use a sound clip within that folder. It was previously possible to misuse `AudioGrain_Folder` to point to a single clip, but this was unintended and you should use `AudioGrain_Clip` which is intended for this purpose:
+
+```xml
+<SoundDef>
+  <defName>Interact_Grenade</defName>  
+  <context>MapOnly</context>   
+  <maxSimultaneous>1</maxSimultaneous>  
+  <subSounds>
+    <li>
+      <grains>
+        <li Class="AudioGrain_Clip">
+          <clipPath>Weapon/GrenadePin</clipPath>
+        </li>
+      </grains>      
+      <volumeRange>23.91304~23.91304</volumeRange>      
+      <pitchRange>0.9576087~1.084783</pitchRange>
+    </li>
+  </subSounds>
+</SoundDef>
+```
+
 # Vanilla Code Updates
 
 (PH)
