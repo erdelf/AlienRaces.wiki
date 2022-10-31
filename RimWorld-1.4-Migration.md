@@ -338,7 +338,15 @@ Race age generation curves need to be adjusted to allow for babies and children.
 ```xml
 <onlyHaveRaceRestrictedGenes>false</onlyHaveRaceRestrictedGenes>
 ```
-If set to true, then only genes that have been explicitly whitelisted can be applied to your race.
+If set to true, then only genes that are from `<geneList>`, `<whiteGeneList>`, and `<whiteGeneTags>` can be used by your race.
+
+```xml
+<geneList>
+  <li>MyCustomGene</li>
+  <li>AnotherCustomGene</li>
+</geneList>
+```
+If set, restricts the specified genes to only be usable by your race.
 
 ```xml
 <whiteGeneList>
@@ -346,7 +354,7 @@ If set to true, then only genes that have been explicitly whitelisted can be app
   <li>AnotherCustomGene</li>
 </whiteGeneList>
 ```
-If set, allows your race to use the specified genes.
+If set, allows your race to use the specified genes without restricting them to only your race. Can be used to share genes between multiple custom races.
 
 ```xml
 <whiteGeneTags>
@@ -354,7 +362,7 @@ If set, allows your race to use the specified genes.
   <li>AnotherGeneTag</li>
 </whiteGeneTags>
 ```
-If set, allows your race to use genes with the specified exclusion tags.
+As `<whiteGeneList>`, but using exclusion tags instead of defNames.
 
 ```xml
 <blackGeneList>
