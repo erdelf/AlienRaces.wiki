@@ -50,9 +50,9 @@ Sets the gender balance of your race. (For example, a <code>maleGenderProbabilit
 </femaleFertilityAgeFactor>
 ```
 </td><td>
-Check Biotech deifnitions : C:\Program Files (x86)\Steam\SteamApps\common\RimWorld\Data\Biotech\Defs\Stats\Stats_Pawns_General.xml
+Check Biotech defs : C:\Program Files (x86)\Steam\SteamApps\common\RimWorld\Data\Biotech\Defs\Stats\Stats_Pawns_General.xml
 </td><td>
-Female fertility factor depending on age. Useful if your race does have the same age curve as humans.
+Female fertility factor depending on age. Useful if your race does have the same age curve as humans. You do not to specificy it if you dont have Biotech, or if you race has the same age curve as humans
 </td></tr>
 
 <tr><td>
@@ -68,9 +68,9 @@ Female fertility factor depending on age. Useful if your race does have the same
 </maleFertilityAgeFactor>
 ```
 </td><td>
-Check Biotech deifnitions : C:\Program Files (x86)\Steam\SteamApps\common\RimWorld\Data\Biotech\Defs\Stats\Stats_Pawns_General.xml
+Check Biotech defs : C:\Program Files (x86)\Steam\SteamApps\common\RimWorld\Data\Biotech\Defs\Stats\Stats_Pawns_General.xml
 </td><td>
-Male fertility factor depending on age. Useful if your race does have the same age curve as humans.
+Male fertility factor depending on age. Useful if your race does have the same age curve as humans. You do not to specificy it if you dont have Biotech, or if you race has the same age curve as humans
 </td></tr>
 
 <tr><td>
