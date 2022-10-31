@@ -333,4 +333,63 @@ Race age generation curves need to be adjusted to allow for babies and children.
 ```
 ## Xenotypes and GeneDefs
 
-(PH)
+**Currently only in Dev version:** The following fields have been added to [[Race Restrictions|Race-Restriction]]:
+
+```xml
+<onlyHaveRaceRestrictedGenes>false</onlyHaveRaceRestrictedGenes>
+```
+If set to true, then only genes that have been explicitly whitelisted by your race can be applied.
+
+```xml
+<whiteGeneList>
+  <li>MyCustomGene</li>
+  <li>AnotherCustomGene</li>
+</whiteGeneList>
+```
+If set, then only your race can use the specified genes.
+
+```xml
+<whiteGeneTags>
+  <li>MyGeneTag</li>
+  <li>AnotherGeneTag</li>
+</whiteGeneTags>
+```
+If set, then only your race can use genes with the specified exclusion tags.
+
+```xml
+<blackGeneList>
+  <li>UnwantedGene</li>
+  <li>AnotherUnwantedGene</li>
+</blackGeneList>
+```
+If set, then your race will not accept the specified genes.
+
+```xml
+<blackGeneTags>
+  <li>UnwantedExclusionTag</li>
+  <li>AnotherUnwantedExclusionTag</li>
+</blackGeneTags>
+```
+If set, then your race will not accept genes from the specified exclusion tags.
+
+```xml
+<blackEndoCategories>
+  <li>HairColor</li>
+  <li>BodyType</li>
+</blackEndoCategories>
+```
+If set, then your race will not accept genes from the specified endogene categories. The possible values to use here are:
+
+```
+None
+Melanin
+HairColor
+Ears
+Nose
+Jaw
+Hands
+Headbone
+Head
+BodyType
+Voice
+```
