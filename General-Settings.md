@@ -24,6 +24,7 @@ Some basic settings for your race will be set here.
 <tbody>
 
 <tr><td>
+
 ```xml
 <maleGenderProbability>0.3</maleGenderProbability>
 ```
@@ -34,6 +35,7 @@ Sets the gender balance of your race. (For example, a <code>maleGenderProbabilit
 </td></tr>
 
 <tr><td>
+
 ```xml
 <femaleFertilityAgeFactor>
   <points>
@@ -54,6 +56,7 @@ Female fertility factor depending on age. Useful if your race does have the same
 </td></tr>
 
 <tr><td>
+
 ```xml
 <maleFertilityAgeFactor>
   <points>
