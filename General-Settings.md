@@ -22,8 +22,8 @@ Some basic settings for your race will be set here.
 <tr><th align="left">Setting</th><th align="left">Default</th><th align="left">Description</th></tr>
 </thead>
 <tbody>
-<tr><td>
 
+<tr><td>
 ```xml
 <maleGenderProbability>0.3</maleGenderProbability>
 ```
@@ -31,6 +31,43 @@ Some basic settings for your race will be set here.
 <code>0.5</code>
 </td><td>
 Sets the gender balance of your race. (For example, a <code>maleGenderProbability</code> of 0.3 means that 30% of your randomly generated race members will be male and 70% will be female.)
+</td></tr>
+
+<tr><td>
+```xml
+<femaleFertilityAgeFactor>
+  <points>
+    <li>(14, 0)</li>
+    <li>(20, 1)</li>
+    <li>(28, 1)</li>
+    <li>(35, 0.5)</li>
+    <li>(40, 0.1)</li>
+    <li>(45, 0.02)</li>
+    <li>(50, 0)</li>
+  </points>
+</femaleFertilityAgeFactor>
+```
+</td><td>
+Check Biotech deifnitions : C:\Program Files (x86)\Steam\SteamApps\common\RimWorld\Data\Biotech\Defs\Stats\Stats_Pawns_General.xml
+</td><td>
+Female fertility factor depending on age. Useful if your race does have the same age curve as humans.
+</td></tr>
+
+<tr><td>
+```xml
+<maleFertilityAgeFactor>
+  <points>
+    <li>(14, 0)</li>
+    <li>(18, 1)</li>
+    <li>(50, 1)</li>
+    <li>(90, 0)</li>
+  </points>
+</maleFertilityAgeFactor>
+```
+</td><td>
+Check Biotech deifnitions : C:\Program Files (x86)\Steam\SteamApps\common\RimWorld\Data\Biotech\Defs\Stats\Stats_Pawns_General.xml
+</td><td>
+Male fertility factor depending on age. Useful if your race does have the same age curve as humans.
 </td></tr>
 
 <tr><td>
