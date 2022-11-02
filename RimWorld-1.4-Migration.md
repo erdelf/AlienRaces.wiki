@@ -401,3 +401,30 @@ Head
 BodyType
 Voice
 ```
+
+## Gene-based BodyAddons and Extension Graphics
+
+**Currently only in Dev version:** The following field has been added to [[Body Addons|Body-Addons]]:
+
+```xml
+<geneRequirement>MyCustomCosmeticGene</geneRequirement>
+```
+
+Similar to `<bodyPart>`, a Body Addon with this field set will only be rendered if the specified `GeneDef` is present on the pawn.
+
+**Currently only in Dev version:** The following options have been added to [[Extension Graphics|Extension-Graphics]]:
+
+```
+<geneGraphics>
+  <ASpecificGene>Path/To/Alt/Texture</ASpecificGene>
+</geneGraphics>
+```
+
+```
+<geneGraphics>
+  <ASpecificGene>
+    <path>Path/To/Alt/Texture</path>
+    <!-- nested settings can go here -->
+  </ASpecificGene>
+</geneGraphics>
+```
