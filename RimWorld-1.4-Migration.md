@@ -290,11 +290,11 @@ Note that the two stack multiplicatively: if a pawn has both 0.5 ToxicResistance
 Biotech children and babies do not use downscaled body graphics, but two dedicated BodyTypeDefs. You can add conditional support for them like so:
 
 ```xml
-<alienbodytypes>
+<bodyTypes>
   <li>...</li>
   <li MayRequire="Ludeon.RimWorld.Biotech">Baby</li>
   <li MayRequire="Ludeon.RimWorld.Biotech">Child</li>
-</alienbodytypes>
+</bodyTypes>
 ```
 
 Human `LifeStageDef` entries have changed. There is no longer a `HumanlikeToddler` Def, and there is now a Biotech-exclusive `HumanlikePreTeenager` Def. If you use custom LifeStages, you should check out these changes. `LifeStageDef` now also has a `workerClass` field contingent on Biotech being loaded that controls various aspects of the pawn on generation and when lifestages change:
