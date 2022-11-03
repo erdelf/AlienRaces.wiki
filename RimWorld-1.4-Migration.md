@@ -23,6 +23,7 @@ Be sure to set `<growthAges>` for your children to experience growth moments.
 ### Graphic Paths
 
 `<graphicPaths>` is no longer a list but a single node. It can also support [[Extension Graphics|Extension-Graphics]] now.
+Setting `<skinShader>Cutout</skinShader>` may be required
 
 # Vanilla XML Updates
 
