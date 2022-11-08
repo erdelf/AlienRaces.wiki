@@ -1,0 +1,174 @@
+*(This is a sub-page of [[Graphic Paths|Graphic-Paths]].)*
+
+**This feature is currently only in the Dev branch of Humanoid Alien Races. It is not usable in the live, stable version.**
+
+Apparel Graphics allow you to specify override and fallback graphics for apparel worn by your race.
+They can be used to improve compatibility with apparel, such as:
+
+1. Providing custom headwear textures for races with non-standard heads,
+2. Providing alternate textures for races with override textures for vanilla body types, or
+3. Providing fallback textures for races with custom body types for apparel without explicit textures.
+
+Apparel Graphics can be specified inside [[Graphic Paths|Graphic-Paths]] like so:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <graphicPaths>
+      <apparel>
+        <!-- Apparel Graphics options go here -->
+      </apparel>
+    </graphicPaths>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
+```
+
+# Settings
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<individualFallbackPaths>
+  <Apparel_CowboyHat>Path/To/Texture</Apparel_CowboyHat>
+  <Apparel_Parka>Path/To/Texture</Apparel_Parka>
+  <CustomApparelDef>Path/To/Texture</CustomApparelDef>
+</individualFallbackPaths>
+```
+</td><td>
+If set, overrides the <code>wornGraphicPath</code> of the specified apparel for your race.
+<code>pathPrefix</code> is not applied to these paths.
+</td></tr>
+<tr><td>
+
+```xml
+<pathPrefix>Path/Prefix/</pathPrefix>
+```
+</td><td>
+If set, will attempt to find custom textures for worn apparel by prepend the given prefix to the
+<code>wornGraphicPath</code> of all apparel (including headwear) worn by your race.
+</td></tr>
+<tr><td>
+
+```xml
+<fallbacks>
+  <li>
+    <!-- fallback options go here -->
+  </li>
+  <li>
+    <!-- more options go here -->
+  </li>
+  <li>
+    <!-- you can do this all day -->
+  </li>
+</fallbacks>
+```
+</td><td>
+Specifies fallback textures based on a number of criteria. Fallback options are checked for suitability in list order and the first match for any given piece of apparel will be used. Please see the Fallback Options section below for more details.
+</td></tr>
+<tr><td>
+
+```xml
+<bodyTypeFallback>Hulk</bodyTypeFallback>
+```
+</td><td>
+Default value: (None)<br /><br />
+
+If set, will attempt to use textures for the specified body type for your race if other override options do not yield
+usable textures.
+</td></tr>
+<tr><td>
+
+```xml
+<femaleBodyTypeFallback>Thin</femaleBodyTypeFallback>
+```
+</td><td>
+Default value: (None)<br /><br />
+
+If set, will attempt to use textures for the specified body type for female members of your race if other
+override options do not yield usable textures.
+</td></tr>
+</tbody>
+</table>
+
+## Fallback Options
+
+The following options are usable inside `<fallbacks>` entries.
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<wornGraphicPath>Path/To/Texture</wornGraphicPath>
+```
+or
+```xml
+<wornGraphicPaths>
+  <li>Path/To/Texture</li>
+  <li>Path/To/Another/Texture</li>
+  <li>Path/To/Alternate/Texture</li>
+</wornGraphicPaths>
+```
+</td><td>
+The texture or textures to be used if this fallback is suitable for the given Apparel.<br/><br/>
+If the plural <code>wornGraphicPaths</code> is used, then a semi-random entry from the list will be used
+based on the apparel Def's <code>HashCode</code>.<br/><br/>
+<em>Tip: You can also use a fully transparent texture to make apparel invisible.</em> 
+</td></tr>
+<tr><td>
+
+```xml
+<apparelTags>
+  <li>IndustrialBasic</li>
+  <li>MyApparelTag</li>
+</apparelTags>
+```
+</td><td>
+If set, then this fallback will only be used if the apparel has at least one of the specified apparel tags.
+</td></tr>
+<tr><td>
+
+```xml
+<bodyPartGroups>
+  <li>Torso</li>
+  <li>Legs</li>
+</bodyPartGroups>
+```
+</td><td>
+If set, then this fallback will only be used if the apparel covers at least one of the specified body part groups.
+</td></tr>
+<tr><td>
+
+```xml
+<layers>
+  <li>Overhead</li>
+  <li>Shell</li>
+  <li>Middle</li>
+  <li>OnSkin</li>
+</layers>
+```
+</td><td>
+If set, then this fallback will only be used if the apparel occupies at least one of the specified apparel layers.
+</td></tr>
+</tbody>
+</table>
+
+## Override Priority
+
+Apparel Graphics are resolved in the following order:
+
+1. If an `individualFallbackPaths` entry for a given Apparel type is specified, the path given will be used. Further fallbacks will not be used if no usable textures are found at the specified path.
+2. If a `prefixPath` is set, then an attempt to find custom textures for your race will be made. If textures are not found, then the next step will be attempted.
+3. The standard `wornGraphicPath` will be searched for usable textures. If no textures are found, then fallback options will be tested.
+4. Individual `fallbacks` options will be checked against the Apparel. If any matches are made, the specified graphic path will be used instead. If this fails to find usable textures, no further fallbacks will be used.
+5. If the pawn is female and a `femaleBodyTypeFallback` is set, then textures for the specified body type will attempt to be used. If this fails to find usable textures, the next step will be attempted.
+6. If a `bodyTypeFallback` is set, then textures for the specified body type will attempt to be used.
+7. If all else fails, the standard `wornGraphicPath` will be used as per vanilla behavior. This will most likely cause an error if this point is reached.
