@@ -34,9 +34,18 @@ Apparel Graphics can be specified inside [[Graphic Paths|Graphic-Paths]] like so
 
 ```xml
 <individualFallbackPaths>
-  <Apparel_CowboyHat>Path/To/Texture</Apparel_CowboyHat>
-  <Apparel_Parka>Path/To/Texture</Apparel_Parka>
-  <CustomApparelDef>Path/To/Texture</CustomApparelDef>
+  <li>
+    <key>Apparel_CowboyHat</key>
+    <value>Path/To/Hat/Texture</value>
+  </li>
+  <li>
+    <key>Apparel_Parka</key>
+    <value>Path/To/Parka/Texture</value>
+  </li>
+  <li>
+    <key>CustomApparelDef</key>
+    <value>Path/To/Custom/Texture</value>
+  </li>
 </individualFallbackPaths>
 ```
 </td><td>
