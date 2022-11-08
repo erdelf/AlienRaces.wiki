@@ -1,105 +1,186 @@
-**Note**: This page is currently out of date and being rewritten Please check out the [[1.4 Migration Guide|RimWorld-1.4-Migration]] on what's changed in the meantime.
+Graphic Paths are used to override various texture paths related to your race.
+**Please note that this section has changed significantly in RimWorld v1.4.**
 
-# Graphic Paths
-
-All of the tags on this page, go in the tag `graphicPaths`
-```xml
-        <graphicPaths>
-
-        </graphicPaths>
-```
-
-## Setting the default
-
-The `GraphicPath` tag is a list which uses the first entry as the default.  
-In the respective entries you can set the path to the heads, bodies, dessicated bodies and skulls.
+Graphic Paths should be placed inside the <code>alienRace</code> tag:
 
 ```xml
-            <li>
-                <body>TestPawn/Base/</body>
-                <head>TestPawn/Head/</head>
-                <skeleton>TestPawn/Dessicated/</skeleton>
-                <skull>TestPawn/Skull/</skull>
-                <stump>TestPawn/Stump</stump>
-            </li>
-```
-*Note: leaving these fields blank would cause the pawn to be without head or without body. Not using these fields at all, will use the human default*
-
-With no further settings changed, the game will search for the following files for the bodies: `TestPawn/Base/gender + _ + Naked_ + BodyType + _ + south/east/north/west`  
-for the heads the path is:  
-`TestPawn/Head/ gender + _ + crownType + _ + south/east/north/west`  
-With `Average_Normal` being the default `crownType`.
-
-If **non gendered** crowns or bodytypes are used, then omit the gender term in the file path name.
-
-You can also optionally give a folder with random masks to use for the head or body graphics. Variant rules apply the same as with body addons.
-```xml
-                <headMasks>TestPawn/Head/Masks</headMasks>
-                <bodyMasks>TestPawn/Body/Masks</bodyMasks>
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <graphicPaths>
+      <!-- Graphic Paths are listed here -->
+    </graphicPaths>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
 ```
 
+# Settings
 
-## Setting graphics for lifestages
-Besides the normal graphic settings, it is also possible to assign new graphic paths to seperate lifestages.
-For all listed lifeStages, the listed graphics will be used instead of the default ones.
-
-There are also a variety of custom graphic settings you can set that would only count for the set life stages.
-```xml
-            <li>
-                <lifeStageDefs>
-                    <li>HumanlikeAdult</li>
-                </lifeStageDefs>
-                <body>TestPawn/BaseAdult/</body>
-                <head>TestPawn/HeadAdults/</head>
-                <skeleton>TestPawn/Dessicated/</skeleton>
-                <skull>TestPawn/Skull/</skull>
-
-                <customDrawSize>(1.2, 1.2)</customDrawSize>
-                <customPortraitDrawSize>(1.2, 1.2)</customPortraitDrawSize>
-                <customHeadDrawSize>(1.2, 1.2)</customHeadDrawSize>
-                <customPortraitHeadDrawSize>(1.2, 1.2)</customPortraitHeadDrawSize>
-                <headOffset>(0.1, 0.2)</headOffset>
-                <headOffsetDirectional>
-                    <north>(0.1, 0.1)</north>
-                    <east>(0.1, 0.1)</east>
-                    <south>(0.1, 0.1)</south>
-                    <west>(0.1, 0.1)</west>
-                </headOffsetDirectional>
-                <skinShader>CutoutSkin</skinShader>
-            </li>
-```
-
-## Resulting Graphic Paths
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
 
 ```xml
-        <graphicPaths>
-            <li>
-                <body>TestPawn/Base/</body>
-                <head>TestPawn/Head/</head>
-                <skeleton>TestPawn/Dessicated/</skeleton>
-                <skull>TestPawn/Skull/</skull>
-            </li>
-            <li>
-                <lifeStageDefs>
-                    <li>HumanlikeAdult</li>
-                </lifeStageDefs>
-                <body>TestPawn/BaseAdult/</body>
-                <head>TestPawn/HeadAdults/</head>
-                <skeleton>TestPawn/Dessicated/</skeleton>
-                <skull>TestPawn/Skull/</skull>
-
-                <customDrawSize>(1.2, 1.2)</customDrawSize>
-                <customPortraitDrawSize>(1.2, 1.2)</customPortraitDrawSize>
-                <customHeadDrawSize>(1.2, 1.2)</customHeadDrawSize>
-                <customPortraitHeadDrawSize>(1.2, 1.2)</customPortraitHeadDrawSize>
-                <headOffset>(0.1, 0.2)</headOffset>
-                <headOffsetDirectional>
-                    <north>(0.1, 0.1)</north>
-                    <east>(0.1, 0.1)</east>
-                    <south>(0.1, 0.1)</south>
-                    <west>(0.1, 0.1)</west>
-                </headOffsetDirectional>
-                <skinShader>CutoutSkin</skinShader>
-            </li>
-        </graphicPaths>
+<body>Alternate/Path/Prefix/</body>
 ```
+or
+```xml
+<body>
+  <path>Alternate/Path/Prefix/</path>
+  <!-- Extension Graphics here -->
+</body>
+```
+</td><td>
+Default value: <code>Things/Pawn/Humanlike/Bodies/</code><br /><br />
+
+Overrides body texture paths by replacing the path up to the file name as defined in <code>BodyTypeDef</code> objects.
+Supports [[Extension Graphics|Extension-Graphics]].
+</td></tr>
+<tr><td>
+
+```xml
+<bodyMasks>Path/Prefix/</bodyMasks>
+```
+or
+```xml
+<bodyMasks>
+  <path>Path/Prefix/</path>
+  <!-- Extension Graphics here -->
+</bodyMasks>
+```
+</td><td>
+Default value: (None)<br /><br />
+
+If set, applies the textures at the specified location as color masks on body textures.
+Supports [[Extension Graphics|Extension-Graphics]].
+</td></tr>
+<tr><td>
+
+```xml
+<head>Alternate/Path/Prefix/</head>
+```
+or
+```xml
+<head>
+  <path>Alternate/Path/Prefix/</path>
+  <!-- Extension Graphics here -->
+</head>
+```
+</td><td>
+Default value: <code>Things/Pawn/Humanlike/Heads/</code><br /><br />
+
+Overrides head texture paths by replacing the path up to the file name as defined in <code>HeadTypeDef</code> objects.
+Supports [[Extension Graphics|Extension-Graphics]].
+</td></tr>
+<tr><td>
+
+```xml
+<headMasks>Path/Prefix</headMasks>
+```
+or
+```xml
+<headMasks>
+  <path>Path/Prefix/</path>
+  <!-- Extension Graphics here -->
+</headMasks>
+```
+</td><td>
+Default value: (None)<br /><br />
+
+If set, applies the textures at the specified location as color masks on head textures.
+Supports [[Extension Graphics|Extension-Graphics]].
+</td></tr>
+<tr><td>
+
+```xml
+<skeleton>Alternate/Path</skeleton>
+```
+or
+```xml
+<skeleton>
+  <path>Alternate/Path</path>
+  <!-- Extension Graphics here -->
+</skeleton>
+```
+</td><td>
+Default value: <code>Things/Pawn/Humanlike/HumanoidDessicated</code><br /><br />
+
+Overrides the Dessicated or "skeleton" texture used for human corpses.
+Supports [[Extension Graphics|Extension-Graphics]].
+</td></tr>
+<tr><td>
+
+```xml
+<skull>Alternate/Path</skull>
+```
+or
+```xml
+<skull>
+  <path>Alternate/Path</path>
+  <!-- Extension Graphics here -->
+</skull>
+```
+</td><td>
+Default value: <code>Things/Pawn/Humanlike/Heads/None_Average_Skull</code><br /><br />
+
+Overrides the skull texture used for dessicated human corpses.
+Supports [[Extension Graphics|Extension-Graphics]].
+</td></tr>
+<tr><td>
+
+```xml
+<stump>Alternate/Path</stump>
+```
+or
+```xml
+<stump>
+  <path>Alternate/Path</path>
+  <!-- Extension Graphics here -->
+</stump>
+```
+</td><td>
+Default value: <code>Things/Pawn/Humanlike/Heads/None_Average_Stump</code><br /><br />
+
+Overrides the stump texture used for decapitated human corpses.
+Supports [[Extension Graphics|Extension-Graphics]].
+</td></tr>
+<tr><td>
+
+```xml
+<apparel>
+  <!-- Apparel override settings here -->
+</apparel>
+```
+</td><td>
+Default value: (None)<br /><br />
+
+Sets apparel texture overrides and fallbacks. See [[Apparel Graphics|Apparel-Graphics]] for more details.
+</td></tr>
+<tr><td>
+
+```xml
+<skinShader>CutoutSkin</skinShader>
+```
+</td><td>
+Default value: <code>CutoutSkin</code><br /><br />
+
+Overrides the default <code>ShaderType</code> used for rendering pawns of your race. Defaults to <code>CutoutSkin</code>, which by default adds a reddish hue to shading. If this looks bad, then you can either change this to <code>Cutout</code> or change the <code>skinColor</code> below.
+</td></tr>
+<tr><td>
+
+```xml
+<skinColor>(1,0,0,1)</skinColor>
+```
+</td><td>
+Default value: <code>(1,0,0,1)</code><br /><br />
+
+Overrides the default color used by <code>CutoutSkin</code> for pawns of your race.
+</td></tr>
+</tbody>
+</table>
+
+## RimWorld v1.4
+
+As of RimWorld v1.4, GraphicPaths is no longer a list as lifeStage-based overrides are now done via [[Extension Graphics|Extension-Graphics]] instead of via list entries. Extension Graphics can be used in all fields that were previously simple paths.
