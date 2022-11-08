@@ -1,13 +1,11 @@
-# Groundwork
-
 The Humanoid Alien Races framework lets you create alien races easily without writing your own code, however alien races in general are still a relatively advanced topic. It's highly recommended that you read up on or review the following topics on the main RimWorld wiki's tutorial section:
 
 * [Mod folder structure](https://rimworldwiki.com/wiki/Modding_Tutorials/Mod_folder_structure) - How to create a mod folder and where files need to be placed for them to be read correctly by RimWorld.
 * XML Defs (link TBD)
 
-## General Tips
+## Important Tip
 
-* Most features in the HAR framework default to human defaults if omitted. If you are unsure what something does or whether you need it, then leave it out unless the game complains about it!
+* Most features in the HAR framework fall back to human defaults if omitted. If you are unsure what something does or whether you need it, then leave it out unless the game complains about it!
 
 # First Steps
 
