@@ -6,6 +6,7 @@
    - [[Body Addons| Body-Addons]]
    - [[Extension Graphics | Extension-Graphics]]
 4. [[Graphic Paths | Graphic-Paths]] 
+   - [[Apparel Graphics | Apparel-Graphics]]
 6. [[Style Settings | Style-Settings]]
 6. [[Thought Settings | Thought-Settings]]  
 7. [[Relation Settings | Relation-Settings]]  
