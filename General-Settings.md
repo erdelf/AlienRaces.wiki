@@ -1,5 +1,3 @@
-# General Settings
-
 All of the settings specified in this page go inside the `<generalSettings>` tag of your race Def's `<alienRace>` properties.
 
 ```xml
