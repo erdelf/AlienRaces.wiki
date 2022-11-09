@@ -33,7 +33,7 @@ Apparel Graphics can be specified inside [[Graphic Paths|Graphic-Paths]] like so
 <tr><td>
 
 ```xml
-<individualFallbackPaths>
+<individualPaths>
   <li>
     <key>Apparel_CowboyHat</key>
     <value>Path/To/Hat/Texture</value>
@@ -46,7 +46,7 @@ Apparel Graphics can be specified inside [[Graphic Paths|Graphic-Paths]] like so
     <key>CustomApparelDef</key>
     <value>Path/To/Custom/Texture</value>
   </li>
-</individualFallbackPaths>
+</individualPaths>
 ```
 </td><td>
 If set, overrides the <code>wornGraphicPath</code> of the specified apparel for your race.
@@ -181,3 +181,125 @@ Apparel Graphics are resolved in the following order:
 5. If the pawn is female and a `femaleBodyTypeFallback` is set, then textures for the specified body type will attempt to be used. If this fails to find usable textures, the next step will be attempted.
 6. If a `bodyTypeFallback` is set, then textures for the specified body type will attempt to be used.
 7. If all else fails, the standard `wornGraphicPath` will be used as per vanilla behavior. This will most likely cause an error if this point is reached.
+
+# Examples
+
+## Example 1: Custom BodyType Fallbacks
+
+If you are using completely custom BodyTypes for your race, you often run into the issue of non-supported apparel not having textures for your custom BodyType. Previously this would typically mean whitelisting supported apparel and not allowing non-supported apparel to be worn, but now `<fallbacks>` can be used to specify textures to be used if a pawn of your race wears unsupported apparel:
+
+```xml
+<graphicPaths>
+  <apparel>
+
+    <fallbacks>
+      <!-- Override all industrial military headwear with a helmet texture -->
+      <li>
+        <wornGraphicPath>MyRace/Things/Apparel/CustomHelmet</wornGraphicPath>
+        <layers>
+          <li>Overhead</li>
+        </layers>
+        <apparelTags>
+          <li>IndustrialMilitaryBasic</li>
+          <li>IndustrialMilitaryAdvanced</li>
+        </apparelTags>
+      </li>
+      <!-- Override all industrial military chest armor with an armor texture -->
+      <li>
+        <wornGraphicPath>MyRace/Things/Apparel/CustomArmor</wornGraphicPath>
+        <bodyPartGroups>
+          <li>Torso</li>
+        </bodyPartGroups>
+        <apparelTags>
+          <li>IndustrialMilitaryBasic</li>
+          <li>IndustrialMilitaryAdvanced</li>
+        </apparelTags>
+      </li>
+      <!-- Override all other chest apparel with a shirt texture -->
+      <li>
+        <wornGraphicPath>MyRace/Things/Apparel/CustomShirt</wornGraphicPath>
+        <bodyPartGroups>
+          <li>Torso</li>
+        </bodyPartGroups>
+      </li>
+      <!-- Make all remaining non-supported apparel invisible -->
+      <li>
+        <wornGraphicPath>MyRace/Things/Apparel/TransparenTexture</wornGraphicPath>
+      </li>
+    </fallbacks>
+
+  </apparel>
+</graphicPaths>
+```
+
+Alternatively, if your race's custom body type is close enough to a vanilla body type that using the textures for the vanilla body type would be acceptable, you can specify such a fallback like so:
+
+```xml
+<graphicPaths>
+  <apparel>
+
+    <!-- Use Hulk textures for male and non-gendered pawns -->
+    <bodyTypeFallback>Hulk</bodyTypeFallback>
+
+    <!-- Use Thin textures for female pawns -->
+    <femaleBodyTypeFallback>Thin</femaleBodyTypeFallback>
+
+  </apparel>
+</graphicPaths>
+```
+
+## Example 2: Race-Specific Overrides
+
+Race-specific override textures can be used if you have:
+
+1. Custom textures for vanilla BodyTypes (such as Kurin bodies, which override Female),
+2. Custom head textures that normal human headwear doesn't fit well on, or
+3. Otherwise just want to make normal apparel look differently on your race.
+
+The recommended way to do this is with a Path Prefix:
+
+```xml
+<graphicPaths>
+  <apparel>
+
+    <!-- Prefix is added to all apparel texture requests for this race -->
+    <pathPrefix>MyRace/</bodyTypeFallback>
+
+  </apparel>
+</graphicPaths>
+```
+
+For example, these are the wornGraphicPaths for the vanilla cowboy hat and duster:
+
+```
+Things/Pawn/Humanlike/Apparel/CowboyHat/CowboyHat
+Things/Pawn/Humanlike/Apparel/Duster/Duster
+```
+
+With the prefix active, Apparel Graphics will attempt to find textures at the following paths instead:
+
+```
+MyRace/Things/Pawn/Humanlike/Apparel/CowboyHat/CowboyHat
+MyRace/Things/Pawn/Humanlike/Apparel/Duster/Duster
+```
+
+Alternatively, you can specify individual apparel Defs to override:
+
+```xml
+<graphicPaths>
+  <apparel>
+
+    <individualPaths>
+      <li>
+        <key>Apparel_Tuque</key>
+        <value>MyCustomRace/Apparel/Headwear/AlienTuque</value>
+      </li>
+      <li>
+        <key>Apparel_Parka</key>
+        <value>MyCustomRace/Apparel/Body/AlienParka</value>
+      </li>
+    </individualPaths>
+
+  </apparel>
+</graphicPaths>
+```
