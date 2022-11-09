@@ -170,11 +170,29 @@ If set, then this fallback will only be used if the apparel occupies at least on
 </tbody>
 </table>
 
+All path nodes also support [[Extension Graphics|Extension-Graphics]]. For example, you could set different `<pathPrefix>` values based on pawn gender:
+
+```xml
+<graphicPaths>
+  <apparel>
+
+    <pathPrefix>
+      <path>MyRace/</path>
+      <genderGraphics>
+        <Male>MyRace/Male/</Male>
+        <Female>MyRace/Female/</Female>
+      </genderGraphics>
+    </pathPrefix>
+
+  </apparel>
+</graphicPaths>
+```
+
 ## Override Priority
 
 Apparel Graphics are resolved in the following order:
 
-1. If an `individualFallbackPaths` entry for a given Apparel type is specified, the path given will be used. Further fallbacks will not be used if no usable textures are found at the specified path.
+1. If an `individualPaths` entry for a given Apparel type is specified, the path given will be used. Further fallbacks will not be used if no usable textures are found at the specified path.
 2. If a `prefixPath` is set, then an attempt to find custom textures for your race will be made. If textures are not found, then the next step will be attempted.
 3. The standard `wornGraphicPath` will be searched for usable textures. If no textures are found, then fallback options will be tested.
 4. Individual `fallbacks` options will be checked against the Apparel. If any matches are made, the specified graphic path will be used instead. If this fails to find usable textures, no further fallbacks will be used.
@@ -263,7 +281,7 @@ The recommended way to do this is with a Path Prefix:
   <apparel>
 
     <!-- Prefix is added to all apparel texture requests for this race -->
-    <pathPrefix>MyRace/</bodyTypeFallback>
+    <pathPrefix>MyRace/</pathPrefix>
 
   </apparel>
 </graphicPaths>
