@@ -188,6 +188,25 @@ All path nodes also support [[Extension Graphics|Extension-Graphics]]. For examp
 </graphicPaths>
 ```
 
+Note that if you use Extension Graphics for `<individualPaths>` or `<fallbacks>`, the pawn's BodyType will not be automatically appended to the path; you will need to specify it explicitly if needed:
+
+```xml
+<graphicPaths>
+  <apparel>
+
+    <fallback>
+      <li>
+        <genderGraphics>
+          <Male>MyRace/Apparel/CustomOutfit_Male</Male>
+          <Female>MyRace/Apparel/CustomOutfit_Female</Female>
+        </genderGraphics>
+      </li>
+    </pathPrefix>
+
+  </apparel>
+</graphicPaths>
+```
+
 ## Override Priority
 
 Apparel Graphics are resolved in the following order:
