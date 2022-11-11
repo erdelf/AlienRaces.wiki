@@ -41,12 +41,12 @@ Supports [[Extension Graphics|Extension-Graphics]].
 <tr><td>
 
 ```xml
-<bodyMasks>Path/Prefix/</bodyMasks>
+<bodyMasks>Path/To/Textures</bodyMasks>
 ```
 or
 ```xml
 <bodyMasks>
-  <path>Path/Prefix/</path>
+  <path>Path/To/Textures</path>
   <!-- Extension Graphics here -->
 </bodyMasks>
 ```
@@ -77,12 +77,12 @@ Supports [[Extension Graphics|Extension-Graphics]].
 <tr><td>
 
 ```xml
-<headMasks>Path/Prefix</headMasks>
+<headMasks>Path/To/Textures</headMasks>
 ```
 or
 ```xml
 <headMasks>
-  <path>Path/Prefix/</path>
+  <path>Path/To/Textures</path>
   <!-- Extension Graphics here -->
 </headMasks>
 ```
