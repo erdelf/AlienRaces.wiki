@@ -336,7 +336,7 @@ Race age generation curves need to be adjusted to allow for babies and children.
 ```
 ## Xenotypes and GeneDefs
 
-**Currently only in Dev version:** The following fields have been added to [[Race Restrictions|Race-Restriction]]:
+**Now available in Live:** The following fields have been added to [[Race Restrictions|Race-Restriction]]:
 
 ```xml
 <onlyHaveRaceRestrictedGenes>false</onlyHaveRaceRestrictedGenes>
@@ -407,7 +407,7 @@ Voice
 
 ## Gene-based BodyAddons and Extension Graphics
 
-**Currently only in Dev version:** The following field has been added to [[Body Addons|Body-Addons]]:
+**Now available in Live:** The following field has been added to [[Body Addons|Body-Addons]]:
 
 ```xml
 <geneRequirement>MyCustomCosmeticGene</geneRequirement>
@@ -415,7 +415,7 @@ Voice
 
 Similar to `<bodyPart>`, a Body Addon with this field set will only be rendered if the specified `GeneDef` is present on the pawn.
 
-**Currently only in Dev version:** The following options have been added to [[Extension Graphics|Extension-Graphics]]:
+**Now available in Live:** The following options have been added to [[Extension Graphics|Extension-Graphics]]:
 
 ```
 <geneGraphics>
