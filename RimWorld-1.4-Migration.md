@@ -192,7 +192,7 @@ You can also use this system to replicate non-gendered heads:
 
 ### Custom HeadTypes
 
-Finally, you can use custom `HeadTypeDef` entries, which can make it easier to make ungendered heads. Note that if you do this, you should **NOT** use Graphic Paths overrides.
+Finally, you can use custom `HeadTypeDef` entries, which can make it easier to make ungendered heads. Note that even if you specify a custom path in these HeadTypeDefs, you still have to use a [[Graphic Paths|Graphic-Paths]] override for it to resolve correctly, since the default value for Graphic Paths will point it back at the vanilla path.
 
 `alienPartGenerator`:
 ```xml
