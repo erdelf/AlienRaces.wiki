@@ -334,6 +334,44 @@ Race age generation curves need to be adjusted to allow for babies and children.
   </points>
 </ageGenerationCurve>
 ```
+
+## Children Backstory Filters
+
+**Only available in Dev branch:** The following fields in [[General Settings|General-Settings]] can be used to set the backstories used by babies and children:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <generalSettings>
+
+      <!-- Used when a baby is born -->
+      <childBackstoryFilter>
+        <categories>
+          <li>MyCustomChildBackstoryCategory</li>
+        </categories>
+      </childBackstoryFilter>
+
+      <!-- Used when a child becomes an adult -->
+      <adultBackstoryFilter>
+        <categories>
+          <li>MyCustomAdultBackstoryCategory</li>
+        </categories>
+      </adultBackstoryFilter>
+
+      <!-- Used when a vatgrown pawn becomes an adult -->
+      <adultVatBackstoryFilter>
+        <categories>
+          <li>MyCustomVatGrownBackstoryCategory</li>
+        </categories>
+      </adultVatBackstoryFilter>
+
+    </generalSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
+```
+
+Each of these fields is a vanilla `BackstoryCategoryFilter` object and accepts all the same fields that can be used in `PawnKindDef` backstory filters.
+
 ## Xenotypes and GeneDefs
 
 **Now available in Live:** The following fields have been added to [[Race Restrictions|Race-Restriction]]:
