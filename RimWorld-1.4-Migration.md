@@ -346,23 +346,29 @@ Race age generation curves need to be adjusted to allow for babies and children.
 
       <!-- Used when a baby is born -->
       <childBackstoryFilter>
-        <categories>
-          <li>MyCustomChildBackstoryCategory</li>
-        </categories>
+        <li>
+          <categories>
+            <li>MyCustomChildBackstoryCategory</li>
+          </categories>
+        </li>
       </childBackstoryFilter>
 
       <!-- Used when a child becomes an adult -->
       <adultBackstoryFilter>
-        <categories>
-          <li>MyCustomAdultBackstoryCategory</li>
-        </categories>
+        <li>
+          <categories>
+            <li>MyCustomAdultBackstoryCategory</li>
+          </categories>
+        </li>
       </adultBackstoryFilter>
 
       <!-- Used when a vatgrown pawn becomes an adult -->
       <adultVatBackstoryFilter>
-        <categories>
-          <li>MyCustomVatGrownBackstoryCategory</li>
-        </categories>
+        <li>
+          <categories>
+            <li>MyCustomVatGrownBackstoryCategory</li>
+          </categories>
+        </li>
       </adultVatBackstoryFilter>
 
     </generalSettings>
