@@ -344,7 +344,7 @@ Race age generation curves need to be adjusted to allow for babies and children.
   <alienRace>
     <generalSettings>
 
-      <!-- Used when a baby is born -->
+      <!-- Used when a baby becomes a child -->
       <childBackstoryFilter>
         <li>
           <categories>
