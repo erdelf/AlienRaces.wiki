@@ -1,6 +1,6 @@
 *(This is a sub-page of [[Graphic Paths|Graphic-Paths]].)*
 
-**This feature is currently only in the Dev branch of Humanoid Alien Races. It is not usable in the live, stable version.**
+**This feature is only available in Humanoid Alien Races for RimWorld 1.4.** It is not available in earlier versions.
 
 Apparel Graphics allow you to specify override and fallback graphics for apparel worn by your race.
 They can be used to improve compatibility with apparel, such as:
