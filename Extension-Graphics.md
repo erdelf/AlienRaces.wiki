@@ -345,6 +345,21 @@ Note: The first character of the severity value tag must be a letter and will be
 <tr><td>
 
 ```xml
+<geneGraphics>
+  <CustomGene>Path/To/Alternate/Texture</CustomGene>
+  <AnotherCustomGene>
+    <path>Path/To/Another/Alternate/Texture</path>
+    <!-- nested settings can go here -->
+  </AnotherCustomGene>
+</geneGraphics>
+```
+</td><td>
+<strong>Biotech DLC only</strong><br/><br/>
+If the pawn has the specified gene, then this alternate graphic will be used.
+</td></tr>
+<tr><td>
+
+```xml
 <prioritization>
   <li>Severity</li>
   <li>Hediff</li>
@@ -355,6 +370,7 @@ Note: The first character of the severity value tag must be a letter and will be
   <li>Trait</li>
   <li>Age</li>
   <li>Damage</li>
+  <li>Gene</li>
 </prioritization>
 ```
 </td><td>
