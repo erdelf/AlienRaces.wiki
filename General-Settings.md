@@ -647,37 +647,6 @@ The human default is as shown.
 <tr><td>
 
 ```xml
-<maleFertilityAgeFactor>
-  <li>(14, 0)</li>
-  <li>(18, 1)</li>
-  <li>(50, 1)</li>
-  <li>(90, 0)</li>
-</maleFertilityAgeFactor>
-```
-</td><td>
-Sets the fertility of male members of your race.<br/><br/>
-The human default is as shown.
-</td></tr>
-<tr><td>
-
-```xml
-<femaleFertilityAgeFactor>
-  <li>(14, 0)</li>
-  <li>(20, 1)</li>
-  <li>(28, 1)</li>
-  <li>(35, 0.5)</li>
-  <li>(40, 0.1)</li>
-  <li>(45, 0.02)</li>
-  <li>(50, 0)</li>
-</femaleFertilityAgeFactor>
-```
-</td><td>
-Sets the fertility of female members of your race.<br/><br/>
-The human default is as shown.
-</td></tr>
-<tr><td>
-
-```xml
 <newbornBackstoryFilter>
   <li>
     <categories>
@@ -796,6 +765,37 @@ Unless otherwise specified, all of the following settings are optional.
 </td><td>
 Overrides the <code>PawnKindDef</code> that newborn children of your race should use.<br/><br/>
 By default, Biotech uses the <code>PawnKindDef</code> of the mother at birth.
+</td></tr>
+<tr><td>
+
+```xml
+<maleFertilityAgeFactor>
+  <li>(14, 0)</li>
+  <li>(18, 1)</li>
+  <li>(50, 1)</li>
+  <li>(90, 0)</li>
+</maleFertilityAgeFactor>
+```
+</td><td>
+Sets the fertility of male members of your race.<br/><br/>
+The human default is as shown.
+</td></tr>
+<tr><td>
+
+```xml
+<femaleFertilityAgeFactor>
+  <li>(14, 0)</li>
+  <li>(20, 1)</li>
+  <li>(28, 1)</li>
+  <li>(35, 0.5)</li>
+  <li>(40, 0.1)</li>
+  <li>(45, 0.02)</li>
+  <li>(50, 0)</li>
+</femaleFertilityAgeFactor>
+```
+</td><td>
+Sets the fertility of female members of your race.<br/><br/>
+The human default is as shown.
 </td></tr>
 <tr><td>
 
