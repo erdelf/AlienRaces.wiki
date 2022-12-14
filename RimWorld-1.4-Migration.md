@@ -4,28 +4,7 @@ The live version of HAR is now updated for 1.4 and should be used for updating r
 
 Features for Biotech compatibility are still being developed and tested. The development version of HAR for RimWorld 1.4 can be found here: **[Humanoid Alien Races ~ Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)** - Note that since it has a different packageId from the live version of HAR, mods may throw an error about missing dependencies. This is normal and can safely be ignored; loading both at the same time may break your game.
 
-# HAR Framework Updates
-
-Xenotype and Gene integration are still in progress. For the time being, HAR races should not be considered fully compatible with Biotech.
-
-## `AlienRace.ThingDef_AlienRace`
-
-### General Settings
-
-`<useGenderedHeads>` and `<useGenderedBodies>` no longer exist. Please check out the documentation in [[General Settings|General-Settings]] if you require these features.
-Be sure to set `<growthAges>` for your children to experience growth moments.
-
-### Body Addons
-`<bodyPart>` has been split into `<bodyPart>` which requires a `BodyPartDef` `defName` and `<bodyPartLabel>` which targets `label` tags. Both can be used at the same time to target a `BodyPartDef` with a specific `label`.
-
-[[Extension Graphics|Extension-Graphics]] can now be used for Body Addons.
-
-### Graphic Paths
-
-`<graphicPaths>` is no longer a list but a single node. It can also support [[Extension Graphics|Extension-Graphics]] now.
-Setting `<skinShader>Cutout</skinShader>` may be required
-
-# Vanilla XML Updates
+# RimWorld v1.4 Changes
 
 ## `BackstoryDef`
 
@@ -217,26 +196,6 @@ Textures/Path/To/Custom/Textures/Ungendered_Custom_north.png
 Textures/Path/To/Custom/Textures/Ungendered_Custom_south.png
 ```
 
-## Body Types
-
-`alienbodytypes` in `alienPartGenerator` has been renamed to `bodyTypes`.
-
-## Graphic Paths
-
-You no longer need to add`<li>`and`</li>`in `graphicPaths`.
-
-```xml
-<graphicPaths>
-  <body>TestPawn/Base/</body>
-  <head>TestPawn/Head/</head>
-  <skeleton>TestPawn/Dessicated/</skeleton>
-  <skull>TestPawn/Skull/</skull>
-  <stump>TestPawn/Stump</stump>
-</graphicPaths>
-```
-
-Graphic Paths now also supports [[Extension Graphics|Extension-Graphics]] for conditional alternate graphics.
-
 ## `FactionDef`
 
 FactionDefs no longer have a `geneticVariance` or `centralMelanin` field. They have been supplanted by the `melaninRange` field.
@@ -282,11 +241,41 @@ Note that the two stack multiplicatively: if a pawn has both 0.5 ToxicResistance
 </SoundDef>
 ```
 
-# Vanilla Code Updates
+# HAR Framework Updates
 
-(PH)
+Update: At the time of this writing, gene restrictions are now available in the live version of Humanoid Alien Races.
 
-# Biotech / Children Compatibility
+Additional reproduction and children compatibility features are still in development.
+
+## `AlienRace.ThingDef_AlienRace`
+
+### General Settings
+
+`<useGenderedHeads>` and `<useGenderedBodies>` no longer exist,
+and several new fields have been added to support Biotech reproduction and children.
+
+Please check out [[General Settings|General-Settings]] for more details.
+
+### Body Addons
+`<bodyPart>` has been split into `<bodyPart>` which requires a `BodyPartDef` `defName`
+and `<bodyPartLabel>` which targets `label` tags.
+Both can be used at the same time to target a `BodyPartDef` with a specific `label`.
+
+`<geneRequirement>` has been added for Gene-based BodyAddons.
+
+[[Extension Graphics|Extension-Graphics]] can now be used for Body Addons.
+
+### Graphic Paths
+
+`<graphicPaths>` is no longer a list but a single node. It can also support [[Extension Graphics|Extension-Graphics]] now.
+
+Please see [[Graphic Paths|Graphic-Paths]] for more details.
+
+## Body Types
+
+`alienbodytypes` in `alienPartGenerator` has been renamed to `bodyTypes`.
+
+## Biotech / Children Compatibility
 
 Biotech children and babies do not use downscaled body graphics, but two dedicated BodyTypeDefs. You can add conditional support for them like so:
 
@@ -335,143 +324,15 @@ Race age generation curves need to be adjusted to allow for babies and children.
 </ageGenerationCurve>
 ```
 
-## Children Backstory Filters
+**Dev Version only**:
 
-**Only available in Dev branch:** The following fields in [[General Settings|General-Settings]] can be used to set the backstories used by babies and children:
-
-```xml
-<AlienRace.ThingDef_AlienRace>
-  <alienRace>
-    <generalSettings>
-
-      <!-- Used when a baby becomes a child -->
-      <childBackstoryFilter>
-        <li>
-          <categories>
-            <li>MyCustomChildBackstoryCategory</li>
-          </categories>
-        </li>
-      </childBackstoryFilter>
-
-      <!-- Used when a child becomes an adult -->
-      <adultBackstoryFilter>
-        <li>
-          <categories>
-            <li>MyCustomAdultBackstoryCategory</li>
-          </categories>
-        </li>
-      </adultBackstoryFilter>
-
-      <!-- Used when a vatgrown pawn becomes an adult -->
-      <adultVatBackstoryFilter>
-        <li>
-          <categories>
-            <li>MyCustomVatGrownBackstoryCategory</li>
-          </categories>
-        </li>
-      </adultVatBackstoryFilter>
-
-    </generalSettings>
-  </alienRace>
-</AlienRace.ThingDef_AlienRace>
-```
-
-Each of these fields is a vanilla `BackstoryCategoryFilter` object and accepts all the same fields that can be used in `PawnKindDef` backstory filters.
+Additional settings can be found in [[General Settings|General-Settings]] and [[Race Restriction|Race-Restriction]] for reproduction and children compatibility.
 
 ## Xenotypes and GeneDefs
 
-**Now available in Live:** The following fields have been added to [[Race Restrictions|Race-Restriction]]:
+**Now available in Live:**
+Fields for restricting `GeneDef` usages have been added to [[Race Restrictions|Race-Restriction]].
+Please see the Race Restriction page for more details.
 
-```xml
-<onlyHaveRaceRestrictedGenes>false</onlyHaveRaceRestrictedGenes>
-```
-If set to true, then only genes that are from `<geneList>`, `<whiteGeneList>`, and `<whiteGeneTags>` can be used by your race.
-
-```xml
-<geneList>
-  <li>MyCustomGene</li>
-  <li>AnotherCustomGene</li>
-</geneList>
-```
-If set, restricts the specified genes to only be usable by your race.
-
-```xml
-<whiteGeneList>
-  <li>MyCustomGene</li>
-  <li>AnotherCustomGene</li>
-</whiteGeneList>
-```
-If set, allows your race to use the specified genes without restricting them to only your race. Can be used to share genes between multiple custom races.
-
-```xml
-<whiteGeneTags>
-  <li>MyGeneTag</li>
-  <li>AnotherGeneTag</li>
-</whiteGeneTags>
-```
-As `<whiteGeneList>`, but using exclusion tags instead of defNames.
-
-```xml
-<blackGeneList>
-  <li>UnwantedGene</li>
-  <li>AnotherUnwantedGene</li>
-</blackGeneList>
-```
-If set, then your race will not accept the specified genes.
-
-```xml
-<blackGeneTags>
-  <li>UnwantedExclusionTag</li>
-  <li>AnotherUnwantedExclusionTag</li>
-</blackGeneTags>
-```
-If set, then your race will not accept genes from the specified exclusion tags.
-
-```xml
-<blackEndoCategories>
-  <li>HairColor</li>
-  <li>BodyType</li>
-</blackEndoCategories>
-```
-If set, then your race will not accept genes from the specified endogene categories. The possible values to use here are:
-
-```
-None
-Melanin
-HairColor
-Ears
-Nose
-Jaw
-Hands
-Headbone
-Head
-BodyType
-Voice
-```
-
-## Gene-based BodyAddons and Extension Graphics
-
-**Now available in Live:** The following field has been added to [[Body Addons|Body-Addons]]:
-
-```xml
-<geneRequirement>MyCustomCosmeticGene</geneRequirement>
-```
-
-Similar to `<bodyPart>`, a Body Addon with this field set will only be rendered if the specified `GeneDef` is present on the pawn.
-
-**Now available in Live:** The following options have been added to [[Extension Graphics|Extension-Graphics]]:
-
-```
-<geneGraphics>
-  <ASpecificGene>Path/To/Alt/Texture</ASpecificGene>
-</geneGraphics>
-```
-
-```
-<geneGraphics>
-  <ASpecificGene>
-    <path>Path/To/Alt/Texture</path>
-    <!-- nested settings can go here -->
-  </ASpecificGene>
-</geneGraphics>
-```
+A Gene requirement option has been added to [[Body Addons|Body-Addons]]
+and alternate graphics for Genes have also been added to [[Extension Graphics|Extension-Graphics]].
