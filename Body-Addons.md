@@ -92,6 +92,17 @@ Can designate either the <code>def</code> or <code>label</code> node inside a ra
 <tr><td>
 
 ```xml
+<geneRequirement>CustomGene</geneRequirement>
+```
+</td><td>
+(None)
+</td><td>
+<strong>Biotech DLC only</strong><br/><br/>
+If set, shows this BodyAddon only on members of your race with the specified <code>GeneDef</code>.
+</td></tr>
+<tr><td>
+
+```xml
 <inFrontOfBody>true</inFrontOfBody>
 ```
 </td><td>
