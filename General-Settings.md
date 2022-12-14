@@ -281,6 +281,7 @@ If set to <code>true</code>, copies all entries from the HumanRace <code>recipes
 </td><td>
 As Shown
 </td><td>
+<strong>RimWorld 1.4 Only</strong>:<br/><br/>
 Allows you to customize the value curve for how often members of your race will engage in romantic interactions, where the left side value is the age in years and the right side is the mean time between interactions in hours. For example, using the default human curve as shown, a pawn with an age of 26 will have a midpoint value between 1.5 and 4.0 of approximately 3.25.
 </td></tr>
 <tr><td>
@@ -570,6 +571,16 @@ Determines the <code>BodyPartDef</code> that should be used to determine whether
 </td><td>
 Determines the age at which members of your race have their hair turn gray.
 </td></tr>
+<tr><td>
+
+```xml
+<corpseCategory>CategoryDef</corpseCategory>
+```
+</td><td>
+<code>Alien</code>
+</td><td>
+Sets the <code>ThingCategoryDef</code> that corpses of your race should be stored under.
+</td></tr>
 </tbody>
 </table>
 
@@ -595,3 +606,227 @@ BodyAddons are listed in the <code>bodyAddons</code> tag inside of <code>alienPa
 </AlienRace.ThingDef_AlienRace>
 ```
 
+## Reproduction & Children (Biotech DLC Only)
+
+The following settings are used for Biotech compatibility and only apply if the Biotech DLC is active.
+
+### Children Settings
+
+The following settings are listed directly in the <code>generalSettings</code> tag:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <generalSettings>
+      <!-- Reproduction settings are listed here -->
+    </generalSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
+```
+
+Unless otherwise specified, all of the following settings are optional.
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<growthAges>
+  <li>7</li>
+  <li>10</li>
+  <li>13</li>
+</growthAges>
+```
+</td><td>
+Sets the ages at which children of your race will have growth moments.<br/><br/>
+The human default is as shown.
+</td></tr>
+<tr><td>
+
+```xml
+<maleFertilityAgeFactor>
+  <li>(14, 0)</li>
+  <li>(18, 1)</li>
+  <li>(50, 1)</li>
+  <li>(90, 0)</li>
+</maleFertilityAgeFactor>
+```
+</td><td>
+Sets the fertility of male members of your race.<br/><br/>
+The human default is as shown.
+</td></tr>
+<tr><td>
+
+```xml
+<femaleFertilityAgeFactor>
+  <li>(14, 0)</li>
+  <li>(20, 1)</li>
+  <li>(28, 1)</li>
+  <li>(35, 0.5)</li>
+  <li>(40, 0.1)</li>
+  <li>(45, 0.02)</li>
+  <li>(50, 0)</li>
+</femaleFertilityAgeFactor>
+```
+</td><td>
+Sets the fertility of female members of your race.<br/><br/>
+The human default is as shown.
+</td></tr>
+<tr><td>
+
+```xml
+<newbornBackstoryFilter>
+  <li>
+    <categories>
+      <li>CommonAlienCategory</li>
+    </categories>
+    <commonality>0.75</commonality>
+  </li>
+  <li>
+    <categories>
+      <li>UncommonAlienCategory</li>
+    </categories>
+    <commonality>0.25</commonality>
+  </li>
+</newbornBackstoryFilter>
+```
+</td><td>
+Overrides the backstory filter used for newborn babies of your race.
+</td></tr>
+<tr><td>
+
+```xml
+<childBackstoryFilter>
+  <li>
+    <categories>
+      <li>CommonAlienCategory</li>
+    </categories>
+    <commonality>0.75</commonality>
+  </li>
+  <li>
+    <categories>
+      <li>UncommonAlienCategory</li>
+    </categories>
+    <commonality>0.25</commonality>
+  </li>
+</childBackstoryFilter>
+```
+</td><td>
+Overrides the backstory filter used when a Baby of your race grows into a Child.<br/><br/>
+Only applies if you are using the vanilla <code>LifeStageWorker_HumanlikeChild</code> used by <code>HumanlikeChild</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<adultBackstoryFilter>
+  <li>
+    <categories>
+      <li>CommonAlienCategory</li>
+    </categories>
+    <commonality>0.75</commonality>
+  </li>
+  <li>
+    <categories>
+      <li>UncommonAlienCategory</li>
+    </categories>
+    <commonality>0.25</commonality>
+  </li>
+</adultBackstoryFilter>
+```
+</td><td>
+Overrides the backstory filter used when a Child of your race grows into a Teenager.<br/><br/>
+Only applies if you are using the vanilla <code>LifeStageWorker_HumanlikeAdult</code> used by <code>HumanlikeTeenager</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<adultVatBackstoryFilter>
+  <li>
+    <categories>
+      <li>CommonAlienCategory</li>
+    </categories>
+    <commonality>0.75</commonality>
+  </li>
+  <li>
+    <categories>
+      <li>UncommonAlienCategory</li>
+    </categories>
+    <commonality>0.25</commonality>
+  </li>
+</adultVatBackstoryFilter>
+```
+</td><td>
+Overrides the backstory filter used when a member of your race is produced from a Growth Vat.
+</td></tr>
+</tbody>
+</table>
+
+
+### Reproduction Settings
+
+The following settings are listed in the <code>reproduction</code> tag inside of <code>generalSettings</code>:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <generalSettings>
+      <reproduction>
+        <!-- Reproduction settings are listed here -->
+      </reproduction>
+    </generalSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
+```
+
+Unless otherwise specified, all of the following settings are optional.
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<childKindDef>AlienColonist</childKindDef>
+```
+</td><td>
+Overrides the <code>PawnKindDef</code> that newborn children of your race should use.<br/><br/>
+By default, Biotech uses the <code>PawnKindDef</code> of the mother at birth.
+</td></tr>
+<tr><td>
+
+```xml
+<hybridSpecific>
+
+  <!-- single outcome -->
+  <li>
+    <partnerRace>BlueAlien</partnerRace>
+    <childKindDef>BlueHybrid</childKindDef>
+  </li>
+
+  <!-- multiple outcomes -->
+  <li>
+    <partnerRace>GreenAlien</partnerRace>
+    <probability>100</probability>
+    <childKindDef>GreenHybrid</childKindDef>
+  </li>
+  <li>
+    <partnerRace>GreenAlien</partnerRace>
+    <probability>50</probability>
+    <childKindDef>YellowHybrid</childKindDef>
+  </li>
+
+</hybridSpecific>
+```
+</td><td>
+Specifies the <code>PawnKindDef</code> that should be used if a mother of your race has a baby
+with a father of the specified race.<br/><br/>
+<code>probability</code> is an optional weight value that can be used to adjust the chance
+of any one particular outcome if more than one <code>childKindDef</code> is possible for a given father race.
+</td></tr>
+</tbody>
+</table>
