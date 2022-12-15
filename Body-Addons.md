@@ -211,6 +211,16 @@ If enabled, then the draw size of this BodyAddon is multiplied by your race's <c
 <tr><td>
 
 ```xml
+<drawnOnGround>false</drawnOnGround>
+```
+</td><td>
+<code>true</code>
+</td><td>
+If disabled, then this BodyAddon will not be drawn while the pawn is prone, such as if it has been downed or knocked over by a large animal.
+</td></tr>
+<tr><td>
+
+```xml
 <drawnInBed>false</drawnInBed>
 ```
 </td><td>
@@ -228,6 +238,76 @@ Does not apply in sleeping spots.
 <code>true</code>
 </td><td>
 If disabled, then this BodyAddon will not be drawn while the pawn's corpse is in a dessicated (skeletal) state.
+</td></tr>
+<tr><td>
+
+```xml
+<drawForMale>false</drawForMale>
+```
+</td><td>
+<code>true</code>
+</td><td>
+If disabled, then this BodyAddon will not be drawn for male pawns.
+</td></tr>
+<tr><td>
+
+```xml
+<drawForFemale>false</drawForFemale>
+```
+</td><td>
+<code>true</code>
+</td><td>
+If disabled, then this BodyAddon will not be drawn for female pawns.
+</td></tr>
+<tr><td>
+
+```xml
+<drawDrafted>false</drawDrafted>
+```
+</td><td>
+<code>true</code>
+</td><td>
+If disabled, then this BodyAddon will not be drawn for pawns that are drafted.
+</td></tr>
+<tr><td>
+
+```xml
+<drawUndrafted>false</drawUndrafted>
+```
+</td><td>
+<code>true</code>
+</td><td>
+If disabled, then this BodyAddon will not be drawn for pawns that are not drafted.
+</td></tr>
+<tr><td>
+
+```xml
+<jobs>
+  <drawNoJob>false</drawNoJob>
+  <jobs>
+    <li>
+      <job>LayDown</job>
+      <drawPostures>
+        <li><key>LayingInBed</key><value>true</value></li>
+      </drawPostures>
+      <drawMoving>false</drawMoving>
+      <drawUnmoving>true</drawUnmoving>
+    </li>
+    <li>
+      <job>Arrest</job>
+      <drawMoving>true</drawMoving>
+      <drawUnmoving>false</drawUnmoving>
+    </li>
+  </jobs>
+</jobs>
+```
+</td><td>
+(None)
+</td><td>
+Allows you to specify whether this BodyAddon should be drawn when a pawn of your race is performing certain jobs.<br/><br/>
+If <code>drawNoJob</code> is disabled (default <code>true</code>), then this BodyAddon will not be drawn if the pawn has no current job.<br/><br/>
+If <code>drawMoving</code> is disabled (default <code>true</code>), then this BodyAddon will not be drawn if the pawn is performing a moving Toil for the specified job.<br/><br/>
+If <code>drawUnmoving</code> is disabled (default <code>true</code>), then this BodyAddon will not be drawn if the pawn is performing a non-moving Toil for the specified job.
 </td></tr>
 <tr><td>
 
@@ -275,7 +355,8 @@ If enabled and this BodyAddon has one or more variant textures, then the exact v
 (None)
 </td><td>
 Allows you to provide specific alternate textures for this BodyAddon if specific Hediffs are present. Typically used to provide alternate graphics for implants or bionics.<br/><br/>
-You can also specify a list if you want different textures based on hediff severity.
+You can also specify a list if you want different textures based on hediff severity.<br /><br/>
+<strong>RimWorld 1.4 and later:</strong> This has been superseded by [[Extension Graphics|Extension-Graphics]].
 </td></tr>
 <tr><td>
 
@@ -292,7 +373,8 @@ You can also specify a list if you want different textures based on hediff sever
 </td><td>
 (None)
 </td><td>
-Allows you to provide specific alternate textures for this BodyAddon if the pawn has a specific backstory.
+Allows you to provide specific alternate textures for this BodyAddon if the pawn has a specific backstory.<br /><br/>
+<strong>RimWorld 1.4 and later:</strong> This has been superseded by [[Extension Graphics|Extension-Graphics]].
 </td></tr>
 <tr><td>
 
@@ -306,7 +388,8 @@ Allows you to provide specific alternate textures for this BodyAddon if the pawn
 <code>Backstory</code>
 <code>Hediff</code>
 </td><td>
-By default, backstory overrides have priority over hediff-based overrides. You can use this to change that priority.
+By default, backstory overrides have priority over hediff-based overrides. You can use this to change that priority.<br /><br/>
+<strong>RimWorld 1.4 and later:</strong> This has been superseded by [[Extension Graphics|Extension-Graphics]].
 </td></tr>
 <tr><td>
 
