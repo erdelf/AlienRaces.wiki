@@ -25,3 +25,28 @@ If you ever thought that the racial diversity in rimworld is... not that diverse
 * Customizable thoughts, with specific configurations for eating and butchering humanlike races
 * Modifiable relation chances
 * Race restricted clothing, weapons, research projects, buildings, bills and plants.
+
+## Wiki Change Log
+
+<table>
+<thead>
+<tr><th align="left">Date</th><th align="left">Comment</th></tr>
+</thead>
+<tbody>
+<tr><td>
+<strong>2022-12-14</strong>
+</td><td>
+<ul>
+<li>Added missing documentation for <code>drawOnGround</code>, <code>drawForMale</code>, <code>drawForFemale</code>, <code>drawDrafted</code>, <code>drawUndrafted</code>, and <code>jobs</code> fields for [[Body Addons|Body-Addons]]</li>
+</ul>
+</td></tr>
+<tr><td>
+<strong>2022-12-13</strong>
+</td><td>
+<ul>
+<li>Cleaned up and reorganized the [[RimWorld 1.4 Migration Guide|RimWorld-1.4-Migration]]</li>
+<li>Added Biotech reproduction and children compatibility settings in [[General Settings|General-Settings]]</li>
+</ul>
+</td></tr>
+</tbody>
+</table>
