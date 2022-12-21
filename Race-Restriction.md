@@ -58,7 +58,9 @@ Sets apparel that your race is not allowed to wear.
 <tr><td>
 
 ```xml
-<onlyUseRaceRestrictedApparel>true</onlyUseRaceRestrictedApparel>
+<onlyUseRaceRestrictedApparel>
+  true
+</onlyUseRaceRestrictedApparel>
 ```
 </td><td>
 If set to true, then your race can only wear apparel that is on your <code>apparelList</code>
@@ -111,7 +113,9 @@ Sets weapons that your race is not allowed to equip.
 <tr><td>
 
 ```xml
-<onlyUseRaceRestrictedWeapons>true</onlyUseRaceRestrictedWeapons>
+<onlyUseRaceRestrictedWeapons>
+  true
+</onlyUseRaceRestrictedWeapons>
 ```
 </td><td>
 If set to true, then your race can only equip weapons in your <code>weaponList</code>
@@ -164,7 +168,9 @@ Sets buildings that your race is not allowed to construct.
 <tr><td>
 
 ```xml
-<onlyBuildRaceRestrictedBuildings>true</onlyBuildRaceRestrictedBuildings>
+<onlyBuildRaceRestrictedBuildings>
+  true
+</onlyBuildRaceRestrictedBuildings>
 ```
 </td><td>
 If set to true, then your race can only construct buildings from your <code>buildingList</code>
@@ -215,7 +221,9 @@ Sets recipes that your race is not allowed to work on.
 <tr><td>
 
 ```xml
-<onlyDoRaceRestrictedRecipes>true</onlyDoRaceRestrictedRecipes>
+<onlyDoRaceRestrictedRecipes>
+  true
+</onlyDoRaceRestrictedRecipes>
 ```
 </td><td>
 If set to true, then your race can only work on recipes in your <code>recipeList</code>
@@ -265,7 +273,9 @@ Sets plants that your race is not allowed to sow or harvest.
 <tr><td>
 
 ```xml
-<onlyDoRaceRestrictedPlants>true</onlyDoRaceRestrictedPlants>
+<onlyDoRaceRestrictedPlants>
+  true
+</onlyDoRaceRestrictedPlants>
 ```
 </td><td>
 If set to true, then your race can only sow or harvest plants in your <code>plantList</code>
@@ -315,7 +325,9 @@ Sets traits that members of your race are not allowed to generate with.
 <tr><td>
 
 ```xml
-<onlyGetRaceRestrictedTraits>true</onlyGetRaceRestrictedTraits>
+<onlyGetRaceRestrictedTraits>
+  true
+</onlyGetRaceRestrictedTraits>
 ```
 </td><td>
 If set to true, then your race can only generate with traits in your <code>traitList</code>
@@ -365,7 +377,9 @@ Sets food that your race is not allowed to eat.
 <tr><td>
 
 ```xml
-<onlyEatRaceRestrictedFood>true</onlyEatRaceRestrictedFood>
+<onlyEatRaceRestrictedFood>
+  true
+</onlyEatRaceRestrictedFood>
 ```
 </td><td>
 If set to true, then your race can only eat food in your <code>foodList</code>
@@ -415,7 +429,9 @@ Sets animals that your race is not allowed to tame.
 <tr><td>
 
 ```xml
-<onlyTameRaceRestrictedPets>true</onlyTameRaceRestrictedPets>
+<onlyTameRaceRestrictedPets>
+  true
+</onlyTameRaceRestrictedPets>
 ```
 </td><td>
 If set to true, then your race can only tame animals in your <code>petList</code>
@@ -424,13 +440,60 @@ or <code>whitePetList</code>.
 </tbody>
 </table>
 
-## Genes (Biotech DLC Only)
+## Xenotypes & Genes (Biotech DLC Only)
+
+**Note**: As of right now, xenotype restrictions are only in the Dev Version of HAR.
 
 <table>
 <thead>
 <tr><th align="left">Setting</th><th align="left">Description</th></tr>
 </thead>
 <tbody>
+<tr><td>
+
+```xml
+<xenotypeList>
+  <li>MyCustomXenotype</li>
+  <li>AnotherXenotype</li>
+</xenotypeList>
+```
+</td><td>
+Sets xenotypes that only members of your race can have.
+</td></tr>
+<tr><td>
+
+```xml
+<whiteXenotypeList>
+  <li>Hemogenic</li>
+  <li>FacialRidges</li>
+</whiteXenotypeList>
+```
+</td><td>
+Sets xenotypes that your race can have without restricting it to only your race.<br/><br/>
+Usually used in conjunction with <code>onlyUseRaceRestrictedXenotypes</code>
+</td></tr>
+<tr><td>
+
+```xml
+<blackXenotypeList>
+  <li>UnwantedXenotype</li>
+  <li>IncompatibleXenotype</li>
+</blackXenotypeList>
+```
+</td><td>
+Sets xenotypes that your race cannot have.
+</td></tr>
+<tr><td>
+
+```xml
+<onlyUseRaceRestrictedXenotypes>
+  true
+</onlyUseRaceRestrictedXenotypes>
+```
+</td><td>
+If set to true, then your race can only have xenotypes in your <code>xenotypeList</code>
+or <code>whiteXenotypeList</code>.
+</td></tr>
 <tr><td>
 
 ```xml
@@ -505,11 +568,92 @@ Valid options are: None, Melanin, HairColor, Ears, Nose, Jaw, Hands, Headbone, H
 <tr><td>
 
 ```xml
-<onlyHaveRaceRestrictedGenes>true</onlyHaveRaceRestrictedGenes>
+<onlyHaveRaceRestrictedGenes>
+  true
+</onlyHaveRaceRestrictedGenes>
 ```
 </td><td>
 If set to true, then your race can only have genes in your <code>geneList</code>
 or <code>whitePetList</code>.
+</td></tr>
+</tbody>
+</table>
+
+## Reproduction (Biotech DLC Only)
+
+Unless otherwise specified, all reproduction restrictions are from the perspective of the mother.
+
+See also [[General Settings|General-Settings]] for additional reproduction and children-related settings.
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<reproductionList>
+  <li>UniqueSubRace</li>
+  <li>AnotherSubRace</li>
+</reproductionList>
+```
+</td><td>
+Sets races that only members of your race can reproduce with.
+</td></tr>
+<tr><td>
+
+```xml
+<whiteReproductionList>
+  <li>AnotherRace</li>
+  <li>YetAnotherRace</li>
+</whiteReproductionList>
+```
+</td><td>
+Sets races that your race can reproduce with without restricting it to only your race.<br/><br/>
+Usually used in conjunction with <code>onlyReproduceWithRestrictedRaces</code>
+</td></tr>
+<tr><td>
+
+```xml
+<blackReproductionList>
+  <li>UnwantedXenotype</li>
+  <li>IncompatibleXenotype</li>
+</blackReproductionList>
+```
+</td><td>
+Sets races that your race cannot reproduce with.
+</td></tr>
+<tr><td>
+
+```xml
+<canGetPregnant>true</canGetPregnant>
+```
+</td><td>
+If set to false, then your race cannot become pregnant.<br/><br/>
+Generally used for races that do not give live birth but still have reproductive fertility,
+such as those that lay eggs.
+</td></tr>
+<tr><td>
+
+```xml
+<canReproduceWithSelf>true</canReproduceWithSelf>
+```
+</td><td>
+If set to false, then female members of your race cannot be impregnated by male members of your race.<br/><br/>
+Can be used for races that can only crossbreed with other races.
+</td></tr>
+<tr><td>
+
+```xml
+<onlyReproduceWithRestrictedRaces>
+  true
+</onlyReproduceWithRestrictedRaces>
+```
+</td><td>
+If set to false, then your race can only reproduce with races in your <code>reproductionList</code>
+or <code>whiteReproductionList</code>.<br/><br/>
+By default, all humanlike races can crossbreed.
 </td></tr>
 </tbody>
 </table>
