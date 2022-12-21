@@ -34,6 +34,13 @@ If you ever thought that the racial diversity in rimworld is... not that diverse
 </thead>
 <tbody>
 <tr><td>
+<strong>2022-12-21</strong>
+</td><td>
+<ul>
+<li>Added documentation for xenotype and reproduction restrictions in [[Race Restrictions|Race-Restriction]]</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2022-12-14</strong>
 </td><td>
 <ul>
