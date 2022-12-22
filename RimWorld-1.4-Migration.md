@@ -218,6 +218,16 @@ You can see a direct diff of `TraderKinds_Caravan_Outlander.xml` [here](https://
 
 Note that the two stack multiplicatively: if a pawn has both 0.5 ToxicResistance and 0.5 ToxicEnvironmentResistance, then they will suffer 75% less buildup/damage from environmental effects such as toxic fallout. Having 1f in either value will make them completely immune.
 
+Also note that if you have apparel that is meant to serve in the same capacity as a gas mask, tox gas has a separate Hediff meant to represent the physical irritation caused by eye and lung exposure to the gas. To prevent this hediff, your apparel needs the `immuneToToxGasExposure` tag:
+
+```xml
+<ThingDef>
+  <apparel>
+    <immuneToToxGasExposure>true</immuneToToxGasExposure>
+  </apparel>
+</ThingDef>
+```
+
 ## `SoundDef`
 
 `AudioGrain_Folder` has been "fixed" to properly only work when pointed at an entire Folder and will randomly use a sound clip within that folder. It was previously possible to misuse `AudioGrain_Folder` to point to a single clip, but this was unintended and you should use `AudioGrain_Clip` which is intended for this purpose:
