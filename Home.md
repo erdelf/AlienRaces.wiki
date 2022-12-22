@@ -34,6 +34,13 @@ If you ever thought that the racial diversity in rimworld is... not that diverse
 </thead>
 <tbody>
 <tr><td>
+<strong>2022-12-22</strong>
+</td><td>
+<ul>
+<li>Added a note about tox gas resistance in the [[RimWorld 1.4 Migration Guide|RimWorld-1.4-Migration]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2022-12-21</strong>
 </td><td>
 <ul>
