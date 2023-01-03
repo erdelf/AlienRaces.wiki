@@ -34,6 +34,13 @@ If you ever thought that the racial diversity in rimworld is... not that diverse
 </thead>
 <tbody>
 <tr><td>
+<strong>2023-01-03</strong>
+</td><td>
+<ul>
+<li>Changed <code>canGetPregnant</code> to <code>canReproduce</code> in [[Race Restrictions|Race-Restriction]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2022-12-22</strong>
 </td><td>
 <ul>
