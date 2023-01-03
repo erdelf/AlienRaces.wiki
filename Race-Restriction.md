@@ -627,12 +627,13 @@ Sets races that your race cannot reproduce with.
 <tr><td>
 
 ```xml
-<canGetPregnant>true</canGetPregnant>
+<canReproduce>true</canReproduce>
 ```
 </td><td>
 If set to false, then your race cannot become pregnant.<br/><br/>
 Generally used for races that do not give live birth but still have reproductive fertility,
-such as those that lay eggs.
+such as those that lay eggs.<br/><br/>
+Note: This was changed from <code>canGetPregnant</code> in an early dev version of HAR for RimWorld 1.4.
 </td></tr>
 <tr><td>
 
