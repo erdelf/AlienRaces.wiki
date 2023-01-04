@@ -27,12 +27,12 @@ Let's start with the basics
 [PAWN_nameDef] for the name of the colonist, [PAWN_possessive] for the possessive noun & [PAWN_pronoun] for the pronoun of the colonist.
 
 ```xml
-<AlienRace.BackstoryDef>
+<AlienRace.AlienBackstoryDef>
     <defName>ExampleBackstorySoldier</defName>
     <title>Soldier of the Empire</title>
     <titleShort>Soldier</titleShort>
-    <baseDescription>[PAWN_nameDef] is a soldier for the Empire</baseDescription>
-</AlienRace.BackstoryDef>
+    <baseDesc>[PAWN_nameDef] is a soldier for the Empire</baseDesc>
+</AlienRace.AlienBackstoryDef>
 ```
 
 Now we set the `bodyTypes` of the Backstory. We can either set a general `bodyType` or make gender specific ones. I will write both here to show how, but **global will overwrite gender specific ones**.
@@ -61,8 +61,8 @@ As `skillGains` are an important part of backstories, you can set them as well.
 ```xml
     <skillGains>
       <li>
-        <defName>Social</defName>
-        <amount>4</amount>
+        <key>Social</key>
+        <value>4</value>
       </li>
     </skillGains>
 ```
@@ -70,7 +70,7 @@ As `skillGains` are an important part of backstories, you can set them as well.
 Forced traits are also a thing, and are defined the same way as in the race def.
 
 ```xml
-    <forcedTraits>
+    <forcedTraitsChance>
         <li>
             <defName>Beauty</defName>
             <degree>2</degree>
@@ -83,12 +83,12 @@ Forced traits are also a thing, and are defined the same way as in the race def.
         <li>
             <defName>Psychopath</defName>
         </li>
-    </forcedTraits>
+    </forcedTraitsChance>
 ```
 
 You can also forbid certain traits.
 ```xml
-    <disallowedTraits>
+    <disallowedTraitsChance>
         <li>
             <defName>SpeedOffset</defName>
             <degree>2</degree>
@@ -101,7 +101,7 @@ You can also forbid certain traits.
         <li>
             <defName>Bloodlust</defName>
         </li>
-    </disallowedTraits>
+    </disallowedTraitsChance>
 ```
 
 Disabling of certain `workTypes` is also possible.
