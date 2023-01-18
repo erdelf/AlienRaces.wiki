@@ -26,6 +26,10 @@ If you ever thought that the racial diversity in rimworld is... not that diverse
 * Modifiable relation chances
 * Race restricted clothing, weapons, research projects, buildings, bills and plants.
 
+## Discord
+
+If you are interested in creating your own alien race mods for RimWorld or want to discover or discuss alien race modding, please feel free to join us on our [Discord server](http://discord.gg/XMCRj46)!
+
 ## Wiki Change Log
 
 <table>
