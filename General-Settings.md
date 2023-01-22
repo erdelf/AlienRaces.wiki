@@ -415,6 +415,7 @@ Note that if you are using HD Pawn Rendering, Vanilla Expanded Framework, or sim
 </td><td>
 (See Desc.)
 </td><td>
+<strong>RimWorld v1.3 and earlier only</strong> - this has been replaced by <code>headTypes</code> after 1.4<br/><br/>
 Crown types are the head shapes that are used by your race. You can use any of the six vanilla head shapes or define your own custom types. Crown types are arbitrary strings, not references to any Def. However, if a texture matching the specified type is not found, it will cause errors and crash the pawn renderer.<br/><br/>
 If you inherit your race from <code>BasePawn</code>, then <code>aliencrowntypes</code> will default to <code>Average_Normal</code> only. If you inherit from <code>HumanRace</code>, your race will inherit the six vanilla crown types; if you do not want all of these values, then you can set the <code>Inherit</code> attribute to <code>false</code>:
 
@@ -438,6 +439,7 @@ If you inherit your race from <code>BasePawn</code>, then <code>aliencrowntypes<
 </td><td>
 (As Shown)
 </td><td>
+<strong>RimWorld v1.3 and earlier only</strong> - this has been renamed <code>bodyTypes</code> after 1.4<br/><br/>
 Specifies the body shapes that can be used by your race. These values are the <code>defName</code>s of <code>BodyTypeDef</code>s. Vanilla body types can be seen in <code>Core/Defs/Misc/BodyTypeDefs</code>.<br/><br/>
 You can create custom body shapes by defining your own <code>BodyTypeDef</code>s and listing them here.<br/><br/>
 As with crown types, if you inherited your race from <code>HumanRace</code>, then you will also inherit all five vanilla body types (as well as any modded body types that are patched into humans). In order to prevent this, you need to use <code>Inherit="False"</code> (see above).
