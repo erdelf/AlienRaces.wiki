@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2023-01-26</strong>
+</td><td>
+<ul>
+<li>Added missing documentation for <code>offsetDefaults</code> and <code>anchorReplacements</code> in[[General Settings|General-Settings]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2023-01-03</strong>
 </td><td>
 <ul>
