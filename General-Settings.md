@@ -473,13 +473,13 @@ If set to <code>true</code>, will use male and female texture variants for the p
 ```xml
 <customDrawSize>(1.5, 1.5)</customDrawSize>
 <customHeadDrawSize>
-  (1.25, 1.25)
+(1.25, 1.25)
 </customHeadDrawSize>
 <customPortraitDrawSize>
-  (0.8, 0.8)
+(0.8, 0.8)
 </customPortraitDrawSize>
 <customPortraitHeadDrawSize>
-  (0.7, 0.7)
+(0.7, 0.7)
 </customPortraitHeadDrawSize>
 ```
 </td><td>
@@ -502,10 +502,10 @@ Changes the relative position of the head relative to the body, usually used to 
 
 ```xml
 <headOffsetDirectional>
-    <north>(0.0, 0.1)</north>
-    <south>(0.0, 0.1)</south>
-    <east>(-0.1, 0.1)</east>
-    <west>(0.1, 0.1)</west>
+  <north>(0.0, 0.1)</north>
+  <south>(0.0, 0.1)</south>
+  <east>(-0.1, 0.1)</east>
+  <west>(0.1, 0.1)</west>
 </headOffsetDirectional>
 ```
 </td><td>
@@ -542,6 +542,51 @@ Determines the age at which members of your race have their hair turn gray.
 <code>Alien</code>
 </td><td>
 Sets the <code>ThingCategoryDef</code> that corpses of your race should be stored under.
+</td></tr>
+<tr><td>
+
+```xml
+<offsetDefaults>
+  <li>
+    <name>NewOffset</name>
+    <offsets>
+      <!-- offsets here -->
+    </offsets>
+  </li>
+</offsetDefaults>
+```
+</td><td>
+(None)
+</td><td>
+Sets a common, named set of [[BodyAddon|Body-Addons]] offsets that can be used by multiple BodyAddons. Please see the BodyAddons page for more details about options and syntax.
+</td></tr>
+<tr><td>
+
+```xml
+<anchorReplacements>
+  <li>
+    <originalTag>LeftEye</originalTag>
+    <originalGroup>Torso</originalGroup>
+    <replacement>
+      <rotation>West</rotation>
+      <tag>LeftEye</tag>
+      <canMirror>false</canMirror>
+      <crownType>Narrow</crownType>
+      <offset>(-0.12, 0, 0.26)</offset>
+      <range>0</range>
+      <layer>Head</layer>
+      <debugColor>(0,0,0,1)</debugColor>
+    </replacement>
+    <offsets>
+      <!-- Same offset syntax as body addons -->
+    </offsets>
+  </li>
+</anchorReplacements>
+```
+</td><td>
+(None)
+</td><td>
+Allows race-specific replacements of wound anchors. Offsets use [[BodyAddon|Body-Addons]] options and syntax.
 </td></tr>
 </tbody>
 </table>
