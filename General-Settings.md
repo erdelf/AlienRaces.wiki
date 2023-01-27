@@ -777,10 +777,12 @@ By default, Biotech uses the <code>PawnKindDef</code> of the mother at birth.
 
 ```xml
 <maleFertilityAgeFactor>
-  <li>(14, 0)</li>
-  <li>(18, 1)</li>
-  <li>(50, 1)</li>
-  <li>(90, 0)</li>
+  <points>
+    <li>(14, 0)</li>
+    <li>(18, 1)</li>
+    <li>(50, 1)</li>
+    <li>(90, 0)</li>
+  </points>
 </maleFertilityAgeFactor>
 ```
 </td><td>
@@ -791,13 +793,15 @@ The human default is as shown.
 
 ```xml
 <femaleFertilityAgeFactor>
-  <li>(14, 0)</li>
-  <li>(20, 1)</li>
-  <li>(28, 1)</li>
-  <li>(35, 0.5)</li>
-  <li>(40, 0.1)</li>
-  <li>(45, 0.02)</li>
-  <li>(50, 0)</li>
+  <points>
+    <li>(14, 0)</li>
+    <li>(20, 1)</li>
+    <li>(28, 1)</li>
+    <li>(35, 0.5)</li>
+    <li>(40, 0.1)</li>
+    <li>(45, 0.02)</li>
+    <li>(50, 0)</li>
+  </points>
 </femaleFertilityAgeFactor>
 ```
 </td><td>
