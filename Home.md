@@ -41,7 +41,8 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 <strong>2023-01-26</strong>
 </td><td>
 <ul>
-<li>Added missing documentation for <code>offsetDefaults</code> and <code>anchorReplacements</code> in[[General Settings|General-Settings]].</li>
+<li>Added missing documentation for <code>offsetDefaults</code> and <code>anchorReplacements</code> in [[General Settings|General-Settings]].</li>
+<li>Added missing <code>points</code> tag to fertility age curve examples.</li>
 </ul>
 </td></tr>
 <tr><td>
