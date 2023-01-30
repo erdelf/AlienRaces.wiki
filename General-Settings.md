@@ -70,7 +70,7 @@ Ages when a child will experience a growth moment.
   </li>
   <li>
     <defName>Gay</defName>
-     <chance>50</chance>
+    <chance>50</chance>
   </li>
   <li>
     <defName>Psychopath</defName>
@@ -266,7 +266,7 @@ Determines whether your race sleeps on beds at all. If set to <code>false</code>
       <min>-100</min>
       <max>100</max>
     </goodwill>
-  </li>               
+  </li>
 </factionRelations>
 ```
 </td><td>
@@ -532,6 +532,57 @@ Determines the <code>BodyPartDef</code> that should be used to determine whether
 <code>40</code>
 </td><td>
 Determines the age at which members of your race have their hair turn gray.
+</td></tr>
+<tr><td>
+
+```xml
+<oldHairAgeRange>65.0~85.0</oldHairAgeRange>
+```
+</td><td>
+(None)
+</td><td>
+<strong>Currently only available in HAR Dev for RimWorld 1.4.</strong><br /><br />
+Sets an age range in which members of your race will have their hair turn color due to age.
+Overrides <code>getGreyAt</code> if both are set.
+</td></tr>
+<tr><td>
+
+```xml
+<oldHairAgeCurve>
+  <points>
+    <li>(0, 0)</li>
+    <li>(65, 0)</li>
+    <li>(75, 0.7)</li>
+    <li>(85, 1)</li>
+  </points>
+</oldHairAgeCurve>
+```
+</td><td>
+(None)
+</td><td>
+<strong>Currently only available in HAR Dev for RimWorld 1.4.</strong><br /><br />
+Sets a <code>SimpleCurve</code> for determining the age at which members of your race will have
+their hair turn color due to age. Overrides both <code>getGreyAt</code> and <code>oldHairAgeRange</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<oldHairColorGen Class="ColorGenerator_Options">
+  <options>
+    <li>
+      <min>(0.65,0.65,0.65)</min>
+      <max>(0.85,0.85,0.85)</max>
+    </li>
+  </options>
+</oldHairColorGen>
+```
+</td><td>
+(As Shown)
+</td><td>
+<strong>Currently only available in HAR Dev for RimWorld 1.4.</strong><br /><br />
+Sets a <code>ColorGenerator</code> that should be used to set the hair color of members of your race when
+the above options determine that their hair color should change due to old age.<br /><br />
+The shown grey values are used as the human default.
 </td></tr>
 <tr><td>
 
