@@ -543,6 +543,8 @@ Determines the age at which members of your race have their hair turn gray.
 </td><td>
 <strong>Currently only available in HAR Dev for RimWorld 1.4.</strong><br /><br />
 Sets an age range in which members of your race will have their hair turn color due to age.
+Ages within the range will have an increasing chance of turning color;
+at or above the maximum value, hair will always turn color.<br /><br />
 Overrides <code>getGreyAt</code> if both are set.
 </td></tr>
 <tr><td>
