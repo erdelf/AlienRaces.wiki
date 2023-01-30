@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2023-01-29</strong>
+</td><td>
+<ul>
+<li>Added new old-age hair options in [[General Settings|General-Settings]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2023-01-26</strong>
 </td><td>
 <ul>
