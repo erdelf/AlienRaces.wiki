@@ -141,7 +141,8 @@ Allows for precise control of y-axis offset. Replaced by the <code>offsets</code
 <code>0</code>
 </td><td>
 Sets a rotational offset for this BodyAddon.<br/><br/>
-Warning: In the current version of HAR, this value is ignored (set to 0) for north facings and inverted for east facings. This feature is slightly untested and is mainly available as a code hook.
+This value is measured in degrees and is applied directly to the West rotation of the pawn, and is mirrored for the East rotation.
+It is ignored for North rotations.
 </td></tr>
 <tr><td>
 
