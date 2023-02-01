@@ -141,7 +141,7 @@ Allows for precise control of y-axis offset. Replaced by the <code>offsets</code
 <code>0</code>
 </td><td>
 Sets a rotational offset for this BodyAddon.<br/><br/>
-This value is measured in degrees and is applied directly to the West rotation of the pawn, and is mirrored for the East rotation.
+This value is measured in degrees and is applied directly to the South and West rotation of the pawn, and is mirrored for the East rotation.
 It is ignored for North rotations.
 </td></tr>
 <tr><td>
