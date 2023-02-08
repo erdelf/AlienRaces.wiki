@@ -84,10 +84,10 @@ If set, restrictions the desired style variations for your race to the specified
 <tr><td>
 
 ```xml
-<styleTagOverrides>
+<styleTagsOverride>
   <li>Urban</li>
   <li>Royal</li>
-</styleTagOverrides>
+</styleTagsOverride>
 ```
 </td><td>
 (None)
