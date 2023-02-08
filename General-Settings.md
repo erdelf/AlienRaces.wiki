@@ -223,7 +223,7 @@ Sets the minimum age for members of your race to be eligible for an adulthood ba
 </td><td>
 <code>false</code>
 </td><td>
-If set to <code>true</code>, copies all entries from the HumanRace <code>recipes</code> list to your race.<br/><br/>Note that if you inherited your race Def from HumanRace, then your race will already have inherited all human recipes unless you specifically set <code>Inherit="False"</code> on your race's <code>recipe</code> list.
+If set to <code>true</code>, copies all human surgery recipes to your race.<br/><br/>Note that if you inherited your race Def from HumanRace, then your race will already inherit the recipes specifically listed in the <code>Human</code> ThingDef unless you specifically set <code>Inherit="False"</code> on your race's <code>recipe</code> list; enabling this setting will also copy indirectly added recipes such as those for adding bionics and implants.
 </td></tr>
 <tr><td>
 
