@@ -49,7 +49,7 @@ These are all optional; ones that are omitted will allow all style items for tha
 <tr><td>
 
 ```xml
-<hasStyle>true</bodyPart>
+<hasStyle>true</hasStyle>
 ```
 </td><td>
 <code>true</code>
