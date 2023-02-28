@@ -32,9 +32,11 @@ RimWorld log location, useful for sharing or if your game crashes on load such t
 
 The following templates have been generously provided by goudaQuiche. Do note, however, that you should remove any markup that you do not actively need as it can interfere with the framework defaults if you don't actually need them:
 
-* [Race Template](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.3/Defs/ThingDefs_Races/HAR_Template.xml.dis)
-* [Backstories Template](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.3/Defs/BackstoryDefs/Backstories_Template.xml)
- 
+* [Race Template](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.4/Defs/ThingDefs_Races/HAR_Template.xml.dis)
+* [Backstories Template](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.4/Defs/BackstoryDefs/Backstories_Template.xml)
+
+These days, it is recommended that you instead start with a blank race and only add what you need, as per the [[Getting Started]] tutorial.
+
 ## Art and Textures
 
 * You can find a link to the official RimWorld Art Source [in this post on the official Ludeon forums](https://ludeon.com/forums/index.php?topic=2325.0). These are useful in finding body and apparel templates for your race, as the published game assets are packed into a Unity asset bundle and cannot be directly opened in an external graphics program.
