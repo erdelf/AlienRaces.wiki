@@ -86,8 +86,7 @@ or
 </td><td>
 (None)
 </td><td>
-If set, hides this BodyAddon if the specified body part is destroyed or cut off.<br/><br/>
-Can designate either the <code>def</code> or <code>label</code> node inside a race's BodyDef.
+If set, then this body addon is hidden if the specified body part is destroyed or removed. Typically used to link addons to specific body parts such as ears or tails, and can either be the <code>def</code> or <code>label</code> node inside a race's BodyDef. If both are set, then both must be matched for this graphic to be used. If unspecified, then this node is always rendered.
 </td></tr>
 <tr><td>
 
