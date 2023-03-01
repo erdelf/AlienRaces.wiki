@@ -81,7 +81,7 @@ BodyAddons support both single and dual color masks, using red (<code>#FF0000</c
 ```
 or
 ```xml
-<bodyPart>left ear</bodyPart>
+<bodyPartLabel>left ear</bodyPartLabel>
 ```
 </td><td>
 (None)
