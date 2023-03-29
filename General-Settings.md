@@ -491,12 +491,37 @@ Note that changing the drawSize of heads or bodies may cause rendering misalignm
 <tr><td>
 
 ```xml
+<customFemaleDrawSize />
+<customFemaleHeadDrawSize />
+<customFemalePortraitDrawSize />
+<customFemalePortraitHeadDrawSize />
+```
+</td><td>
+<code>(1.0, 1.0)</code>
+</td><td>
+<strong>Currently only available in the Dev version of HAR for Rimworld v1.4.</strong><br/><br/>
+Same as the above values, but specifically for female pawns of your race.
+</td></tr>
+<tr><td>
+
+```xml
 <headOffset>(0.25, 0.15)</headOffset>
 ```
 </td><td>
 <code>(0.0, 0.0)</code>
 </td><td>
-Changes the relative position of the head relative to the body, usually used to correct alignment issues caused by changing head or body drawSize.
+Changes the draw position of the head relative to the body, usually used to correct alignment issues caused by changing head or body drawSize.
+</td></tr>
+<tr><td>
+
+```xml
+<headFemaleOffset>(0.15, 0.25)</headFemaleOffset>
+```
+</td><td>
+<code>(0.0, 0.0)</code>
+</td><td>
+<strong>Currently only available in the Dev version of HAR for Rimworld v1.4.</strong><br/><br/>
+Changes the draw position of the head for female pawns.
 </td></tr>
 <tr><td>
 
@@ -511,7 +536,76 @@ Changes the relative position of the head relative to the body, usually used to 
 </td><td>
 <code>(0.0, 0.0)</code>
 </td><td>
+<strong>(Obsolete)</strong> - Please use the <code>headOffsetSpecific</code> option below for
+RimWorld v1.4 and later.<br /><br />
 Changes the relative position of the head relative to the body, adjusting each direction individually. Omitting a direction will cause it to default to <code>0.0, 0.0</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<headOffsetSpecific>
+  <north>
+    <layerOffset>0.1</layerOffset>
+    <offset>(0.0, 0.1)</offset>
+    <bodyTypes>
+      <li>
+        <bodyType>Hulk</bodyType>
+        <offset>(0.0, 0.3)</offset>
+      </li>
+    </bodyTypes>
+    <portraitBodyTypes>
+      <li>
+        <bodyType>Hulk</bodyType>
+        <offset>(0.0, 0.3)</offset>
+      </li>
+    </portraitBodyTypes>
+    <headTypes>
+      <li>
+        <headType>Male_AverageNormal</headType>
+        <offset>(0.0, 0.0)</offset>
+      </li>
+    </headTypes>
+    <portraitHeadTypes>
+      <li>
+        <headType>Male_AverageNormal</headType>
+        <offset>(0.0, 0.0)</offset>
+      </li>
+    </portraitHeadTypes>
+  </north>
+  <south>
+    <!-- same options as above -->
+  </south>
+  <east>
+    <!-- same options as above -->
+  </east>
+  <west>
+    <!-- same options as above -->
+  </west>
+</headOffsetSpecific>
+```
+</td><td>
+(None)
+</td><td>
+Changes the draw position of the head relative to the body.
+These offsets are added to the base <code>headOffset</code> when determining the final
+render offset.<br/><br/>
+All tags are optional and omitted values will default to <code>0.0, 0.0</code>.
+If values for <code>&lt;west&gt;</code> are not provided, they will automatically
+be copied from <code>&lt;east&gt;</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<headFemaleOffsetSpecific>
+  <!-- see example above -->
+</headFemaleOffsetSpecific>
+```
+</td><td>
+(None)
+</td><td>
+<strong>Currently only available in the Dev version of HAR for Rimworld v1.4.</strong><br/><br/>
+Changes the draw position of the head for female pawns. Works identically to
+<code>&lt;headOffsetSpecific&gt;</code>.
 </td></tr>
 <tr><td>
 
@@ -531,6 +625,8 @@ Determines the <code>BodyPartDef</code> that should be used to determine whether
 </td><td>
 <code>40</code>
 </td><td>
+<strong>(Obsolete)</strong> - Please use the <code>oldHair</code> options below for
+RimWorld v1.4 and later.<br /><br />
 Determines the age at which members of your race have their hair turn gray.
 </td></tr>
 <tr><td>
@@ -541,7 +637,7 @@ Determines the age at which members of your race have their hair turn gray.
 </td><td>
 (None)
 </td><td>
-<strong>Currently only available in HAR Dev for RimWorld 1.4.</strong><br /><br />
+<strong>RimWorld v1.4 and later</strong><br /><br />
 Sets an age range in which members of your race will have their hair turn color due to age.
 Ages within the range will have an increasing chance of turning color;
 at or above the maximum value, hair will always turn color.<br /><br />
@@ -562,7 +658,7 @@ Overrides <code>getGreyAt</code> if both are set.
 </td><td>
 (None)
 </td><td>
-<strong>Currently only available in HAR Dev for RimWorld 1.4.</strong><br /><br />
+<strong>RimWorld v1.4 and later</strong><br /><br />
 Sets a <code>SimpleCurve</code> for determining the age at which members of your race will have
 their hair turn color due to age. Overrides both <code>getGreyAt</code> and <code>oldHairAgeRange</code>.
 </td></tr>
@@ -581,7 +677,7 @@ their hair turn color due to age. Overrides both <code>getGreyAt</code> and <cod
 </td><td>
 (As Shown)
 </td><td>
-<strong>Currently only available in HAR Dev for RimWorld 1.4.</strong><br /><br />
+<strong>RimWorld v1.4 and later</strong><br /><br />
 Sets a <code>ColorGenerator</code> that should be used to set the hair color of members of your race when
 the above options determine that their hair color should change due to old age.<br /><br />
 The shown grey values are used as the human default.
