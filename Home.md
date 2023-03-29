@@ -38,6 +38,14 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2023-03-29</strong>
+</td><td>
+<ul>
+<li>Added documentation for female offset and size options for [[General Settings|General-Settings]], as well as previously undocumented <code>headOffsetSpecific</code> options.</li>
+<li>Added documentation for female offsets for [[Body Addons|Body-Addons]].
+</ul>
+</td></tr>
+<tr><td>
 <strong>2023-01-29</strong>
 </td><td>
 <ul>
