@@ -443,6 +443,19 @@ Each list does not have to be exhaustive; for a missing body type or crown type,
 <tr><td>
 
 ```xml
+<femaleOffsets>
+  <!-- same options as above -->
+</femaleOffsets>
+```
+</td><td>
+(See Desc.)
+</td><td>
+<strong>Currently only available in the Dev version of HAR for Rimworld v1.4.</strong><br/><br/>
+(Optional) Sets the draw position offsets for female pawns of your race. 
+</td></tr>
+<tr><td>
+
+```xml
 <backstoryRequirement>
   CustomBackstory
 </backstoryRequirement>
@@ -467,11 +480,11 @@ Sets the ShaderType for this BodyAddon. If a color mask is used for this BodyAdd
 
 ```xml
 <hiddenUnderApparelTag>
-    <li>CustomApparelTag</li>
+  <li>CustomApparelTag</li>
 </hiddenUnderApparelTag>
 <hiddenUnderApparelFor>
-    <li>FullHead</li>
-    <li>UpperHead</li>
+<li>FullHead</li>
+<li>UpperHead</li>
 </hiddenUnderApparelFor>
 ```
 </td><td>
