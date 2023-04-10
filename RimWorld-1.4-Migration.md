@@ -1,8 +1,8 @@
-This is a loose collection of notes on what has changed with RimWorld 1.4 and Biotech's release. **THIS IS A WORK IN PROGRESS!** If you have any questions, if something doesn't match up, or you've found something we've overlooked, please join us on the [Alien Races Discord](http://discord.gg/XMCRj46)!
+This is a short list of changes to both the Alien Races framework and vanilla content relevant to custom humanlike races. If you have any questions, if something doesn't match up, or you've found something we've overlooked, please join us on the [Alien Races Discord](http://discord.gg/XMCRj46)!
 
-The live version of HAR is now updated for 1.4 and should be used for updating race mods: **[Humanoid Alien Races - Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762)**
+The live version of HAR is now updated with all major components for 1.4 and Biotech compatibility and should be used for updating race mods: **[Humanoid Alien Races - Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762)**
 
-Features for Biotech compatibility are still being developed and tested. The development version of HAR for RimWorld 1.4 can be found here: **[Humanoid Alien Races ~ Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)** - Note that since it has a different packageId from the live version of HAR, mods may throw an error about missing dependencies. This is normal and can safely be ignored; loading both at the same time may break your game.
+The development version of HAR for RimWorld 1.4 can be found here: **[Humanoid Alien Races ~ Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)** - Note that since it has a different packageId from the live version of HAR, mods may throw an error about missing dependencies. This is normal and can safely be ignored; loading both at the same time will break your game.
 
 # RimWorld v1.4 Changes
 
@@ -334,7 +334,7 @@ Race age generation curves need to be adjusted to allow for babies and children.
 </ageGenerationCurve>
 ```
 
-**Dev Version only**:
+**Additional Settings** (Now available on Live):
 
 Additional settings can be found in [[General Settings|General-Settings]] and [[Race Restriction|Race-Restriction]] for reproduction and children compatibility.
 
