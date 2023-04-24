@@ -499,7 +499,7 @@ Note that changing the drawSize of heads or bodies may cause rendering misalignm
 </td><td>
 <code>(1.0, 1.0)</code>
 </td><td>
-<strong>Currently only available in the Dev version of HAR for Rimworld v1.4.</strong><br/><br/>
+<strong>Rimworld v1.4 and later only</strong><br/><br/>
 Same as the above values, but specifically for female pawns of your race.
 </td></tr>
 <tr><td>
@@ -520,7 +520,7 @@ Changes the draw position of the head relative to the body, usually used to corr
 </td><td>
 <code>(0.0, 0.0)</code>
 </td><td>
-<strong>Currently only available in the Dev version of HAR for Rimworld v1.4.</strong><br/><br/>
+<strong>Rimworld v1.4 and later only</strong><br/><br/>
 Changes the draw position of the head for female pawns.
 </td></tr>
 <tr><td>
@@ -603,7 +603,7 @@ be copied from <code>&lt;east&gt;</code>.
 </td><td>
 (None)
 </td><td>
-<strong>Currently only available in the Dev version of HAR for Rimworld v1.4.</strong><br/><br/>
+<strong>Rimworld v1.4 and later only</strong><br/><br/>
 Changes the draw position of the head for female pawns. Works identically to
 <code>&lt;headOffsetSpecific&gt;</code>.
 </td></tr>
