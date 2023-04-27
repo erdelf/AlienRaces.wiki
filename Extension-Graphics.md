@@ -56,7 +56,7 @@ Extension Graphics can also be used instead of simple path strings in [[Graphic 
   </alienRace>
 </AlienRace.ThingDef_AlienRace>
 ```
-Note that if using Extension Graphics, paths specified in Graphics Paths must be file paths instead of folder paths. (i.e. <code>Path/To/Folder/SpecificHead</code> instead of <code>Path/To/Folder/</code>)
+**Note that if using Extension Graphics, paths specified in Graphics Paths must be file paths instead of folder paths.** (i.e. <code>Path/To/Folder/SpecificHead</code> instead of <code>Path/To/Folder/</code>) Prefixes will not automatically be added for head or body graphics either.
 
 ## Base Settings
 
