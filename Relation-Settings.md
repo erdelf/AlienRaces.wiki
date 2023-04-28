@@ -1,63 +1,60 @@
-# Relation Settings
+Relation Settings are used to alter the names or generation commonality of specific PawnRelations between members of your race.
 
-All of the tags on this page, go in the tag `relationSettings`
-
-```xml
-        <relationSettings>
-             
-        </relationSettings>
-```
-
-## Relation chance modifiers
-
-There are eight base relations that are calculated with a specific chance on pawn generation, here you can modify the chances to your needs. The base chance gets multiplied with the value you use here.
+Relation Settings should be defined inside the <code>alienRace</code> tag of your <code>ThingDef.ThingDef_AlienRace</code>
 
 ```xml
-            <relationChanceModifierLover>1</relationChanceModifierLover>
-            <relationChanceModifierExLover>1</relationChanceModifierExLover>
-
-            <relationChanceModifierFiance>1</relationChanceModifierFiance>
-            <relationChanceModifierSpouse>1</relationChanceModifierSpouse>
-            <relationChanceModifierExSpouse>1</relationChanceModifierExSpouse>
-
-            <relationChanceModifierParent>1</relationChanceModifierParent>
-            <relationChanceModifierChild>1</relationChanceModifierChild>
-            <relationChanceModifierSibling>1</relationChanceModifierSibling>
-
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <relationSettings>
+      <!-- Relation settings go here -->
+    </relationSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
 ```
 
-It's also possible to rename relations for your race
+## General Settings
+
+All of these settings are optional unless otherwise specified.
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
 
 ```xml
-            <renamer>
-               <li>
-                  <relation>Parent</relation>
-                  <label>AlienFather</label>
-                  <femaleLabel>AlienMother</femaleLabel>
-               </li>
-            </renamer>
-```
+<relationChanceModifierLover>1</relationChanceModifierLover>
+<relationChanceModifierExLover>1</relationChanceModifierExLover>
 
-## Resulting Relation Settings
+<relationChanceModifierFiance>1</relationChanceModifierFiance>
+<relationChanceModifierSpouse>1</relationChanceModifierSpouse>
+<relationChanceModifierExSpouse>1</relationChanceModifierExSpouse>
+
+<relationChanceModifierParent>1</relationChanceModifierParent>
+<relationChanceModifierChild>1</relationChanceModifierChild>
+<relationChanceModifierSibling>1</relationChanceModifierSibling>
+```
+</td><td>
+These are the eight basic PawnRelationDefs that are used for randomly generated relationships.
+All values default to 1 and any override provided here will be multiplied by the PawnRelationDef's
+base <code>generationChanceFactor</code>. For example, using 2.0 will cause that relationship
+to generate twice as often as it does for humans, and using 0 will cause it to never randomly
+generate.
+</td></tr>
+<tr><td>
+
 ```xml
-        <relationSettings>
-            <relationChanceModifierLover>1</relationChanceModifierLover>
-            <relationChanceModifierExLover>1</relationChanceModifierExLover>
-
-            <relationChanceModifierFiance>1</relationChanceModifierFiance>
-            <relationChanceModifierSpouse>1</relationChanceModifierSpouse>
-            <relationChanceModifierExSpouse>1</relationChanceModifierExSpouse>
-
-            <relationChanceModifierParent>1</relationChanceModifierParent>
-            <relationChanceModifierChild>1</relationChanceModifierChild>
-            <relationChanceModifierSibling>1</relationChanceModifierSibling>
-
-            <renamer>
-               <li>
-                  <relation>Parent</relation>
-                  <label>AlienFather</label>
-                  <femaleLabel>AlienMother</femaleLabel>
-               </li>
-            </renamer>
-        </relationSettings>
+<renamer>
+   <li>
+      <relation>Parent</relation>
+      <label>Patron</label>
+      <femaleLabel>Matron</femaleLabel>
+   </li>
+</renamer>
 ```
+</td><td>
+This can be used to rename vanilla relationships when shown for members of your race. 
+</td></tr>
+</tbody>
+</table>
