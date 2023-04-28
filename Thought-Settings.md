@@ -13,9 +13,9 @@ Thought Settings should be defined inside the <code>alienRace</code> tag of your
 </AlienRace.ThingDef_AlienRace>
 ```
 
-All of these settings are optional unless otherwise specified.
-
 ## General Settings
+
+All of these settings are optional unless otherwise specified.
 
 <table>
 <thead>
