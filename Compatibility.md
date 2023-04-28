@@ -1,28 +1,62 @@
-# Compatibility Settings
+These settings do not directly affect any vanilla game mechanics. Instead, they are used by other
+mods for alien race compatibility. You do not need to provide compatibility flags if your race
+does not differ from humans in any of these ways; the human defaults will be used for any
+omitted fields.
 
-All of the tags on this page, go in the tag `compatibility`
+**For C# modders**: These fields are private and are hidden behind virtual properties,
+so you could make your own subclass of the Compatibility settings and override them.
+Each of these fields also has a Pawn method variant that takes a Pawn as an argument,
+that you can also override in case you need more logic to determine if the pawn actually
+qualifies for the given flag.
+
+Compatibility flags should be defined inside the <code>alienRace</code> tag of your <code>ThingDef.ThingDef_AlienRace</code>
+
 ```xml
-        <compatibility>
-
-        </compatibility>
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <compatibility>
+      <!-- Compatibility flags go here -->
+    </compatibility>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
 ```
 
-Now these tags don't affect anything directly. This is for other mods to check stuff they care about, for example the zombie mod doesn't want to infect androids.
+## Compatibility Flags
 
-For C# Modders: These fields are private and are hidden behind virtual properties, so you could make your own subclass of the Compatibility settings and override them. Each of these fields also has a Pawn method variant that takes a Pawn as an argument, that you can also override in case you need more logic to determine if the pawn actually qualifies for the given variable.
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Human Default</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
 
-
-First we define if the race is made out of flesh *(human: `true`)*
 ```xml
-            <isFlesh>true</isFlesh>
+<isFlesh>true</isFlesh>
 ```
+</td><td>
+<code>true</code>
+</td><td>
+Should be true if your race has organic flesh.
+</td></tr>
+<tr><td>
 
-Now if the race is actually sentient with free will etc. *(human: `true`)*
 ```xml
-            <isSentient>true</isSentient> 
+<isSentient>true</isSentient> 
 ```
+</td><td>
+<code>true</code>
+</td><td>
+Should be true if your race is sentient and possesses free will.
+</td></tr>
+<tr><td>
 
-If the race has blood. *(human: `true`)*
 ```xml
-            <hasBlood>true</hasBlood>
+<hasBlood>true</hasBlood>
 ```
+</td><td>
+<code>true</code>
+</td><td>
+Should be true if your race has organic blood.
+</td></tr>
+</tbody>
+</table>
