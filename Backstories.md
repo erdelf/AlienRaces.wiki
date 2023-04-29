@@ -423,10 +423,6 @@ for backwards compatibility.
 <td>
 (Optional) Sets disallowed traits. This was renamed from <code>disallowedTraits</code>
 to avoid conflicting with the vanilla BackstoryDef's disallowedTraits field.
-
-**Warning**: While a chance field is allowed, it is currently bugged and will only be
-resolved once on game start. It is recommended to only use omitted or 100 chance entries,
-or to use the vanilla <code>disallowedTraits</code> field.
 </td></tr>
 <tr><td>
 
