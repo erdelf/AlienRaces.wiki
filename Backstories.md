@@ -456,8 +456,13 @@ Usually used to completely disable a backstory for a given gender.
 ```
 </td>
 <td>
-(Optional) If set, then forces the specified <code>Adulthood</code> backstory to be used
-for this pawn. Only works on <code>Childhood</code> backstories.
+(Optional) If set on a <code>Childhood</code> backstory, then the specified backstory
+will be forced as this pawn's adult backstory, if applicable.
+
+If set on an <code>Adulthood</code> backstory, then this backstory will only be generated
+for a pawn with the specified backstory as its childhood backstory. Furthermore, only
+backstories linked in this way can be chosen, allowing you to specify a subset of valid
+adulthoods for a given childhood.
 </td></tr>
 <tr><td>
 
@@ -506,10 +511,12 @@ at its default <code>initialSeverity</code>.
 ```
 </td>
 <td>
-(Optional) Sets the allows biological age range for this backstory.
-This is applied as a validation check rather than a restriction;
-if this range falls outside the range allowed by the PawnKindDef or race,
-then that will make this backstory unable to be used.
+(Optional) Sets the allowed biological age range for this backstory.
+
+<strong>Note</strong>:
+This is only used to validate the backstory against a pawn being generated;
+if this range falls outside the range allowed by the pawn's PawnKindDef or race,
+then this backstory will never be chosen.
 </td></tr>
 <tr><td>
 
@@ -519,9 +526,11 @@ then that will make this backstory unable to be used.
 </td>
 <td>
 (Optional) Sets the allows chronological age range for this backstory.
-This is applied as a validation check rather than a restriction;
-if this range falls outside the range allowed by the PawnKindDef or race,
-then that will make this backstory unable to be used.
+
+<strong>Note</strong>:
+This is only used to validate the backstory against a pawn being generated;
+if this range falls outside the range allowed by the pawn's PawnKindDef or race,
+then this backstory will never be chosen.
 </td></tr>
 <tr><td>
 
@@ -534,7 +543,8 @@ then that will make this backstory unable to be used.
 <td>
 (Optional) If set, then the specified items will be added to the inventory of pawns
 with this backstory. Unlike the vanilla <code>possessions</code> field,
-items specified here will bypass additional possession limits.
+items specified here will bypass additional possession limits and be placed directly
+into the pawn's inventory rather than on the ground with the rest of your starting supplies.
 </td></tr>
 </tbody>
 </table>
