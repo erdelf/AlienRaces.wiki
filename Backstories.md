@@ -1,172 +1,544 @@
-# Backstories
-## Backstory Preparation
+As of RimWorld 1.4, BackstoryDefs are now a vanilla Def type. AlienBackstoryDefs have additional
+options on top of what vanilla BackstoryDefs provide, however alien races can use either.
 
-To specify the tags for the backstory the game is searching for, we are creating our first `pawnKindDef`.
+**Note for modders updating to RimWorld 1.4**: HAR BackstoryDefs were renamed from
+<code>AlienRace.BackstoryDef</code> to <code>AlienRace.AlienBackstoryDef</code>. If you do not
+rename your old BackstoryDefs, then they will silently fail to be recognized by the RimWorld XML
+loader and you will not know until your pawns fail to find valid backstories to generate with.
+**In addition**, many fields were renamed due to overlaps or conflicts with the new vanilla
+BackstoryDef, please check all of your fields to ensure they are correct.
+
+## Using Custom Backstories
+
+To make your race use your custom backstory categories, you must designate their tag(s) inside
+your FactionDefs or PawnKindDefs.
+
+Specifying backstory filters in a FactionDef enables them for all members of that faction,
+even if they are not a member of your race:
+
+```xml
+<FactionDef>
+  <defName>MyRace_CustomFaction</defName>
+  <!-- many, many fields omitted -->
+  
+  <backstoryFilters>
+    <li>
+      <categories>
+        <li>MyRace_BackstoryCategoryName</li>
+        <li>MyRace_AlternateBackstories</li>
+      </categories>
+    </li>
+  </backstoryFilters>
+</FactionDef>
+```
+
+Specifying backstory filters in a PawnKindDef's <code>backstoryFilters</code> field will cause
+them to be appended to their FactionDef's backstory filters.
 
 ```xml
 <PawnKindDef>
-    <defName>ExampleAlienKind</defName>
-    <label>Example Alien</label>
-    <race>ExampleAlien</race>
-    <backstoryFiltersOverride>
-        <li>
-            <categories>
-                <li>ExampleAlienBackstory</li>
-            </categories>
-        </li>
-    </backstoryFiltersOverride>
+  <defName>MyRace_ExampleKind</defName>
+  <label>colonist</label>
+  <race>MyRaceDefName</race>
+  <defaultFactionType>MyRace_CustomFaction</defaultFactionType>
+  <backstoryFilters>
+    <li>
+      <categories>
+        <li>MyRace_SpecificBackstorySubset</li>
+      </categories>
+    </li>
+  </backstoryFilters>
 </PawnKindDef>
 ```
 
-The difference between `<backstoryFilters>` and `<backstoryFiltersOverride>` is that `<backstoryFilters>` combines with the backstory filters in the faction def, while `<backstoryFiltersOverride>` ignores filters defined in the faction def and insists on using those defined in the pawnkind def only. For general race creation purposes, the override is recommended.
+Specifying backstory filters in a PawnKindDef's <code>backstoryFiltersOverride</code> field
+will cause them to completely replace any backstoryFilters inherited from its FactionDef.
 
-## Create a backstory
+This is recommended for player colonist PawnKinds if you are using [[Race Settings]]
+to inject them into vanilla ScenarioDefs or if you have mixed-race factions and wish to keep your
+backstories limited to specific members of your race.
 
-Backstories have their own Def that needs to be created.
-Let's start with the basics
-[PAWN_nameDef] for the name of the colonist, [PAWN_possessive] for the possessive noun & [PAWN_pronoun] for the pronoun of the colonist.
+```xml
+<PawnKindDef>
+  <defName>MyRace_ExampleKind</defName>
+  <label>colonist</label>
+  <race>MyRaceDefName</race>
+  <defaultFactionType>MyRace_CustomFaction</defaultFactionType>
+  <backstoryFiltersOverride>
+    <li>
+      <categories>
+        <li>MyRace_BackstoryCategoryName</li>
+      </categories>
+    </li>
+  </backstoryFiltersOverride>
+</PawnKindDef>
+```
+
+**Note**: Since backstory category tags are arbitrary strings that are used in a global context,
+it is strongly recommended that you prefix your category tags for uniqueness, just as you would
+for defNames.
+
+## Creating Custom Backstories
+
+Individual backstories are created using individual <code>AlienRace.AlienBackstoryDef</code>
+Defs. This is a subclass of the vanilla <code>BackstoryDef</code> and thus inherits many fields
+from the vanilla class.
 
 ```xml
 <AlienRace.AlienBackstoryDef>
-    <defName>ExampleBackstorySoldier</defName>
-    <title>Soldier of the Empire</title>
-    <titleShort>Soldier</titleShort>
-    <baseDesc>[PAWN_nameDef] is a soldier for the Empire</baseDesc>
+  <!-- backstory fields go here -->
 </AlienRace.AlienBackstoryDef>
 ```
 
-Now we set the `bodyTypes` of the Backstory. We can either set a general `bodyType` or make gender specific ones. I will write both here to show how, but **global will overwrite gender specific ones**.
-*Note: if the bodyType restriction in the alien part generator is active, it will be of higher priority and overwrite non-included `bodyTypes`*
-```xml
-    <bodyTypeGlobal>Hulk</bodyTypeGlobal>
-    <bodyTypeMale>Male</bodyTypeMale>
-    <bodyTypeFemale>Female</bodyTypeFemale>
-```
+### Vanilla <code>BackstoryDef</code> Fields
 
-It also needs an assigned slot to determine if it is a child- or adulthood backstory.
+The following fields are inherited from the vanilla <code>BackstoryDef</code>.
 
-```xml
-    <slot>Childhood</slot>
-```
-
-The spawncategory has to be the same as the one we set in the `PawnkindDef`
-```xml
-    <spawnCategories>
-      <li>ExampleAlienBackstory</li>
-    </spawnCategories>
-```
-
-As `skillGains` are an important part of backstories, you can set them as well.
+<table>
+<thead>
+<tr><th align="left">Field</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
 
 ```xml
-    <skillGains>
-      <li>
-        <key>Social</key>
-        <value>4</value>
-      </li>
-    </skillGains>
+<identifier>DO_NOT_USE</identifier>
 ```
-
-Forced traits are also a thing, and are defined the same way as in the race def.
+</td>
+<td>
+<strong>WARNING</strong>: This is a vanilla field used for pre-1.4 back-compatibility.
+It is automatically filled with your <code>defName</code> by HAR
+and should <strong>NOT</strong> be used directly for new backstories.
+</td></tr>
+<tr><td>
 
 ```xml
-    <forcedTraitsChance>
-        <li>
-            <defName>Beauty</defName>
-            <degree>2</degree>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defName>Gay</defName>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defName>Psychopath</defName>
-        </li>
-    </forcedTraitsChance>
+<defName>MyRace_MyCustomBackstory</defName>
 ```
-
-You can also forbid certain traits.
-```xml
-    <disallowedTraitsChance>
-        <li>
-            <defName>SpeedOffset</defName>
-            <degree>2</degree>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defName>Kind</defName>
-            <chance>50</chance>
-        </li>
-        <li>
-            <defName>Bloodlust</defName>
-        </li>
-    </disallowedTraitsChance>
-```
-
-Disabling of certain `workTypes` is also possible.
+</td>
+<td>
+The unique identifier for your backstory. As with all <code>defName</code> fields,
+it must be globally unique across all mods, so prefixing your defNames with a unique
+string such as your race or mod name is strongly recommended.
+</td></tr>
+<tr><td>
 
 ```xml
-    <workDisables>
-        <li>Artistic</li>
-    </workDisables>
+<slot>Adulthood</slot>
 ```
-If you want to disable more than half of them. you can also just explicitly allow certain `workTypes`.
-This will disable every worktype that is not listed in here.
-```xml
-    <workAllows>
-        <li>Animals</li>
-    </workAllows>
-```
-
-Gender-based commonality for backstories is also possible. (*Default is 100 for both*)
+</td>
+<td>
+(Default: <code>Childhood</code>)
+Determines whether your backstory is a <code>Childhood</code> or <code>Adulthood</code>
+backstory. These are the only valid values for this field.
+</td></tr>
+<tr><td>
 
 ```xml
-    <maleCommonality>50</maleCommonality>
-    <femaleCommonality>50</femaleCommonality>
+<title>alien hero</title>
 ```
-
-
-To link a childhood story with an appropriate adult one, you can set the link here.
-If you link in an adult story, the backstory won't be selected randomly.
-```xml
-    <linkedBackstory>RandomBackstoryDefname</linkedBackstory>
-```
-
-A backstory can even modify your relation chance. This list of tags is explained in [[Relation-Settings| Relation-Settings]].
+</td>
+<td>
+(Required) The full name of this backstory. Unless it is a proper name, it should be left
+lowercase so that the game's grammar resolver can capitalized it as needed.
+</td></tr>
+<tr><td>
 
 ```xml
-    <relationSettings>
-       //You know the drill
-    </relationSettings>
+<titleShort>hero</titleShort>
 ```
-
-A backstory can even apply a hediff to the pawn.
+</td>
+<td>
+(Required) The short name of this backstory. Used in places such as inspect panes where there
+is insufficient space for longer backstory names. Does not actually have to be different from the
+regular <code>title</code> if it is short enough to fit in compact places.
+</td></tr>
+<tr><td>
 
 ```xml
-    <forcedHediffs>
-      <li>hediffName</li>
-    </forcedHediffs>
+<titleFemale>alien heroine</titleFemale>
 ```
-or force the pawn to spawn with things in his inventory.
+</td>
+<td>
+(Optional) If provided, then this alternate title will be used for female pawns
+with this backstory. 
+</td></tr>
+<tr><td>
 
 ```xml
-    <forcedItems>
-      <Luciferium>7~25</Luciferium>
-    </forcedItems>
+<titleShortFemale>heroine</titleShortFemale>
 ```
-If age is important for your backstory, you can limit the allowed age of the pawn.
+</td>
+<td>
+(Optional) If provided, then this alternate short title will be used for female pawns
+with this backstory.
+</td></tr>
+<tr><td>
 
 ```xml
-    <bioAgeRange>
-        <min>15</min>
-        <max>70</max>
-    </bioAgeRange>
-    <chronoAgeRange>
-        <min>15</min>
-        <max>70</max>
-    </chronoAgeRange>
+<baseDesc>[PAWN_nameDef] was a hero to [PAWN_possessive] people.
+[PAWN_pronoun] carried [PAWN_objective]self with dignity and
+confidence but often let [PAWN_possessive] accomplishments
+get to [PAWN_possessive] head.</baseDesc>
 ```
+</td>
+<td>
+Sets the full description of your backstory. Specific string tokens can be used to customize
+the description for specific pawns:
 
+<code>[PAWN_nameDef]</code> - The short name of the pawn, i.e. its first name.<br/>
+<code>[PAWN_pronoun]</code> - he/she<br/>
+<code>[PAWN_possessive]</code> - his/her<br/>
+<code>[PAWN_objective]</code> - him/her
 
-There is no specified limit on the amount of backstories you can inject.
+These strings will be automatically capitalized by the grammar resolver as necessary.
+</td></tr>
+<tr><td>
+
+```xml
+<skillGains>
+  <li><key>Social</key><value>4</value></li>
+  <li><key>Shooting</key><value>3</value></li>
+  <li><key>Melee</key><value>2</value></li>
+  <li><key>Plants</key><value>-2</value></li>
+</skillGains>
+```
+</td>
+<td>
+(Optional) Sets skill bonuses and penalties for this backstory. The <code>key</code> value
+refers to the <code>defName</code> for <code>SkillDef</code> definitions.
+</td></tr>
+<tr><td>
+
+```xml
+<workDisables>ManualDumb,PlantWork</workDisables>
+```
+</td>
+<td>
+(Optional, default: <code>None</code>) Determines the work types that are disabled (incapable of)
+for pawns with this backstory.
+
+The available values for this field are:
+<code>None</code> (Default),
+<code>ManualDumb</code>,
+<code>ManualSkilled</code>,
+<code>Violent</code>,
+<code>Caring</code>,
+<code>Social</code>,
+<code>Commoner</code>,
+<code>Intellectual</code>,
+<code>Animals</code>,
+<code>Artistic</code>,
+<code>Crafting</code>,
+<code>Firefighting</code>,
+<code>Cleaning</code>,
+<code>Hauling</code>,
+<code>PlantWork</code>,
+<code>Mining</code>,
+<code>Hunting</code>,
+<code>Constructing</code>,
+<code>Shooting</code>,
+<code>AllWork</code>
+</td></tr>
+<tr><td>
+
+```xml
+<requiredWorkTags>Violent</requiredWorkTags>
+```
+</td>
+<td>
+(Optional, default: <code>None</code>) Sets work tags that are required for this backstory.
+When applied to <code>Adulthood</code> backstories, will cause this backstory to only
+be paired with <code>Childhood</code> backstories whose disabled work types do not
+include the specified work types.
+</td></tr>
+<tr><td>
+
+```xml
+<spawnCategories>
+  <li>MyRace_GeneralBackstories</li>
+  <li>MyRace_EliteBackstories</li>
+</spawnCategories>
+```
+</td>
+<td>
+(Optional) Sets the spawn category tags for your backstory.
+See the "Using Custom Backstories" section for details on how these are used.
+
+<strong>Warning</strong>: as spawn categories are arbitrary strings with global scope,
+it is strongly recommended that you use a unique prefix for your spawn categories just
+as you would for <code>defName</code> fields.
+</td></tr>
+<tr><td>
+
+```xml
+<bodyTypeMale>Male</bodyTypeMale>
+<bodyTypeFemale>Female</bodyTypeFemale>
+<bodyTypeGlobal>Thin</bodyTypeGlobal>
+```
+</td>
+<td>
+(Optional) Sets a BodyTypeDef override for this backstory, with <code>bodyTypeMale</code>
+and <code>bodyTypeFemale</code> taking precedence over <code>bodyTypeGlobal</code>
+if appropriate. Only works when used on <code>Adulthood</code> backstories.
+</td></tr>
+<tr><td>
+
+```xml
+<forcedTraits>
+  <Tough>0</Tough>
+  <NaturalMood>1</NaturalMood>
+</forcedTraits>
+```
+</td>
+<td>
+(Optional) Sets forced traits for pawns with this backstory. Spectrum traits should have the
+degree value specified, while non-spectrum traits should use a value of <code>0</code>.
+
+<strong>Note</strong>: Forced traits can bypass the trait limit of a given pawn's race,
+the game will simply not add any more randomly generated traits if forced traits push
+that pawn to or past its limit.
+</td></tr>
+<tr><td>
+
+```xml
+<disallowedTraits>
+  <Psychopath>0</Psychopath>
+  <Nerves>-1</Nerves>
+  <Nerves>-2</Nerves>
+</disallowedTraits>
+```
+</td>
+<td>
+(Optional) Sets traits that cannot be randomly generated for a pawn with this backstory.
+Spectrum traits should have the degree value specified, while non-spectrum traits
+should use a value of <code>0</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<nameMaker>MyRace_CustomHeroNameMaker</nameMaker>
+```
+</td>
+<td>
+(Optional) Sets a RulePackDef that will be used for pawns with this backstory.
+<code>Childhood</code> overrides will override <code>Adulthood</code> overrides.
+Backstory overrides will override race and culture namers, but will be overridden
+by pawnKind and xenotype namers.
+</td></tr>
+<tr><td>
+
+```xml
+<possessions>
+  <li>
+    <key>Gun_Autopistol</key>
+    <value>1</value>
+  </li>
+</possessions>
+```
+</td>
+<td>
+(Optional) Sets one or more additional possessions that belong to this pawn.
+If playing on a non-Naked Brutality scenario, up to two additional possessions
+can be generated alongside the standard starting resources and equipment.
+This can be ignored if there are higher-priority additional starting items,
+such as baby food for baby pawns, hemogen packs for sanguophage pawns,
+or starting drug stashes for pawns with addictions.
+</td></tr>
+<tr><td>
+
+```xml
+<shuffleable>true</shuffleable>
+```
+</td>
+<td>
+(Optional) If set to <code>false</code>, then this backstory cannot be randomly generated.
+This is used for [[PawnBios|PawnBioDef]].
+</td></tr>
+</tbody>
+</table>
+
+### <code>AlienRace.AlienBackstoryDef</code> Additional Fields
+
+The following fields are only available in HAR's AlienBackstoryDef class and thus cannot be
+used in vanilla BackstoryDefs.
+
+<table>
+<thead>
+<tr><th align="left">Field</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<forcedTraitsChance>
+  <li>
+    <defName>NaturalMood</defName>
+    <degree>1</degree>
+    <chance>50</chance>
+  </li>
+  <li>
+    <defName>NaturalMood</defName>
+    <degree>2</degree>
+  </li>
+  <li>
+    <defName>Nimble</defName>
+    <chance>50</chance>
+  </li>
+</forcedTraitsChance>
+```
+</td>
+<td>
+(Optional) Sets forced traits with a random chance factor. Chance values should be from
+<code>0</code> to <code>100</code>, inclusive. Note that entries are resolved
+from top to bottom, thus utilizing multiple degrees of a spectrum trait will only use the
+first entry to be resolved. In the given example, there is a 50% chance for this pawn to
+have Optimist, and if it does not have Optimist then it will have Steadfast.
+
+**Note**: This was renamed from <code>forcedTraits</code> to avoid conflicting with the new
+vanilla BackstoryDef's forcedTraits field. This field retains the original HAR syntax
+for backwards compatibility.
+</td></tr>
+<tr><td>
+
+```xml
+<disallowedTraitsChance>
+  <li>
+    <defName>Beauty</defName>
+    <degree>-1</degree>
+  </li>
+  <li>
+    <defName>Beauty</defName>
+    <degree>-2</degree>
+  </li>
+  <li>
+    <defName>Wimp</defName>
+  </li>
+  <li>
+    <defName>TorturedArtist</defName>
+  </li>
+</disallowedTraitsChance>
+```
+</td>
+<td>
+(Optional) Sets disallowed traits. This was renamed from <code>disallowedTraits</code>
+to avoid conflicting with the vanilla BackstoryDef's disallowedTraits field.
+
+**Warning**: While a chance field is allowed, it is currently bugged and will only be
+resolved once on game start. It is recommended to only use omitted or 100 chance entries,
+or to use the vanilla <code>disallowedTraits</code> field.
+</td></tr>
+<tr><td>
+
+```xml
+<workAllows>AllWork</workAllows>
+```
+</td>
+<td>
+(Optional, default: <code>AllWork</code>) Sets work types allowed by this backstory.
+If set to a value other than <code>AllWork</code>, the inverse of this field is used
+to overwrite the vanilla <code>workDisables</code> field. This field is retained for
+backwards compatibility with backstories written for older versions of HAR or if writing
+allowed work types is easier than disallowed types, but is otherwise obsolete.
+</td></tr>
+<tr><td>
+
+```xml
+<maleCommonality>100</maleCommonality>
+<femaleCommonality>100</femaleCommonality>
+```
+</td>
+<td>
+(Optional, default: <code>100</code>) Sets the commonality of this backstory for
+the given genders. Values should be between <code>0</code> to <code>100</code> (inclusive).
+Usually used to completely disable a backstory for a given gender.
+</td></tr>
+<tr><td>
+
+```xml
+<linkedBackstory>MyRace_LinkedBackstory</linkedBackstory>
+```
+</td>
+<td>
+(Optional) If set, then forces the specified <code>Adulthood</code> backstory to be used
+for this pawn. Only works on <code>Childhood</code> backstories.
+</td></tr>
+<tr><td>
+
+```xml
+<relationSettings>
+  <!-- see description -->
+</relationSettings>
+```
+</td>
+<td>
+(Optional) Backstories can be used to alter the chance of generating a pawn with an existing
+relationship to this pawn. See [[Relation-Settings|Relation-Settings]] for more details.
+</td></tr>
+<tr><td>
+
+```xml
+<forcedHediffs>
+  <li>WakeUpTolerance</li>
+</forcedHediffs>
+```
+</td>
+<td>
+(Optional) If set, applies the specified HediffDefs to a pawn that generates with this
+backstory. Can only be used to apply a whole-body hediff, and said hediff will be applied
+at its default <code>initialSeverity</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<passions>
+  <li><skill>Shooting</skill><xp>2</xp></li>
+  <li><skill>Melee</skill><xp>1</xp></li>
+</passions>
+```
+</td>
+<td>
+(Optional) Forces a skill passion level for the specified skills. 0 results in no passion,
+1 results in a single-flame passion, and 2 results in a double-flame passion.
+
+<strong>Note</strong>: This value is a specific override, not a minimum level.
+</td></tr>
+<tr><td>
+
+```xml
+<bioAgeRange>21~34</bioAgeRange>
+```
+</td>
+<td>
+(Optional) Sets the allows biological age range for this backstory.
+This is applied as a validation check rather than a restriction;
+if this range falls outside the range allowed by the PawnKindDef or race,
+then that will make this backstory unable to be used.
+</td></tr>
+<tr><td>
+
+```xml
+<chronoAgeRange>21~85</chronoAgeRange>
+```
+</td>
+<td>
+(Optional) Sets the allows chronological age range for this backstory.
+This is applied as a validation check rather than a restriction;
+if this range falls outside the range allowed by the PawnKindDef or race,
+then that will make this backstory unable to be used.
+</td></tr>
+<tr><td>
+
+```xml
+<forcedItems>
+  <MedicineIndustrial>1</MedicineIndustrial>
+</forcedItems>
+```
+</td>
+<td>
+(Optional) If set, then the specified items will be added to the inventory of pawns
+with this backstory. Unlike the vanilla <code>possessions</code> field,
+items specified here will bypass additional possession limits.
+</td></tr>
+</tbody>
+</table>
