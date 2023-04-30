@@ -41,7 +41,7 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 <strong>2023-04-29</strong>
 </td><td>
 <ul>
-<li>Cleaned up and updated documentation for [[Thought Settings|Thought-Settings]], [[Relation Settings|Relation-Settings]], [[Compatibility|Compatibility]], [[Backstories Backstories]], and [[PawnBios|PawnBioDef]].</li>
+<li>Cleaned up and updated documentation for [[Thought Settings|Thought-Settings]], [[Relation Settings|Relation-Settings]], [[Compatibility|Compatibility]], [[Backstories|Backstories]], and [[PawnBios|PawnBioDef]].</li>
 </ul>
 </td></tr>
 <tr><td>
