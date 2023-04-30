@@ -38,11 +38,18 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2023-04-29</strong>
+</td><td>
+<ul>
+<li>Cleaned up and updated documentation for [[Thought Settings|Thought-Settings]], [[Relation Settings|Relation-Settings]], [[Compatibility|Compatibility]], [[Backstories Backstories]], and [[PawnBios|PawnBioDef]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2023-03-29</strong>
 </td><td>
 <ul>
 <li>Added documentation for female offset and size options for [[General Settings|General-Settings]], as well as previously undocumented <code>headOffsetSpecific</code> options.</li>
-<li>Added documentation for female offsets for [[Body Addons|Body-Addons]].
+<li>Added documentation for female offsets for [[Body Addons|Body-Addons]].</li>
 </ul>
 </td></tr>
 <tr><td>
