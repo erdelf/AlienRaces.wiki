@@ -52,7 +52,7 @@ Available values are: <code>Either</code> (default), <code>Male</code>, <code>Fe
 ```xml
 <name>
   <first>John</first>
-  <nick>Babayaga</nick>
+  <nick>Boogeyman</nick>
   <last>Wick</last>
 </name>
 ```
@@ -108,3 +108,46 @@ and will be directly stored in the pawn's inventory rather than placed on the gr
 </td></tr>
 </tbody>
 </table>
+
+## Complete Samples
+
+```xml
+<AlienRace.PawnBioDef>
+  <defName>MyRace_NanomachinesSon</defName>
+  <childhood>MyRace_FootballPlayer</childhood>
+  <adulthood>MyRace_StateSenator</adulthood>
+  <gender>Male</gender>
+  <name>
+    <first>Steven</first>
+    <nick>Senator</nick>
+    <last>Armstrong</last>
+  </name>
+  <validRaces>
+    <li>MyRaceDefName</li>
+  </validRaces>
+  <factionLeader>true</factionLeader>
+  <forcedHediffs>
+    <li>LuciferiumHigh</li>
+  </forcedHediffs>
+</AlienRace.PawnBioDef>
+```
+
+```xml
+<AlienRace.PawnBioDef>
+  <defName>Custom_BabaYaga</defName>
+  <childhood>Custom_OrphanRecruit</childhood>
+  <adulthood>Custom_LegendaryHitman</adulthood>
+  <gender>Male</gender>
+  <name>
+    <first>John</first>
+    <nick>Boogeyman</nick>
+    <last>Wick</last>
+  </name>
+  <validRaces>
+    <li>Human</li>
+  </validRaces>
+  <forcedItems>
+    <Gun_Autopistol>1</Gun_Autopistol>
+  </forcedItems>
+</AlienRace.PawnBioDef>
+```
