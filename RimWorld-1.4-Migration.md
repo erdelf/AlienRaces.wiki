@@ -214,7 +214,7 @@ You can see a direct diff of `TraderKinds_Caravan_Outlander.xml` [here](https://
 
 ## `StatDef`
 
-`ToxicSensitivity` no longer exists. It has been replaced by `ToxicResistance` and `ToxicEnvironmentResistance`. The former works exactly as ToxicSensitivity did before except the value is inverted, with humans defaulting to 0f and 1f making a pawn immune to all toxic effects. The latter is only used against certain toxic effects, such as toxic fallout, rot stink, and potentially some chemical or biological attacks in Biotech (speculation) and is generally intended for apparel.
+`ToxicSensitivity` no longer exists. It has been replaced by `ToxicResistance` and `ToxicEnvironmentResistance`. The former works exactly as ToxicSensitivity did before except the value is inverted, with humans defaulting to 0f and 1f making a pawn immune to all toxic effects. The latter is only used against certain external effects, such as toxic fallout, rot stink, and tox gas (Biotech) and is generally intended for apparel; the former grants complete resistance to poisons and toxins which includes injected venom.
 
 Note that the two stack multiplicatively: if a pawn has both 0.5 ToxicResistance and 0.5 ToxicEnvironmentResistance, then they will suffer 75% less buildup/damage from environmental effects such as toxic fallout. Having 1f in either value will make them completely immune.
 
@@ -253,9 +253,9 @@ Also note that if you have apparel that is meant to serve in the same capacity a
 
 # HAR Framework Updates
 
-Update: At the time of this writing, gene restrictions are now available in the live version of Humanoid Alien Races.
+Update: At the time of this writing, xenotype and gene restrictions are now available in the live version of Humanoid Alien Races and are documented under [[Race Restriction|Race-Restriction]].
 
-Additional reproduction and children compatibility features are still in development.
+Additional reproduction and children compatibility features are documented under [[General Settings|General-Settings]].
 
 ## `AlienRace.ThingDef_AlienRace`
 
@@ -332,6 +332,16 @@ Race age generation curves need to be adjusted to allow for babies and children.
     <li>(100,0)</li>
   </points>
 </ageGenerationCurve>
+```
+
+Finally, the gestation period for humans was changed from <code>30</code> in 1.3 and prior to <code>18</code> in 1.4. If you previous balanced your race's gestation period around the human value, you should update this value or it will result in unusually long pregnancies.
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <race>
+    <gestationPeriodDays>18</gestationPeriodDays>
+  </race>
+</AlienRace.ThingDef_AlienRace>
 ```
 
 **Additional Settings** (Now available on Live):
