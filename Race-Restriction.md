@@ -442,8 +442,6 @@ or <code>whitePetList</code>.
 
 ## Xenotypes & Genes (Biotech DLC Only)
 
-**Note**: As of right now, xenotype restrictions are only in the Dev Version of HAR.
-
 <table>
 <thead>
 <tr><th align="left">Setting</th><th align="left">Description</th></tr>
