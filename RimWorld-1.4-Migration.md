@@ -1,4 +1,4 @@
-This is a short list of changes to both the Alien Races framework and vanilla content relevant to custom humanlike races. If you have any questions, if something doesn't match up, or you've found something we've overlooked, please join us on the [Alien Races Discord](http://discord.gg/XMCRj46)!
+This is a guide to changes to vanilla RimWorld as well as compatibility functions for the Biotech DLC, aimed at modders who are updating their races from 1.3 to 1.4. All information directly relevant to HAR should be represented in their respective wiki pages for new mods for RimWorld 1.4;  if you have any questions, if something doesn't match up, or you've found something we've overlooked, please join us on the [Alien Races Discord](http://discord.gg/XMCRj46)!
 
 The live version of HAR is now updated with all major components for 1.4 and Biotech compatibility and should be used for updating race mods: **[Humanoid Alien Races - Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=839005762)**
 
