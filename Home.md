@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2023-05-17</strong>
+</td><td>
+<ul>
+<li>Added consolidated pages for [[Royalty|Royalty-Compatibility]] and [[Ideology|Ideology-Compatibility]] DLC compatibility.</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2023-04-29</strong>
 </td><td>
 <ul>
