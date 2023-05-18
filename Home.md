@@ -42,6 +42,7 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </td><td>
 <ul>
 <li>Added consolidated pages for [[Royalty|Royalty-Compatibility]] and [[Ideology|Ideology-Compatibility]] DLC compatibility.</li>
+<li>Updated [[Race Settings]] page.</li>
 </ul>
 </td></tr>
 <tr><td>
