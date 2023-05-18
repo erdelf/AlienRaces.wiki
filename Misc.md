@@ -1,212 +1,142 @@
-# Miscellaneous
+These are some additional tools and options that can be useful for edge case scenarios when
+creating humanoid alien races.
 
-This here is the place for info that doesn't fit anywhere else.
+## ```AlienRace.Info``` DefModExtension
 
-## General
-
-* Using `PAWN_alienRace` in any text that RimWorld uses keywords in, like `Pawn_pronoun`, `Pawn_nameDef` will replace it with a capitalized label of your race.
-
-## DefExtension
-
-AlienRace includes a DefExtension. That can be added to any kind of def, but the framework will of course only react to it in certain places.
-
-This is an example entry for pawnKindDefs.
-All these settings are also available in the generalSettings of alien race, but here they count only for this specific pawnkinddef.
+Humanoid Alien Races adds a custom DefModExtension that can be used on ```PawnKindDef```s.
+This extension gives you a small subset of options that are available on [[General Settings]],
+but will only apply to this specific PawnKind.
 
 ```xml
-<modExtensions>
-   <li Class="AlienRace.Info">
-       <allowHumanBios>true</allowHumanBios>
-       <maleGenderProbability>50</maleGenderProbability>
-   </li>
-</modExtensions>
+<PawnKindDef>
+  <defName>MyRace_CustomPawnKind</defName>
+  
+  <!-- many fields omitted -->
+
+  <modExtensions>
+    <li Class="AlienRace.Info">
+      <!-- mod extension settings go here -->
+    </li>
+  </modExtensions>
+  
+</PawnKindDef>
 ```
+
+### Available Settings
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+
+<tr><td>
+
+```xml
+<allowHumanBios>false</allowHumanBios>
+```
+</td><td>
+(Optional, default: <code>true</code>) If set to <code>false</code>, then disables the use of
+human PawnBios for this PawnKind if human PawnBios are allowed at a race level. Setting this to
+<code>true</code> does nothing if the race itself does not allow human PawnBios.
+</td></tr>
+<tr><td>
+
+```xml
+<maleGenderProbability>0.5</maleGenderProbability>
+```
+</td><td>
+(Optional, default: <code>0.5</code>) Overrides the gender probability for this PawnKind.
+
+**Warning**: If you use this mod extension, then its default value of <code>0.5</code> will
+override your race's main setting even if you do not explicitly fill this field.
+</td></tr>
+
+</tbody>
+</table>
+
 
 ## Custom Lifestages
 
-Alien race allows you to have different bodies at different lifestages.
-Instead of a normal life stage, you specify the class to the frameworks one, and reference a body
-```xml
-        <li Class="AlienRace.LifeStageAgeAlien">
-          <def>AlienAdult</def>
-          <minAge>30</minAge>
-          <body>AdultAlienBody</body>
-        </li>
-```
+Humanoid Alien Races also has a custom subclass for LifeStageAges, which can be used to
+override various race settings for pawns of your race at those age ranges.
 
-## Custom BodyTypes
-
-If none of the default BodyTypeDefs (Male, Female, Thin, Fat and Hulk) are appropriate for your race's body anatomy, you can define custom BodyTypes in `YourRaceMod\Defs\BodyTypeDefs\BodyTypes_YourRaceName.xml`.
-
-**Note:** For RimWorld 1.3, all BodyTypeDefs must have `woundAnchors` defined - otherwise, when members of your race are injured, their body add-ons and hair may not render properly while they are lying in bed.
+You can use this by specifying a ```Class``` attribute for a lifestage list item:
 
 ```xml
-	<BodyTypeDef>
-		<defName>YourRaceBody</defName>
-		<label>Your race body type</label>
-		<headOffset>(0.0, 0.165)</headOffset>
-		<bodyNakedGraphicPath>Things/Pawn/Humanlike/Body/Naked_YourRaceBody</bodyNakedGraphicPath>
-		<bodyDessicatedGraphicPath>Things/Pawn/Humanlike/Bodies/Dessicated/Dessicated_YourRaceBody</bodyDessicatedGraphicPath>
-		<woundAnchors>
-
-			<!-- FullHead -->
-
-			<li>
-				<rotation>South</rotation>
-				<group>FullHead</group>
-				<offset>(0, 0, 0.22)</offset>
-				<range>0.1</range>
-				<layer>Head</layer>
-				<debugColor>(0,1,1,1)</debugColor>
-			</li>
-
-			<li>
-				<rotation>West</rotation>
-				<group>FullHead</group>
-				<offset>(0, 0, 0.22)</offset>
-				<range>0.2</range>
-				<layer>Head</layer>
-				<debugColor>(0,1,1,1)</debugColor>
-			</li>
-			
-			<!-- LeftEye -->
-			
-			<li>
-				<rotation>South</rotation>
-				<tag>LeftEye</tag>
-				<canMirror>false</canMirror>
-				<offset>(0.095, 0, 0.26)</offset>
-				<range>0</range>
-				<layer>Head</layer>
-				<debugColor>(0,0,0,1)</debugColor>
-			</li>
-			
-			<li>
-				<rotation>West</rotation>
-				<tag>LeftEye</tag>
-				<canMirror>false</canMirror>
-				<offset>(-0.22, 0, 0.26)</offset>
-				<range>0</range>
-				<layer>Head</layer>
-				<debugColor>(0,0,0,1)</debugColor>
-			</li>
-			
-			<!-- RightEye -->
-			
-			<li>
-				<rotation>South</rotation>
-				<tag>RightEye</tag>
-				<canMirror>false</canMirror>
-				<offset>(-0.095, 0, 0.26)</offset>
-				<range>0</range>
-				<layer>Head</layer>
-				<debugColor>(1,1,1,1)</debugColor>
-			</li>
-			
-			<li>
-				<rotation>East</rotation>
-				<tag>RightEye</tag>
-				<canMirror>false</canMirror>
-				<offset>(0.22, 0, 0.26)</offset>
-				<range>0</range>
-				<layer>Head</layer>
-				<debugColor>(1,1,1,1)</debugColor>
-			</li>			
-
-			<!-- Torso -->
-
-			<li>
-				<rotation>South</rotation>
-				<group>Torso</group>
-				<offset>(0,0,-0.20)</offset>
-				<range>0.15</range>
-				<debugColor>(1,0,0,1)</debugColor>
-			</li>
-
-			<li>
-				<rotation>West</rotation>
-				<group>Torso</group>
-				<offset>(0,0,-0.20)</offset>
-				<range>0.2</range>
-				<debugColor>(1,0,0,1)</debugColor>
-			</li>
-			
-			<!-- LeftShoulder -->
-			
-			<li>
-				<rotation>South</rotation>
-				<tag>LeftShoulder</tag>
-				<offset>(-0.1,0,0.05)</offset>
-				<range>0.075</range>
-				<debugColor>(1,1,0,1)</debugColor>
-			</li>
-			
-			<li>
-				<rotation>East</rotation>
-				<tag>LeftShoulder</tag>
-				<offset>(-0.05,0,0.1)</offset>
-				<range>0.15</range>
-				<canMirror>false</canMirror>
-				<debugColor>(1,1,0,1)</debugColor>
-			</li>
-			
-			<!-- RightShoulder -->
-			
-			<li>
-				<rotation>South</rotation>
-				<tag>RightShoulder</tag>
-				<offset>(0.1,0,0.05)</offset>
-				<range>0.075</range>
-				<debugColor>(1,0,1,1)</debugColor>
-			</li>
-			
-			<li>
-				<rotation>West</rotation>
-				<tag>RightShoulder</tag>
-				<offset>(0.05,0,0.1)</offset>
-				<range>0.15</range>
-				<canMirror>false</canMirror>
-				<debugColor>(1,0,1,1)</debugColor>
-			</li>			
-			
-			<!-- LeftLeg -->
-			
-			<li>
-				<rotation>South</rotation>
-				<tag>LeftLeg</tag>
-				<offset>(-0.075,0,-0.375)</offset>
-				<range>0.1</range>
-				<debugColor>(0,1,0,1)</debugColor>
-			</li>
-			
-			<li>
-				<rotation>East</rotation>
-				<tag>LeftLeg</tag>
-				<offset>(-0.05,0,-0.3)</offset>
-				<range>0.15</range>
-				<canMirror>false</canMirror>
-				<debugColor>(0,1,0,1)</debugColor>
-			</li>
-			
-			<!-- RightLeg -->
-			
-			<li>
-				<rotation>South</rotation>
-				<tag>RightLeg</tag>
-				<offset>(0.075,0,-0.375)</offset>
-				<range>0.1</range>
-				<debugColor>(0,0,1,1)</debugColor>
-			</li>
-			
-			<li>
-				<rotation>West</rotation>
-				<tag>RightLeg</tag>
-				<offset>(0.05,0,-0.3)</offset>
-				<range>0.15</range>
-				<canMirror>false</canMirror>
-				<debugColor>(0,0,1,1)</debugColor>
-			</li>
-			
-		</woundAnchors>
-	</BodyTypeDef>
+<AlienRace.ThingDef_AlienRace>
+  <defName>MyMod_MyRace</defName>
+  
+  <!-- many fields omitted -->
+  
+  <race>
+    <lifeStageAges>
+      <li Class="AlienRace.LifeStageAgeAlien">
+        <def>MyRace_Larva</def>
+        <minAge>0</minAge>
+        
+        <!-- settings go here -->
+        
+      </li>
+      <li>
+        <def>HumanlikeTeenager</def>
+        <minAge>13</minAge>
+      </li>
+      <li>
+        <def>HumanlikeAdult</def>
+        <minAge>18</minAge>
+      </li>
+    </lifeStageAges>
+  </race>
+  
+</AlienRace.ThingDef_AlienRace>
 ```
+
+### Available Settings
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+
+<tr><td>
+
+```xml
+<body>MyRace_LarvaBody</body>
+```
+</td><td>
+(Optional) If set, overrides the BodyDef used by members of your race at this lifestage.
+</td></tr>
+<tr><td>
+
+```xml
+<headOffset />
+<headOffsetSpecific />
+<customDrawSize />
+<customPortraitDrawSize />
+<customHeadDrawSize />
+<customPortraitHeadDrawSize />
+<headFemaleOffset />
+<headFemaleOffsetSpecific />
+<customFemaleDrawSize />
+<customFemalePortraitDrawSize />
+<customFemaleHeadDrawSize />
+<customFemalePortraitHeadDrawSize />
+```
+</td><td>
+(Optional) Overrides the offset values for this life stage. Please see [[General Settings]]
+for more details.
+</td></tr>
+
+</tbody>
+</table>
+
+## Custom BodyTypeDefs
+
+If the vanilla BodyTypes do not suit your race and your race's custom body style does not fit
+any vanilla silhouettes, you can create your own BodyTypeDefs. You can use the vanilla
+```BodyTypeDefs``` as a reference, which can be found under ```Data/Core/Defs/Misc/BodyTypeDefs```.
+
+Note that this can introduce a number of compatibility issues, as apparel without explicit textures
+for your custom BodyTypes will render as error boxes unless you use [[Apparel Graphics]] fallbacks.
+
+**(RimWorld 1.3 Only)**: All BodyTypeDefs must have `woundAnchors` defined - otherwise, when members of your race are injured, their body add-ons and hair may not render properly while they are lying in bed.
