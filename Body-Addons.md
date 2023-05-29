@@ -86,7 +86,7 @@ or
 </td><td>
 (None)
 </td><td>
-If set, then this body addon is hidden if the specified body part is destroyed or removed. This is typically used to link addons to specific body parts such as ears or tails. <code>bodyPart</code> is used to reference a BodyPartDef and <code>bodyPartLabel</code> is used to reference a <code>label</code> in the BodyDef. If both are specified, then a body part that matches both the BodyPartDef and the label must be present and non-missing in order for this BodyAddon to render.
+If set, then this body addon is only shown if the specified body part exists in the pawn's body and is not missing. This is typically used to link addons to specific body parts such as ears or tails and if the body part is destroyed then the body addon is hidden as well. <code>bodyPart</code> is used to reference a BodyPartDef and <code>bodyPartLabel</code> is used to reference a <code>label</code> in the BodyDef; if both are specified, then a body part that matches both the BodyPartDef and the label must exist and be non-missing in order for this BodyAddon to render.
 </td></tr>
 <tr><td>
 
