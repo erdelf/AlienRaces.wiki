@@ -91,6 +91,16 @@ If set, then this body addon is only shown if the specified body part exists in 
 <tr><td>
 
 ```xml
+<drawWithoutPart>true</drawWithoutPart>
+```
+</td><td>
+<code>false</code>
+</td><td>
+If set to <code>true</code>, then this body addon will render even if it is linked to a body part that is missing. This is useful if you want to show specific alt textures for the <code>MissingBodyPart</code> hediff; see [[Extension Graphics]] for more information.
+</td></tr>
+<tr><td>
+
+```xml
 <geneRequirement>CustomGene</geneRequirement>
 ```
 </td><td>
