@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2023-05-29</strong>
+</td><td>
+<ul>
+<li>Added undocumented feature <code>drawWithoutPart</code> to [[Body Addons]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2023-05-17</strong>
 </td><td>
 <ul>
