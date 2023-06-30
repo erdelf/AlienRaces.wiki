@@ -308,6 +308,8 @@ All tags in this section go into the <code>alienPartGenerator</code> tag, which 
 
 Sets the color color channels for your race. Color values for each channel are chosen upon pawn generation, so they will be consistent for that pawn throughout its existence.
 
+**NOTE**: As of RimWorld v1.4, skin and hair color genes take precedence over color channels. As such, if you want to use color channels for skin and hair, you need to disable those genes for your race. See [[Race Restrictions|Race-Restriction]] for more details.
+
 ```xml
 <colorChannels>
   <li>
