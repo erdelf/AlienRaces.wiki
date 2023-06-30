@@ -274,6 +274,16 @@ Determines whether your race sleeps on beds at all. If set to <code>false</code>
 </td><td>
 <strong>RimWorld version 1.2 or earlier only.</strong><br/><br/>Allows you to set a custom starting goodwill for a faction using a member of your race as a <code>basemember</code>. This no longer works in RimWorld version 1.3 or later, as starting goodwill was replaced by the <code>permanentEnemy</code> and <code>naturalEnemy</code> flags; all factions that do not have either flag set will be set to a random starting goodwill.
 </td></tr>
+<tr><td>
+
+```xml
+<corpseCategory>CategoryDef</corpseCategory>
+```
+</td><td>
+<code>alienCorpseCategory</code>
+</td><td>
+Sets the <code>ThingCategoryDef</code> that corpses of your race should be stored under. Defaults to the HAR-added <code>alienCorpseCategory</code>.
+</td></tr>
 </tbody>
 </table>
 
@@ -681,16 +691,6 @@ their hair turn color due to age. Overrides both <code>getGreyAt</code> and <cod
 Sets a <code>ColorGenerator</code> that should be used to set the hair color of members of your race when
 the above options determine that their hair color should change due to old age.<br /><br />
 The shown grey values are used as the human default.
-</td></tr>
-<tr><td>
-
-```xml
-<corpseCategory>CategoryDef</corpseCategory>
-```
-</td><td>
-<code>Alien</code>
-</td><td>
-Sets the <code>ThingCategoryDef</code> that corpses of your race should be stored under.
 </td></tr>
 <tr><td>
 
