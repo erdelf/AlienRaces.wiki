@@ -1,3 +1,5 @@
+**WARNING:** At time of writing, this page is 6 years old and unmaintained. If you managed to find your way here, please be wary of any information you find here, as it is likely obsolete and will eventually be replaced with a tutorial on the main RimWorld Wiki.
+
 Instead of only having your aliens turn up randomly in character generation & as refugees/slaves, you can create alien exclusive factions with vanilla xml. In this tutorial I'll be using `PlayerAlienColony` for the defname of our custom player faction. Under `<PawnKindDef>` add:
 ```xml
 <defaultFactionType>PlayerAlienColony</defaultFactionType>
