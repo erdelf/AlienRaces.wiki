@@ -407,29 +407,20 @@ By default, backstory overrides have priority over hediff-based overrides. You c
 <offsets>
   <south>
     <layerOffset>0.25</layerOffset>
+    <offset>(0.42,-0.22)</offset>
     <bodyTypes>
-      <Male>(0.42,-0.22)</Male>
-      <Female>(0.42,-0.22)</Female>
-      <Thin>(0.42,-0.22)</Thin>
-      <Hulk>(0.42,-0.22)</Hulk>
-      <Fat>(0.42,-0.22)</Fat>
+      <Hulk>(0.48,-0.11)</Hulk>
+      <Fat>(0.36,-0.18)</Fat>
     </bodyTypes>
     <crownTypes>
-      <Average_Normal>(0.42,-0.22)</Average_Normal>
-      <Average_Wide>(0.42,-0.22)</Average_Normal>
-      <Average_Pointy>(0.42,-0.22)</Average_Normal>
+      <Average_Wide>(0.40,-0.21)</Average_Normal>
     </crownTypes>
     <portraitBodyTypes>
-      <Male>(0.42,-0.22)</Male>
-      <Female>(0.42,-0.22)</Female>
-      <Thin>(0.42,-0.22)</Thin>
-      <Hulk>(0.42,-0.22)</Hulk>
-      <Fat>(0.42,-0.22)</Fat>
+      <Hulk>(0.48,-0.11)</Hulk>
+      <Fat>(0.36,-0.18)</Fat>
     </portraitBodyTypes>
     <portraitCrownTypes>
-      <Average_Normal>(0.42,-0.22)</Average_Normal>
-      <Average_Wide>(0.42,-0.22)</Average_Normal>
-      <Average_Pointy>(0.42,-0.22)</Average_Normal>
+      <Average_Wide>(0.40,-0.21)</Average_Normal>
     </portraitCrownTypes>
   </south>
   <north>
@@ -447,7 +438,7 @@ By default, backstory overrides have priority over hediff-based overrides. You c
 (See Desc.)
 </td><td>
 Sets the draw position offsets for this BodyAddon based on pawn facing direction.<br/><br/>
-Each list does not have to be exhaustive; for a missing body type or crown type, either the first entry in the list will be used as the default or, if the list is empty or omitted, Vector2.zero (0,0).<br/><br/>
+Each individual list is optional, the base <code>offset</code> (which itself defaults to Vector2.zero (0,0)) will be used for undefined values.<br/><br/>
 <code>portraitBodyTypes</code> and <code>portraitCrownTypes</code> are optional and should only be used if the alignment on portraits is off. If omitted, the regular <code>bodyTypes</code> and <code>crownTypes</code> or their defaults will be used instead.
 </td></tr>
 <tr><td>
