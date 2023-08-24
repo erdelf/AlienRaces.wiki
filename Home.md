@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2023-08-24</strong>
+</td><td>
+<ul>
+<li>Added <code>raceGenes</code> documentation to [[General Settings|General-Settings]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2023-05-29</strong>
 </td><td>
 <ul>
