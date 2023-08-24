@@ -768,6 +768,56 @@ BodyAddons are listed in the <code>bodyAddons</code> tag inside of <code>alienPa
 
 The following settings are used for Biotech compatibility and only apply if the Biotech DLC is active.
 
+### Gene Settings
+
+The following settings are listed directly in the <code>generalSettings</code> tag:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <generalSettings>
+      <!-- Gene settings are listed here -->
+    </generalSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
+```
+
+Unless otherwise specified, all of the following settings are optional.
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<raceGenes>
+  <li>
+    <defName>Hair_LightTeal</defName>
+    <femaleCommonality>0</femaleCommonality>
+  </li>
+  <li>
+    <defName>Hair_Pink</defName>
+    <maleCommonality>0</maleCommonality>
+  </li>
+  <li>
+    <defName>WoundHealing_Fast</defName>
+    <chance>100</chance>
+  </li>
+  <li>
+    <defName>ViolenceDisabled</defName>
+    <chance>50</chance>
+  </li>
+</raceGenes>
+```
+</td><td>
+Sets genes that your race should have regardless of their xenotype.<br/><br/>
+These are applied even on Baseliners.
+</td></tr>
+</tbody>
+</table>
+
 ### Children Settings
 
 The following settings are listed directly in the <code>generalSettings</code> tag:
