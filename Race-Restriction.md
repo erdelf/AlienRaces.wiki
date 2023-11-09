@@ -572,7 +572,7 @@ Valid options are: None, Melanin, HairColor, Ears, Nose, Jaw, Hands, Headbone, H
 ```
 </td><td>
 If set to true, then your race can only have genes in your <code>geneList</code>
-or <code>whitePetList</code>.
+or <code>whiteGeneList</code>.
 </td></tr>
 </tbody>
 </table>
