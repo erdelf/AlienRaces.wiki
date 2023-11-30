@@ -79,7 +79,7 @@ If set to false, members of your race will ignore gender tags for this style ite
 </td><td>
 (None)
 </td><td>
-If set, restrictions the desired style variations for your race to the specified style tags. These are associated with <code>StyleItemCategoryDef</code> entries (under <code>Defs/Misc/HairDefs/StyleItemCategoryDefs.xml</code> in Core).
+If set, restricts the desired style variations for your race to the specified style tags. These are associated with <code>StyleItemCategoryDef</code> entries (under <code>Defs/Misc/HairDefs/StyleItemCategoryDefs.xml</code> in Core).
 </td></tr>
 <tr><td>
 
@@ -92,7 +92,7 @@ If set, restrictions the desired style variations for your race to the specified
 </td><td>
 (None)
 </td><td>
-If set, restrictions the desired style variations for your race to the specified style tags.<br /><br />
+If set, restricts the desired style variations for your race to the specified style tags.<br /><br />
 
 If overrides are used, then these are applied in a destructive prefix and the vanilla <code>WantsToUseStyle</code> code is not run.
 </td></tr>
