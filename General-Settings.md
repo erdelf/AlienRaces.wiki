@@ -272,7 +272,7 @@ Determines whether your race sleeps on beds at all. If set to <code>false</code>
 </td><td>
 (None)
 </td><td>
-<strong>RimWorld version 1.2 or earlier only.</strong><br/><br/>Allows you to set a custom starting goodwill for a faction using a member of your race as a <code>basemember</code>. This no longer works in RimWorld version 1.3 or later, as starting goodwill was replaced by the <code>permanentEnemy</code> and <code>naturalEnemy</code> flags; all factions that do not have either flag set will be set to a random starting goodwill.
+Allows you to set a custom starting goodwill for a faction using a member of your race as a <code>basemember</code>. The default behavior for factions without <code>permanentEnemy</code> or <code>naturalEnemy</code> set will be set to a random starting goodwill.
 </td></tr>
 <tr><td>
 
