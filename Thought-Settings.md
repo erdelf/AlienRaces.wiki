@@ -82,8 +82,7 @@ A separate list item (<code>li</code>) should be used for each ThoughtDef you wa
 <cannotReceiveThoughtsAtAll>true</cannotReceiveThoughtsAtAll>
 ```
 </td><td>
-Stops your race from receiving any thoughts at all.<br/><br/>
-If enabled, even <code>canStillReceiveThoughts</code> entries will be ignored.
+Stops your race from receiving any thoughts except for those whitelisted in <code>canStillReceiveThoughts</code>.
 </td></tr>
 </tbody>
 </table>
