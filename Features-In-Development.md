@@ -155,3 +155,5 @@ Overrides can be applied by adding <code>ageStatOverrides</code> to your <code>g
 ```
 
 All overrides are optional; default behavior is to use the default curve specified in the StatPart. Overrides support any StatDef with StatPart_Age, even ones from mods, although you should use MayRequire for such StatDefs unless they are from mods that are hard dependencies for your mod.
+
+Note that the value of <code>useBiologicalYears</code> does *not* need to match the vanilla StatPart's value. You can use whatever is more convenient for you. <code>humanlikeOnly</code> can technically be used in these overrides as well, but it will not do anything as the field is ignored and these overrides will only be triggered for your specific race anyways.
