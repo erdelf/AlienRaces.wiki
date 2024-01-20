@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2024-01-20</strong>
+</td><td>
+<ul>
+<li>Added a new page for [[Features In Development|Features-In-Development]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2023-08-24</strong>
 </td><td>
 <ul>
