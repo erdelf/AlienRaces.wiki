@@ -1,7 +1,7 @@
 Unless otherwise specified, the features documented on this page are available in the Development version of Humanoid Alien Races.
 
-Steam Workshop: [Humanoid Alien Races - Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)
-GitHub: [Dev Branch](https://github.com/erdelf/AlienRaces/tree/Dev)
+* Steam Workshop: [Humanoid Alien Races - Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)
+* GitHub: [Dev Branch](https://github.com/erdelf/AlienRaces/tree/Dev)
 
 You should not run the Dev version and the Live version of HAR at the same time. Note that the Dev version of HAR will not be recognized as being the same as the live version as it is under a different packageId and cause mods that depend on HAR to report it as a missing dependency; this is normal and will not affect its functionality.
 
