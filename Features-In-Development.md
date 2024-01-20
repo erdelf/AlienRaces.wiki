@@ -1,0 +1,157 @@
+Unless otherwise specified, the features documented on this page are available in the Development version of Humanoid Alien Races.
+
+Steam Workshop: [Humanoid Alien Races - Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)
+GitHub: [Dev Branch](https://github.com/erdelf/AlienRaces/tree/Dev)
+
+You should not run the Dev version and the Live version of HAR at the same time. Note that the Dev version of HAR will not be recognized as being the same as the live version as it is under a different packageId and cause mods that depend on HAR to report it as a missing dependency; this is normal and will not affect its functionality.
+
+Feedback and test of features in development is greatly appreciated. Please use the [Humanoid Alien Races Discord server](http://discord.gg/XMCRj46) for providing feedback, comments, or questions about the Dev build!
+
+# BodyAddon customization in styling stations
+
+BodyAddons for alien races can now be customized in Ideology's styling station. This is done through a separate Racial Features tab in the styling station UI.
+
+## XML configuration options
+
+The following new options are available on BodyAddons to support this feature:
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Default</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+
+<tr><td>
+
+```xml
+<userCustomizable>false</userCustomizable>
+```
+</td><td>
+<code>true</code>
+</td><td>
+If set to <code>false</code>, then the specified BodyAddon will not be customizable by players. This should generally only be used for BodyAddons that have no variants or color options and thus cannot be customized anyways.
+</td></tr>
+<tr><td>
+
+```xml
+<allowColorOverride>true</allowColorOverride>
+```
+</td><td>
+<code>true</code>
+</td><td>
+If set to true, then players will be able to color this BodyAddon separately from the normal color channel assigned to this BodyAddon.
+</td></tr>
+</table>
+
+## Color generator options
+
+The styling station will attempt to automatically pull exemplar colors from ColorGenerators with ranges, but you can specify additional color samples using the new IAlienChannelColorGenerator interface:
+
+```cs
+public interface IAlienChannelColorGenerator
+{
+  public List<Color> AvailableColors(Pawn pawn);
+
+  public List<ColorGenerator> AvailableGenerators(Pawn pawn);
+}
+```
+
+An example of an in-framework implementation of this interface can be seen [here](https://github.com/erdelf/AlienRaces/blob/Dev/Source/AlienRace/AlienRace/ColorGenerators.cs#L41-L68)
+
+# Race-specific overrides for StatPart_Age
+
+Alien races can now have race-specific overrides for StatPart_Age. This is used for the following official content StatDefs:
+
+```
+WorkSpeedGlobal
+ShootingAccuracyChildFactor
+MarketValue
+MeleeHitChance
+AimingDelayFactor
+ImmunityGainSpeed
+ArrestSuccessChance
+```
+
+Overrides can be applied by adding <code>ageStatOverrides</code> to your <code>generalSettings</code> as follows:
+
+```xml
+<generalSettings>
+  <ageStatOverrides>
+    <WorkSpeedGlobal>
+      <useBiologicalYears>true</useBiologicalYears>
+      <curve>
+        <points>
+          <li>(4,0.2)</li>
+          <li>(12,0.8)</li>
+          <li>(18,1)</li>
+        </points>
+      </curve>
+    </WorkSpeedGlobal>
+    <!-- This one requires a MayRequire because the stat itself is Biotech-specific -->
+    <ShootingAccuracyChildFactor MayRequire="Ludeon.RimWorld.Biotech">
+      <useBiologicalYears>true</useBiologicalYears>
+      <curve>
+        <points>
+          <li>(4,0.95)</li> 
+          <li>(12,0.98)</li>
+          <li>(13,1)</li>
+        </points>
+      </curve>
+    </ShootingAccuracyChildFactor>
+    <MarketValue>
+      <useBiologicalYears>true</useBiologicalYears>
+      <curve>
+        <points>
+          <li>(3,0.5)</li>
+          <li>(13,0.9)</li>
+          <li>(18,1)</li>
+        </points>
+      </curve>
+    </MarketValue>
+    <MeleeHitChance>
+      <useBiologicalYears>true</useBiologicalYears>
+      <curve>
+        <points>
+          <li>(4,0.05)</li>
+          <li>(12,0.8)</li>
+          <li>(13,1)</li>
+        </points>
+      </curve>
+    </MeleeHitChance>
+    <AimingDelayFactor>
+      <useBiologicalYears>true</useBiologicalYears>
+      <curve>
+        <points>
+          <li>(4,1.8)</li>
+          <li>(12,1.1)</li>
+          <li>(13,1)</li>
+        </points>
+      </curve>
+    </AimingDelayFactor>
+    <!-- This is the only stat that doesn't use biological years by default because it's used for non-humanlike pawns -->
+    <ImmunityGainSpeed>
+      <curve>
+        <points>
+          <li>(0.65,1)</li>
+          <li>(0.8,0.95)</li>
+          <li>(1.0,0.9)</li>
+          <li>(1.2,0.8)</li>
+          <li>(1.5,0.5)</li>
+        </points>
+      </curve>
+    </ImmunityGainSpeed>
+    <ArrestSuccessChance>
+      <useBiologicalYears>true</useBiologicalYears>
+      <curve>
+        <points>
+          <li>(3, 0.05)</li>
+          <li>(13, 0.8)</li>
+          <li>(18, 1)</li>
+        </points>
+      </curve>
+    </ArrestSuccessChance>
+  </ageStatOverrides>
+</generalSettings>
+```
+
+All overrides are optional; default behavior is to use the default curve specified in the StatPart. Overrides support any StatDef with StatPart_Age, even ones from mods, although you should use MayRequire for such StatDefs unless they are from mods that are hard dependencies for your mod.
