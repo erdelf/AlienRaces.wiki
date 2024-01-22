@@ -560,28 +560,20 @@ Changes the relative position of the head relative to the body, adjusting each d
     <layerOffset>0.1</layerOffset>
     <offset>(0.0, 0.1)</offset>
     <bodyTypes>
-      <li>
-        <bodyType>Hulk</bodyType>
-        <offset>(0.0, 0.3)</offset>
-      </li>
+      <Hulk>(0.0, 0.3)</Hulk>
+      <Fat>(0.0, -0.1)</Hulk>
     </bodyTypes>
     <portraitBodyTypes>
-      <li>
-        <bodyType>Hulk</bodyType>
-        <offset>(0.0, 0.3)</offset>
-      </li>
+      <Hulk>(0.0, 0.3)</Hulk>
+      <Fat>(0.0, -0.1)</Hulk>
     </portraitBodyTypes>
     <headTypes>
-      <li>
-        <headType>Male_AverageNormal</headType>
-        <offset>(0.0, 0.0)</offset>
-      </li>
+      <Male_AverageNormal>(0.0, -0.1)</Male_AverageNormal>
+      <Female_AverageNormal>(0.0, 0.2)</Female_AverageNormal>
     </headTypes>
     <portraitHeadTypes>
-      <li>
-        <headType>Male_AverageNormal</headType>
-        <offset>(0.0, 0.0)</offset>
-      </li>
+      <Male_AverageNormal>(0.0, -0.1)</Male_AverageNormal>
+      <Female_AverageNormal>(0.0, 0.2)</Female_AverageNormal>
     </portraitHeadTypes>
   </north>
   <south>
