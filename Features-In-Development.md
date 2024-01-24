@@ -157,3 +157,52 @@ Overrides can be applied by adding <code>ageStatOverrides</code> to your <code>g
 All overrides are optional; default behavior is to use the default curve specified in the StatPart. Overrides support any StatDef with StatPart_Age, even ones from mods, although you should use MayRequire for such StatDefs unless they are from mods that are hard dependencies for your mod.
 
 Note that the value of <code>useBiologicalYears</code> does *not* need to match the vanilla StatPart's value. You can use whatever is more convenient for you. <code>humanlikeOnly</code> can technically be used in these overrides as well, but it will not do anything as the field is ignored and these overrides will only be triggered for your specific race anyways.
+
+# Racial Abilities
+
+A new option has been added to <code>generalSettings</code> for adding vanilla-compatible <code>AbilityDef</code> entries to members of your race. There are a number of selection options available as well:
+
+```xml
+<alienRace>
+  <generalSettings>
+    <abilities>
+
+      <!-- always added -->
+      <li>FireSpew</li>
+
+      <!-- 50% chance of being added to any given pawn -->
+      <li>
+        <defName>FoamSpray</defName>
+        <chance>50</chance>
+      </li>
+
+      <!-- randomly select 2 distinct options -->
+      <li>
+        <options>
+          <li>AcidSpray</li>
+          <li>FireBurst</li>
+          <li>AnimalWarcall</li>
+        </options>
+        <count>2</count>
+      </li>
+
+      <!-- always added for male pawns -->
+      <li>
+        <defName>MyRace_CustomMaleAbility</defName>
+        <commonalityFemale>0</commonalityFemale>
+      </li>
+
+      <!-- 75% chance of adding both for female pawns -->
+      <li>
+        <options>
+          <li>MyRace_CustomFemaleAbilityA</li>
+          <li>MyRace_CustomFemaleAbilityB</li>
+        </options>
+        <commonalityFemale>75</commonalityFemale>
+        <commonalityMale>0</commonalityMale>
+      </li>
+
+    </abilities>
+  </generalSettings>
+</alienRace>
+```
