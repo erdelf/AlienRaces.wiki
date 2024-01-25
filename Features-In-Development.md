@@ -229,3 +229,36 @@ A new option has been added to <code>generalSettings</code> for adding vanilla-c
   </generalSettings>
 </alienRace>
 ```
+
+Similar to extension graphics, entries for abilities can also be nested:
+
+```xml
+<alienRace>
+  <generalSettings>
+    <abilities>
+
+      <li>
+        <!-- always added -->
+        <defName>FoamSpray</defName>
+        <chance>100</chance>
+        <options>
+          <li>
+            <!-- 50% chance that two of the following are added -->
+            <chance>50</chance>
+            <options>
+              <li>AcidSpray</li>
+              <li>FireBurst</li>
+              <li>AnimalWarcall</li>
+            </options>
+            <count>2</count>
+          </li>
+          <!-- always added -->
+          <li>FireSpew</li>
+        </options>
+        <count>2</count>
+      </li>
+
+    </abilities>
+  </generalSettings>
+</alienRace>
+```
