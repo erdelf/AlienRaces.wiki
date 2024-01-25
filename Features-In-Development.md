@@ -158,6 +158,29 @@ All overrides are optional; default behavior is to use the default curve specifi
 
 Note that the value of <code>useBiologicalYears</code> does *not* need to match the vanilla StatPart's value. You can use whatever is more convenient for you. <code>humanlikeOnly</code> can technically be used in these overrides as well, but it will not do anything as the field is ignored and these overrides will only be triggered for your specific race anyways.
 
+# Custom Growth Factors
+
+You can now change the rate at which children of your race accumulate growth points by defining a custom curve where the left side value is the age in years and the right side value is the rate factor. The following example approximates the vanilla Human values:
+
+```xml
+<alienRace>
+  <generalSettings>
+    <growthFactorByAge>
+      <points>
+        <li>(0,1)</li>
+        <li>(6,1)</li>
+        <li>(7,0.75)</li>
+        <li>(13,0.75)</li>
+      </points>
+    </growthFactorByAge>
+  </generalSettings>
+</alienRace>
+```
+
+# Favorite Color Channel
+
+There is now a <code>favorite</code> color channel that can be used anywhere color channels are usable. The <code>first</code> color is the pawn's current favorite color, the <code>second</code> color will be the pawn's original favorite color if another mod has allowed it to be changed somehow.
+
 # Racial Abilities
 
 A new option has been added to <code>generalSettings</code> for adding vanilla-compatible <code>AbilityDef</code> entries to members of your race. There are a number of selection options available as well:
