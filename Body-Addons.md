@@ -112,6 +112,30 @@ If set, shows this BodyAddon only on members of your race with the specified <co
 <tr><td>
 
 ```xml
+<userCustomizable>false</userCustomizable>
+```
+</td><td>
+<code>true</code>
+</td><td>
+<strong>RimWorld v1.4 and later</strong><br/><br/>
+
+If set to <code>false</code>, then the specified BodyAddon will not be customizable by players at the Ideology styling station. This should generally only be used for BodyAddons that have no variants or color options and thus cannot be customized anyways.
+</td></tr>
+<tr><td>
+
+```xml
+<allowColorOverride>true</allowColorOverride>
+```
+</td><td>
+<code>false</code>
+</td><td>
+<strong>RimWorld v1.4 and later</strong><br/><br/>
+
+If set to true, then players will be able to color this BodyAddon separately from the normal color channel assigned to this BodyAddon via the Ideology styling station. By default, players must change the color by changing the assigned color channel (which may be the skin, hair, or tattoo color if appropriate).
+</td></tr>
+<tr><td>
+
+```xml
 <inFrontOfBody>true</inFrontOfBody>
 ```
 </td><td>
