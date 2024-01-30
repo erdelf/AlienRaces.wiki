@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2024-01-29</strong>
+</td><td>
+<ul>
+<li>A new version of Humanoid Alien Races has been released with Ideology styling station support, new children and age-based customization, and support for vanilla abilities. Please check out the [[full change list here|New-Features:-2024‐01‐29]].</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2024-01-20</strong>
 </td><td>
 <ul>
