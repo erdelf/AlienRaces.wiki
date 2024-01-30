@@ -21,7 +21,8 @@
     - [[Biotech|Biotech Compatibility]]
 14. [[Misc|Misc]]
 15. [[New Modder Tips & Resources|New-Modder-Tips-and-Resources]]
-16. Update History
+16. [[Mod Features|Mod-Features]]
+17. Update History
     - [[2024-01-29|New-Features:-2024‐01‐29]]
     - [[RimWorld 1.4 Migration Guide|RimWorld-1.4-Migration]]
-17. [[In Development|Features-In-Development]]
+18. [[In Development|Features-In-Development]]
