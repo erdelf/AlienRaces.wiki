@@ -287,6 +287,92 @@ Sets the <code>ThingCategoryDef</code> that corpses of your race should be store
 </tbody>
 </table>
 
+### Abilities
+
+You can add vanilla-compatible <code>AbilityDef</code> entries to your race by using the following syntax:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <generalSettings>
+      <abilities>
+    
+        <!-- always added -->
+        <li>FireSpew</li>
+    
+        <!-- 50% chance of being added to any given pawn -->
+        <li>
+          <defName>FoamSpray</defName>
+          <chance>50</chance>
+        </li>
+    
+        <!-- randomly select 2 distinct options -->
+        <li>
+          <options>
+            <li>AcidSpray</li>
+            <li>FireBurst</li>
+            <li>AnimalWarcall</li>
+          </options>
+          <count>2</count>
+        </li>
+    
+        <!-- always added for male pawns -->
+        <li>
+          <defName>MyRace_CustomMaleAbility</defName>
+          <commonalityFemale>0</commonalityFemale>
+        </li>
+    
+        <!-- 75% chance of adding both for female pawns -->
+        <li>
+          <options>
+            <li>MyRace_CustomFemaleAbilityA</li>
+            <li>MyRace_CustomFemaleAbilityB</li>
+          </options>
+          <commonalityFemale>75</commonalityFemale>
+          <commonalityMale>0</commonalityMale>
+        </li>
+    
+      </abilities>
+    </generalSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
+```
+
+Similar to Extension Graphics, entries can also be nested for complex logic:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <generalSettings>
+      <abilities>
+  
+        <li>
+          <!-- always added -->
+          <defName>FoamSpray</defName>
+          <chance>100</chance>
+          <options>
+            <li>
+              <!-- 50% chance that two of the following are added -->
+              <chance>50</chance>
+              <options>
+                <li>AcidSpray</li>
+                <li>FireBurst</li>
+                <li>AnimalWarcall</li>
+              </options>
+              <count>2</count>
+            </li>
+            <!-- always added -->
+            <li>FireSpew</li>
+          </options>
+          <count>2</count>
+        </li>
+  
+      </abilities>
+    </generalSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
+```
+
 ## Alien Part Generator
 These settings let you customize various graphical aspects of your race.
 
