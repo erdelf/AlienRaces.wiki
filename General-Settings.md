@@ -376,10 +376,32 @@ Hair color (vanilla palette)
 </td><td>
 Tattoo color (vanilla palette)
 </td></tr>
+<tr><td>
+<code>favorite</code>
+</td><td>
+<strong>RimWorld v1.4 and later:</strong><br/>
+Favorite color (vanilla palette)<br/>
+The second channel contains the original color if the favorite color is changed by mods.
+</td></tr>
 </tbody>
 </table>
 
 Adding a list entry using one of the above names will override it. Note that if you inherited your race from <code>HumanRace</code>, it will inherit a list entry for <code>skin</code> already; if you want to specify your own, then you should add <code>Inherit="False"</code> to the <code>colorChannels</code> tag.
+
+### Custom ColorGenerators
+
+If using any of the default ColorGenerators, the framework will use either all specific <code>options</code> or a limited number of range samples between <minValue> and <maxValue> to populate Ideology's styling station as color options. If you want to add additional options, you can create a custom ColorGenerator in C# using the following interface:
+
+```cs
+public interface IAlienChannelColorGenerator
+{
+  public List<Color> AvailableColors(Pawn pawn);
+
+  public List<ColorGenerator> AvailableGenerators(Pawn pawn);
+}
+```
+
+You can see an example of the interface in use [here](https://github.com/erdelf/AlienRaces/blob/Dev/Source/AlienRace/AlienRace/ColorGenerators.cs#L41-L68).
 
 ### Additional Settings
 
@@ -807,6 +829,21 @@ Unless otherwise specified, all of the following settings are optional.
 Sets genes that your race should have regardless of their xenotype.<br/><br/>
 These are applied even on Baseliners.
 </td></tr>
+<tr><td>
+
+```xml
+<growthFactorByAge>
+  <points>
+    <li>(0,1)</li>
+    <li>(6,1)</li>
+    <li>(7,0.75)</li>
+    <li>(13,0.75)</li>
+  </points>
+</growthFactorByAge>
+```
+</td><td>
+Sets the rate at which your race's children accumulates growth points by age. The curve shown approximates the human defaults.
+</td></tr>
 </tbody>
 </table>
 
@@ -933,6 +970,151 @@ Overrides the backstory filter used when a member of your race is produced from 
 </tbody>
 </table>
 
+### StatPart_Age Overrides
+
+You can override age curves used in StatPart_Age nodes used in StatDefs via the <code>ageStatoverrides</code> node, which goes directly inside <code>generalSettings</code> as follows:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <generalSettings>
+    <ageStatOverrides>
+
+      <!-- Individual StatDef overrides here -->
+
+    </ageStatOverrides>
+  </generalSettings>
+</AlienRace.ThingDef_AlienRace>
+```
+
+Any StatDef with a StatPart_Age component can be overridden in this way, including those from mods. The following are all vanilla StatDefs with such a node, with the human default curves shown:
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<WorkSpeedGlobal>
+  <useBiologicalYears>true</useBiologicalYears>
+  <curve>
+    <points>
+      <li>(4,0.2)</li>
+      <li>(12,0.8)</li>
+      <li>(18,1)</li>
+    </points>
+  </curve>
+</WorkSpeedGlobal>
+```
+</td><td>
+Children usually perform work much slower than adults.
+</td></tr>
+<tr><td>
+
+```xml
+<ShootingAccuracyChildFactor MayRequire="Ludeon.RimWorld.Biotech">
+  <useBiologicalYears>true</useBiologicalYears>
+  <curve>
+    <points>
+      <li>(4,0.95)</li>
+      <li>(12,0.98)</li>
+      <li>(13,1)</li>
+    </points>
+  </curve>
+</ShootingAccuracyChildFactor>
+```
+</td><td>
+Children have slightly reduced shooting accuracy. Note that this StatDef is unique to Biotech, thus it should have a <code>MayRequire</code> attribute or it will generate errors without Biotech loaded.
+</td></tr>
+<tr><td>
+
+```xml
+<MarketValue>
+  <useBiologicalYears>true</useBiologicalYears>
+  <curve>
+    <points>
+      <li>(3,0.5)</li>
+      <li>(13,0.9)</li>
+      <li>(18,1)</li>
+    </points>
+  </curve>
+</MarketValue>
+```
+</td><td>
+Children are usually worth less in terms of colony wealth and to slavers.
+</td></tr>
+<tr><td>
+
+```xml
+<MeleeHitChance>
+  <useBiologicalYears>true</useBiologicalYears>
+  <curve>
+    <points>
+      <li>(4,0.05)</li>
+      <li>(12,0.8)</li>
+      <li>(13,1)</li>
+    </points>
+  </curve>
+</MeleeHitChance>
+```
+</td><td>
+Children have a significant penalty to melee accuracy.
+</td></tr>
+<tr><td>
+
+```xml
+<AimingDelayFactor>
+  <useBiologicalYears>true</useBiologicalYears>
+  <curve>
+    <points>
+      <li>(4,1.8)</li>
+      <li>(12,1.1)</li>
+      <li>(13,1)</li>
+    </points>
+  </curve>
+</AimingDelayFactor>
+```
+</td><td>
+Children fire ranged weapons significantly slower than adults.
+</td></tr>
+<tr><td>
+
+```xml
+<ImmunityGainSpeed>
+  <curve>
+    <points>
+      <li>(0.65,1)</li>
+      <li>(0.8,0.95)</li>
+      <li>(1.0,0.9)</li>
+      <li>(1.2,0.8)</li>
+      <li>(1.5,0.5)</li>
+    </points>
+  </curve>
+</ImmunityGainSpeed>
+```
+</td><td>
+Elderly pawns have significantly reduced immunity gain speed, making them more vulnerable to diseases. Note that this is the only vanilla StatDef that does not use biologicalYears as it's used by animals in addition to humanlikes; the left side value is a factor of the race's life expectancy.
+</td></tr>
+<tr><td>
+
+```xml
+<ArrestSuccessChance>
+  <useBiologicalYears>true</useBiologicalYears>
+  <curve>
+    <points>
+      <li>(3, 0.05)</li>
+      <li>(13, 0.8)</li>
+      <li>(18, 1)</li>
+    </points>
+  </curve>
+</ArrestSuccessChance>
+```
+</td><td>
+Children have a significantly lower chance of arresting individuals.
+</td></tr>
+</tbody>
+</table>
 
 ### Reproduction Settings
 
