@@ -1,4 +1,4 @@
-While Humanoid Alien Races is primarily a framework for the creation of new races with humanlike intelligence, it does add a small number of actual features to facilitate the use of multiple such races in RimWorld:
+While Humanoid Alien Races is primarily a framework for the creation of new races with humanlike intelligence, it does add a handful of features and content to facilitate the use of multiple such races in RimWorld:
 
 # Starting Colonist Selection
 
