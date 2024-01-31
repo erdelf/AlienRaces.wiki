@@ -18,31 +18,49 @@ The following features are only active with the [Ideology DLC](https://rimworldw
 
 ## Additional Memes
 
-![xenophilia](https://i.imgur.com/nPEnCTr.png)
+<table>
+<tr>
+<td>
+<img src="https://i.imgur.com/nPEnCTr.png" alt="" />
 
 **Xenophilia** - Relations with aliens are to be encouraged and embraced, to be fearful or hostile towards them only proves one's simplemindedness.
-
-![xenophobia](https://i.imgur.com/zokQ0N9.png)
+</td>
+<td>
+<img src="https://i.imgur.com/zokQ0N9.png" alt="" />
 
 **Xenophobia** - Suffer not the alien to live, their mere existence is a threat to ours. Species of such are better as our servants or our sustenance.
+</td>
+</tr>
+</table>
 
 ## Additional Precepts
 
-![alien races](https://i.imgur.com/zPqqkqO.png)
+<table>
+<tr>
+<td>
+<img src="https://i.imgur.com/zPqqkqO.png" alt="" />
 
 **Alien Races** - (exalted, respected, abhorrent, horrible)
-
-![alien slavery](https://i.imgur.com/6sqGXKC.png)
+</td>
+<td>
+<img src="https://i.imgur.com/6sqGXKC.png" alt="" />
 
 **Alien Slavery** - (honorable, abhorrent, horrible)
-
-![alien dating](https://i.imgur.com/VqWYalj.png)
+</td>
+</tr>
+<tr>
+<td>
+<img src="https://i.imgur.com/VqWYalj.png" alt="" />
 
 **Alien Dating** - (preferred, honorable, horrible, prohibited)
-
-![eating aliens](https://i.imgur.com/kBm5NML.png)
+</td>
+<td>
+<img src="https://i.imgur.com/kBm5NML.png" alt="" />
 
 **Eating Aliens** - (required, preferred, abhorrent)
+</td>
+</tr>
+</table>
 
 ## Styling Station
 
