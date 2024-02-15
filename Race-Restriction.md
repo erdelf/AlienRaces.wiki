@@ -462,8 +462,8 @@ Sets xenotypes that only members of your race can have.
 
 ```xml
 <whiteXenotypeList>
-  <li>Hemogenic</li>
-  <li>FacialRidges</li>
+  <li>SharedXenotype</li>
+  <li>AnotherSharedXenotype</li>
 </whiteXenotypeList>
 ```
 </td><td>
