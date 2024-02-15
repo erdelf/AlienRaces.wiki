@@ -523,6 +523,37 @@ Note that if you are using HD Pawn Rendering, Vanilla Expanded Framework, or sim
 <tr><td>
 
 ```xml
+<headTypes>
+  <li>Male_AverageNormal</li>
+  <li>Male_AverageWide</li>
+  <li>Male_AveragePointy</li>
+  <li>Male_NarrowNormal</li>
+  <li>Male_NarrowPointy</li>
+  <li>Male_NarrowWide</li>
+  <li>Female_AverageNormal</li>
+  <li>Female_AverageWide</li>
+  <li>Female_AveragePointy</li>
+  <li>Female_NarrowNormal</li>
+  <li>Female_NarrowPointy</li>
+  <li>Female_NarrowWide</li>
+</headTypes>
+```
+</td><td>
+(See Desc.)
+</td><td>
+<strong>RimWorld v1.4 and later</strong><br/><br/>
+<code>headTypes</code> determines the HeadTypeDefs that are allowed for your race.<br/><br/>
+If you inherit your race from <code>BasePawn</code>, then you must provide this list or your race will spawn without heads. If you inherit from <code>HumanRace</code>, your race will inherit the default values shown; if you do not want all of these values, then you can set the <code>Inherit</code> attribute to <code>false</code>:
+
+```xml
+<headTypes Inherit="False">
+  <li>MyCustomHeadTypeDef</li>
+</headTypes>
+```
+</td></tr>
+<tr><td>
+
+```xml
 <aliencrowntypes>
   <li>Average_Normal</li>
   <li>Average_Wide</li>
