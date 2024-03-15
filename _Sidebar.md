@@ -23,6 +23,7 @@
 15. [[New Modder Tips & Resources|New-Modder-Tips-and-Resources]]
 16. [[Mod Features|Mod-Features]]
 17. Update History
+    - [[RimWorld 1.5 Migration Guide|RimWorld-1.5-Migration]]
     - [[2024-01-29|New-Features:-2024‐01‐29]]
     - [[RimWorld 1.4 Migration Guide|RimWorld-1.4-Migration]]
 18. [[In Development|Features-In-Development]]
