@@ -88,7 +88,7 @@ Custom lifestages can define custom ```silhouetteGraphicData``` for when the van
 ## ```RaceProperties```
 * ```deathActionWorkerClass``` has been replaced by ```deathAction```, which is a ```DeathActionProperties``` object with more configuration and some caching capability.
 * ```doesntMove``` - If set, makes it so that a pawn is not considered Downed if its Moving capacity falls below 15%.
-* ```renderTree``` - Sets the PawnRenderTreeDef for this race. _Most HAR races should not have to change this unless they are not using BodyAddons and are instead doing entirely custom rendering._
+* ```renderTree``` - Sets the PawnRenderTreeDef for this race. _If you are inheriting from the Human ThingDef, then most HAR races should not have to change this unless they are not using BodyAddons and are instead doing entirely custom rendering. If you inherit from BasePawn, then you should set your renderTree to "Humanlike"._
 * ```startingAnimation``` - New AnimationDef object. Unused in any Core race, probably something used by Anomaly.
 * ```linkedCorpseKind``` - Allows a race to use the corpse from another race. Also unused in Core and probably an Anomaly feature.
 * ```canOpenFactionlessDoors``` - Defaults to ```true``` and is not currently overridden by any Core race.
