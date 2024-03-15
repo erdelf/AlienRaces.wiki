@@ -114,14 +114,31 @@ Custom lifestages can define custom ```silhouetteGraphicData``` for when the van
 
 The following are changes to the Humanoid Alien Races Framework for RimWorld 1.5:
 
-* The ```Human``` ThingDef now has a Name attribute set by vanilla. If you previously used ```HumanRace``` as the ParentName for your race, then you should change it to ```Human``` instead.
-* The following HAR Def entries have been prefixed for compatibility safety:
-* * AlienRaceSettings_Humans (RaceSettings) -> HAR_AlienRaceSettings_Humans
-* * alienCorpseCategory (ThingCategoryDef) -> HAR_AlienCorpseCategory
-* * XenophobeVsXenophile (ThoughtDef) -> HAR_XenophobeVsXenophile
-* * XenophobiaVsAlien (ThoughtDef) -> HAR_XenophobiaVsAlien
-* * AlienVsXenophobia (ThoughtDef) -> HAR_AlienVsXenophobia
-* * Xenophobia (TraitDef) -> HAR_Xenophobia
+## Human ThingDef
+
+The ```Human``` ThingDef now has a Name attribute set by vanilla. If you previously used ```HumanRace``` as the ParentName for your race, then you should change it to ```Human``` instead.
+
+If you inherit directly from ```BasePawn```, then you need to add the Humanlike render tree to your race:
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <race>
+    <renderTree>Humanlike</renderTree>
+  </race>
+</AlienRace.ThingDef_AlienRace>
+```
+
+## Framework Defs
+
+The following HAR Def entries have been prefixed for compatibility safety:
+* AlienRaceSettings_Humans (RaceSettings) -> HAR_AlienRaceSettings_Humans
+* alienCorpseCategory (ThingCategoryDef) -> HAR_AlienCorpseCategory
+* XenophobeVsXenophile (ThoughtDef) -> HAR_XenophobeVsXenophile
+* XenophobiaVsAlien (ThoughtDef) -> HAR_XenophobiaVsAlien
+* AlienVsXenophobia (ThoughtDef) -> HAR_AlienVsXenophobia
+* Xenophobia (TraitDef) -> HAR_Xenophobia
+
+## Removed Fields
 
 The following fields which were previously marked as Obsolete have been fully removed:
 * ThingDef_AlienRace/alienRace/alienPartGenerator/getsGreyAt - Please use oldHairAgeRange, oldHairAgeCurve, or oldHairColorGen instead.
