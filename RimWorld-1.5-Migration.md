@@ -21,9 +21,9 @@ Skill notation in vanilla BackstoryDef has been improved with a custom parser:
   <Shooting>-1</Shooting>
 </skillGains>
 ```
-The following regular expression can be used to help convert from the old <key><value> notation:
+The following regular expression can be used to convert from the old <key><value> notation:
 ```
-\s*<key>(.*)</key>\s*<value>(.*)</value>\s*
+<li>\s*<key>(.*)</key>\s*<value>(.*)</value>\s*</li>
 
 <$1>$2</$1>
 ```
