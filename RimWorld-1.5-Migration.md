@@ -10,7 +10,7 @@ You can get the current development version of Humanoid Alien Races by downloadi
 The ```baseDesc``` field is now ```description``` to be consistent with other vanilla Def types.
 
 Skill notation in vanilla BackstoryDef has been improved with a custom parser:
-```
+```xml
 <skillGains>
   <Construction>4</Construction>
   <Crafting>2</Crafting>
@@ -31,7 +31,7 @@ The following regular expression can be used to help convert from the old <key><
 (HAR) forcedTraitsChance and disallowedTraitsChance have been upgraded with a recursive options notation that allows for specific random outcomes.
 
 In this example, generated pawns have a 50% chance to generate with either Hard Worker or Industrious and cannot have Slowpoke:
-```
+```xml
 <forcedTraitsChance>
   <li>
     <options>
@@ -54,7 +54,7 @@ In this example, generated pawns have a 50% chance to generate with either Hard 
 ```
 
 In this example, male pawns would be given the Tough trait while female pawns would be given Pretty:
-```
+```xml
 <forcedTraitsChance>
   <li>
     <defName>Tough</defName>
@@ -131,7 +131,7 @@ The following fields which were previously marked as Obsolete have been fully re
 ## BodyAddons
 
 Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All examples below are optional, use only the ones you wish to change.
-```
+```xml
 <conditions>
   <RotStage>Fresh,Rotting,Dessicated</RotStage>
   <BodyPart>
@@ -176,7 +176,7 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
 ```
 
 Extension Graphics also has new syntax, though it should be able to read previous syntax for the time being. Please update at your earliest convenience as backwards compatibility will be dropped in a future update:
-```
+```xml
 <extendedGraphics>
   <Hediff For="BionicTail">Path/To/Texture</Hediff>
   <Backstory For="AlienMutant">Path/To/Texture</Backstory>
@@ -202,7 +202,7 @@ Extension Graphics also has new syntax, though it should be able to read previou
 
 Here is an example of a working addon utilizing the new syntax for both ```conditions``` and ```extensionGraphics```, in this case a Universal BodyAddon from Eccentric Tech - Cosmetic Modifications:
 
-```
+```xml
 <!-- left ears -->
 <li>
   <name>cosmetic left ear (hair-colored)</name>
