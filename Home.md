@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2024-03-14</strong>
+</td><td>
+<ul>
+<li>A new development version of Humanoid Alien Races has been released with preliminary support for the unstable branch for RimWorld 1.5. Please check out the [[RimWorld 1.5 Migration Guide|RimWorld-1.5-Migration]] for more details.</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2024-01-29</strong>
 </td><td>
 <ul>
