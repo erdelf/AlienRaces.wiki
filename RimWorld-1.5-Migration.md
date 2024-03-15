@@ -157,6 +157,7 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
   </Posture>
   <Damage>1.0</Damage>
   <Age>HumanlikeAdult</Age>
+  <!-- Hediffs will be checked on the last resolved BodyPart -->
   <Hediff>BionicSpine</Hediff>
   <Hediff>
     <hediff>Burn</hediff>
