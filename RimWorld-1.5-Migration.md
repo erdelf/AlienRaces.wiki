@@ -141,8 +141,8 @@ The following HAR Def entries have been prefixed for compatibility safety:
 ## Removed Fields
 
 The following fields which were previously marked as Obsolete have been fully removed:
-* ThingDef_AlienRace/alienRace/alienPartGenerator/getsGreyAt - Please use oldHairAgeRange, oldHairAgeCurve, or oldHairColorGen instead.
-* ThingDef_AlienRace/alienRace/alienPartGenerator/headOffsetSpecific - Renamed to headOffsetDirectional, which was marked Obsolete prior to 1.4.
+* ThingDef_AlienRace/alienRace/alienPartGenerator/getsGreyAt - use oldHairAgeRange, oldHairAgeCurve, or oldHairColorGen instead.
+* ThingDef_AlienRace/alienRace/alienPartGenerator/headOffsetDirectional - marked obsolete prior to 1.4, use headOffsetSpecific instead.
 * ThingDef_AlienRace/alienRace/alienPartGenerator/headFemaleOffsetSpecific - Renamed to headFemaleOffsetDirectional, which was marked Obsolete prior to 1.4.
 
 ## BodyAddons
