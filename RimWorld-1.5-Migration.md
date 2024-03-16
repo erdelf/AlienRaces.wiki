@@ -28,44 +28,7 @@ The following regular expression can be used to convert from the old <key><value
 <$1>$2</$1>
 ```
 
-(HAR) forcedTraitsChance and disallowedTraitsChance have been upgraded with a recursive options notation that allows for specific random outcomes.
-
-In this example, generated pawns have a 50% chance to generate with either Hard Worker or Industrious and cannot have Slowpoke:
-```xml
-<forcedTraitsChance>
-  <li>
-    <options>
-      <li>
-        <defName Degree="1">Industriousness</defName>
-      </li>
-      <li>
-        <defName Degree="2">Industriousness</defName>
-      </li>
-    </options>
-    <count>1</count>
-    <chance>50</chance>
-  </li>
-</forcedTraitsChance>
-<disallowedTraitsChance>
-  <li>
-    <defName Degree="-1">SpeedOffset</defName>
-  </li>
-</disallowedTraitsChance>
-```
-
-In this example, male pawns would be given the Tough trait while female pawns would be given Pretty:
-```xml
-<forcedTraitsChance>
-  <li>
-    <defName>Tough</defName>
-    <commonalityFemale>0</commonalityFemale>
-  </li>
-  <li>
-    <defName Degree="1">Beauty</defName>
-    <commonalityMale>0</commonalityMale>
-  </li>
-</forcedTraitsChance>
-```
+HAR-specific forcedTraitsChance and disallowedTraitsChance entries have new, updated syntax. Please see the HAR-specific section further down.
 
 ## ```BodyDef```
 The Human ```BodyDef``` has been altered:
@@ -144,6 +107,47 @@ The following fields which were previously marked as Obsolete have been fully re
 * ThingDef_AlienRace/alienRace/alienPartGenerator/getsGreyAt - use oldHairAgeRange, oldHairAgeCurve, or oldHairColorGen instead.
 * ThingDef_AlienRace/alienRace/alienPartGenerator/headOffsetDirectional - marked obsolete prior to 1.4, use headOffsetSpecific instead.
 * ThingDef_AlienRace/alienRace/alienPartGenerator/headFemaleOffsetSpecific - Renamed to headFemaleOffsetDirectional, which was marked Obsolete prior to 1.4.
+
+## Traits
+
+```forcedTraitsChance``` and ```disallowedTraitsChance``` have been upgraded with a recursive options notation that allows for specific random outcomes. This applies to ```forcedRaceTraitEntries``` and ```disallowedRaceTraitEntries``` on the race definition as well.
+
+In this example, generated pawns have a 50% chance to generate with either Hard Worker or Industrious and cannot have Slowpoke:
+```xml
+<forcedTraitsChance>
+  <li>
+    <options>
+      <li>
+        <defName Degree="1">Industriousness</defName>
+      </li>
+      <li>
+        <defName Degree="2">Industriousness</defName>
+      </li>
+    </options>
+    <count>1</count>
+    <chance>50</chance>
+  </li>
+</forcedTraitsChance>
+<disallowedTraitsChance>
+  <li>
+    <defName Degree="-1">SpeedOffset</defName>
+  </li>
+</disallowedTraitsChance>
+```
+
+In this example, male pawns would be given the Tough trait while female pawns would be given Pretty:
+```xml
+<forcedTraitsChance>
+  <li>
+    <defName>Tough</defName>
+    <commonalityFemale>0</commonalityFemale>
+  </li>
+  <li>
+    <defName Degree="1">Beauty</defName>
+    <commonalityMale>0</commonalityMale>
+  </li>
+</forcedTraitsChance>
+```
 
 ## BodyAddons
 
