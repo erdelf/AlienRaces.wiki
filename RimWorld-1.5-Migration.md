@@ -62,13 +62,14 @@ Custom lifestages can define custom ```silhouetteGraphicData``` for when the van
 * ```canBecomeShambler``` - Presumably something to do with Anomaly.
 * ```disableIgniteVerb``` - Disallows this race from setting buildings on fire when hostile.
 * ```detritusLeavings``` - List of possible things to spawn when a member of this race dies
-* ```overrideShouldHaveAbilityTracker``` - If set to ```true```, creates a `Pawn_AbilityTracker` for his race even if it isn't Humanlike or a mechanoid. Does not affect HAR races.
+* ```overrideShouldHaveAbilityTracker``` - If set to ```true```, creates a `Pawn_AbilityTracker` for this race even if it isn't Humanlike or a mechanoid. Does not affect HAR races.
 * ```ShouldHaveAbilityTracker``` property - Reads the above field in addition to Humanlike and IsMechanoid.
 * ```hasMeat``` - Default ```true```. If set to ```false```, no meat def is generated for this race.
 * ```hasCorpse``` - Default ```true```. If set to ```false```, then no corpse is generated for this race.
 * ```corpseHiddenWhileUndiscovered``` - If set to ```true```, then this race's corpse is added to ```HiddenItemsManager``` and won't show up in storage filters until the player sees one for the first time.
 * ```soundMoving``` - New field of type ```SoundDef```, can be used to specify a Sustainer sound that plays and is maintained while the pawn is actively moving.
 * ```Animal``` property now checks !IsAnomalyEntity (in addition to checking !ToolUser && IsFlesh).
+* ```bloodDef``` will no longer default to `Filth_Blood` if left blank. Pawns with no bloodDef will not show bleeding on the health tab, cannot bleed to death, and generate no filth when injured. Those inheriting from `BasePawn' will need to add this field for their race to bleed normally.
 
 ## Miscellaneous
 * Corpse ThingDefs now have RaceProperties copied over from their source race. This can cause false positives if you previously only used ```def.race != null``` to check if a ThingDef was a race; you should also check ```!def.IsCorpse``` now.
