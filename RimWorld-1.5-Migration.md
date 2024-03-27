@@ -27,6 +27,9 @@ The following regular expression can be used to convert from the old <key><value
 
 <$1>$2</$1>
 ```
+You can use them to search and replace in entire files rather than changing them manually. A screenshot showing how to do a regex search and replace in Notepad++ is shown here:
+
+![Regular expression search and replace in Notepad++](https://i.imgur.com/supZDeG.png)
 
 HAR-specific forcedTraitsChance and disallowedTraitsChance entries have new, updated syntax. Please see the HAR-specific section further down.
 
