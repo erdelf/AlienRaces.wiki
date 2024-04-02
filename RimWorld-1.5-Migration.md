@@ -178,7 +178,7 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
   </Apparel>
   <Posture>
     <drawnOnGround>true</drawOnGround>
-    <drawnInBed>true</drawInBed>
+    <drawnInBed>true</drawnInBed>
   </Posture>
   <Damage>1.0</Damage>
   <Age>HumanlikeAdult</Age>
