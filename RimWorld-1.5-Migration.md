@@ -177,6 +177,7 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
     </hiddenUnderApparelTag>
   </Apparel>
   <Posture>
+    <drawnStanding>true</drawnStanding>
     <drawnOnGround>true</drawOnGround>
     <drawnInBed>true</drawnInBed>
   </Posture>
