@@ -73,6 +73,7 @@ Custom lifestages can define custom ```silhouetteGraphicData``` for when the van
 * ```soundMoving``` - New field of type ```SoundDef```, can be used to specify a Sustainer sound that plays and is maintained while the pawn is actively moving.
 * ```Animal``` property now checks !IsAnomalyEntity (in addition to checking !ToolUser && IsFlesh).
 * ```bloodDef``` will no longer default to `Filth_Blood` if left blank. Pawns with no bloodDef will not show bleeding on the health tab, cannot bleed to death, and generate no filth when injured. Those inheriting from `BasePawn' will need to add this field for their race to bleed normally.
+* ```bloodSmearDef``` - Default ```null```. Defines the filth Def used for blood smears when a pawn is crawling while bleeding.
 
 ## Miscellaneous
 * Corpse ThingDefs now have RaceProperties copied over from their source race. This can cause false positives if you previously only used ```def.race != null``` to check if a ThingDef was a race; you should also check ```!def.IsCorpse``` now.
