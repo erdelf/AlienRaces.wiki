@@ -203,6 +203,20 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
 </conditions>
 ```
 
+The new conditions system also has logic nodes for defining "and" and "or" relationships:
+
+```xml
+<conditions>
+  <BodyPart>
+    <bodyPartLabel>tail</bodyPartLabel>
+  </BodyPart>
+  <Or>
+    <ApparelDef>Apparel_PowerArmor</ApparelDef>
+    <Moving>true</Moving>
+  </Or>
+</conditions>
+```
+
 Extension Graphics also has new syntax, though it should be able to read previous syntax for the time being. Please update at your earliest convenience as backwards compatibility will be dropped in a future update:
 ```xml
 <extendedGraphics>
