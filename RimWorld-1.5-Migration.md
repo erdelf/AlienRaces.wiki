@@ -199,9 +199,9 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
 
   <!-- Draw only for the specified postures -->
   <Posture>
-    <drawnStanding>true</drawnStanding>
-    <drawnLaying>true</drawnLaying>
-    <drawnInBed>true</drawnInBed>
+    <drawnStanding>false</drawnStanding>
+    <drawnLaying>false</drawnLaying>
+    <drawnInBed>false</drawnInBed>
   </Posture>
 
   <!-- Draw only if the linked body part's health is at or below the specified threshold -->
