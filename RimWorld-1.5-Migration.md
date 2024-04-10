@@ -294,6 +294,8 @@ Extension Graphics also has new syntax, though it should be able to read previou
 </extendedGraphics>
 ```
 
+Body addons that are meant to be attached to the head (such as ears and horns) **must** use ```<alignWithHead>true</alignWithHead>``` now in order to be drawn correctly in 1.5. If this is not set, then they will be hidden whenever the body is hidden (such as when a pawn is in bed).
+
 Here is an example of a working addon utilizing the new syntax for both ```conditions``` and ```extensionGraphics```, in this case a Universal BodyAddon from Eccentric Tech - Cosmetic Modifications:
 
 ```xml
