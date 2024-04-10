@@ -159,14 +159,27 @@ In this example, male pawns would be given the Tough trait while female pawns wo
 Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All examples below are optional, use only the ones you wish to change.
 ```xml
 <conditions>
+  <!-- Draw for the specified stages -->
+  <!-- i.e. if you want to replicate drawnDesiccated=false, then use Fresh,Rotting -->
   <RotStage>Fresh,Rotting,Dessicated</RotStage>
+
+  <!-- Draw if the specified body part exists and is not destroyed -->
   <BodyPart>
     <bodyPart>BodyPartDef</bodyPart>
     <bodyPartLabel>distinguishing label</bodyPartLabel>
     <drawWithoutPart>false</drawWithoutPart>
   </BodyPart>
+
+  <!-- Draw only for the specified drafted state -->
   <Drafted>true</Drafted>
+
+  <!-- Draw only if the pawn is actively using the specified JobDef -->
   <Job>LayDown</Job>
+
+  <!-- Draw only if the pawn is in the specified movement state -->
+  <Moving>false</Moving>
+
+  <!-- Hide if certain apparel is being worn -->
   <Apparel>
     <hiddenUnderApparelFor>
       <li>Head</li>
@@ -177,14 +190,29 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
       <li>Warcasket</li>
     </hiddenUnderApparelTag>
   </Apparel>
+
+  <!-- Draw only if the specified apparel is worn -->
+  <ApparelDef>
+    <apparel>Apparel_Tribalwear</apparel>
+    <stuff>Leather_Human</stuff>
+  </ApparelDef>
+
+  <!-- Draw only for the specified postures -->
   <Posture>
     <drawnStanding>true</drawnStanding>
     <drawnLaying>true</drawnLaying>
     <drawnInBed>true</drawnInBed>
   </Posture>
+
+  <!-- Draw only if the linked body part's health is at or below the specified threshold -->
+  <!-- values are a fraction of total health, i.e. 0.0~1.0 -->
   <Damage>1.0</Damage>
+
+  <!-- Draw only for the specified LifeStageDef -->
   <Age>HumanlikeAdult</Age>
-  <!-- Hediffs will be checked on the last resolved BodyPart -->
+
+  <!-- Draw only if the specified hediff is present -->
+  <!-- Hediffs will only be checked on the last resolved BodyPart -->
   <Hediff>BionicSpine</Hediff>
   <Hediff>
     <hediff>Burn</hediff>
@@ -192,14 +220,38 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
       <li>5</li>
     </severities>
   </Hediff>
+
+  <!-- Draw only if the pawn has the specified BackstoryDef -->
   <Backstory>AlienHulk</Backstory>
+
+  <!-- Draw only for the specified gender -->
   <Gender>Male</Gender>
   <Gender>Female</Gender>
+
+  <!-- Draw only if the pawn has the specified TraitDef -->
   <Trait>Psychopath</Trait>
+
+  <!-- Draw only if the pawn has the specified BodyTypeDef -->
   <BodyType>Hulk</BodyType>
+
+  <!-- Draw only if the pawn has the specified HeadTypeDef -->
   <HeadType>Male_AverageNormal</HeadType>
+
+  <!-- Draw only if the pawn has the specified GeneDef -->
   <Gene>Robust</Gene>
-  <Race>MyAlienRace</Race><!-- for universal bodyaddons -->
+
+  <!-- Draw only if the pawn is of the specified race ThingDef -->
+  <!-- Useful for Universal BodyAddons -->
+  <Race>MyAlienRace</Race>
+
+  <!-- Draw only for the specified MutantDef -->
+  <!-- speculative feature, actual defNames from Anomaly are currently unknown -->
+  <Mutant>Shambler</Mutant>
+
+  <!-- Draw only for the specified CreepJoinerFormKindDef -->
+  <!-- speculative feature, actual usage in Anomaly is currently unknown -->
+  <CreepJoinerFormKind>???</CreepJoinerFormKind>
+  
 </conditions>
 ```
 
