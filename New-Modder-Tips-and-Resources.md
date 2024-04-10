@@ -30,12 +30,12 @@ RimWorld log location, useful for sharing or if your game crashes on load such t
 
 ## Templates
 
-The following templates have been generously provided by goudaQuiche. Do note, however, that you should remove any markup that you do not actively need as it can interfere with the framework defaults if you don't actually need them:
+It is recommended that you instead start with a blank race and only add what you need, as using a template results in potentially hundreds of lines of unneeded settings. The [[Getting Started]] tutorial has a link to a blank race if you need help setting up a mod folder for the first time.
 
-* [Race Template](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.4/Defs/ThingDefs_Races/HAR_Template.xml.dis)
-* [Backstories Template](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.4/Defs/BackstoryDefs/Backstories_Template.xml)
+The following templates were provided by goudaQuiche. However, they are at the time of writing out of date and no longer useful in starting a new race project:
 
-These days, it is recommended that you instead start with a blank race and only add what you need, as per the [[Getting Started]] tutorial.
+* ~~[Race Template](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.4/Defs/ThingDefs_Races/HAR_Template.xml.dis)~~
+* ~~[Backstories Template](https://github.com/goudaQuiche/MoHARHediffsExamples/blob/master/1.4/Defs/BackstoryDefs/Backstories_Template.xml)~~
 
 ## Art and Textures
 
