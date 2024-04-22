@@ -72,7 +72,7 @@ Custom lifestages can define custom ```silhouetteGraphicData``` for when the van
 * ```corpseHiddenWhileUndiscovered``` - If set to ```true```, then this race's corpse is added to ```HiddenItemsManager``` and won't show up in storage filters until the player sees one for the first time.
 * ```soundMoving``` - New field of type ```SoundDef```, can be used to specify a Sustainer sound that plays and is maintained while the pawn is actively moving.
 * ```Animal``` property now checks !IsAnomalyEntity (in addition to checking !ToolUser && IsFlesh).
-* ```bloodDef``` will no longer default to `Filth_Blood` if left blank. Pawns with no bloodDef will not show bleeding on the health tab, cannot bleed to death, and generate no filth when injured. Those inheriting from `BasePawn' will need to add this field for their race to bleed normally.
+* ```bloodDef``` will no longer default to `Filth_Blood` if left blank. Pawns with no bloodDef will not show bleeding on the health tab, cannot bleed to death, and generate no filth when injured. **Those inheriting from `BasePawn' will need to add this field for their race to bleed normally. If you do not do this, then your race will no longer be able to have their wounds tended properly.**
 * ```bloodSmearDef``` - Default ```null```. Defines the filth Def used for blood smears when a pawn is crawling while bleeding.
 
 ## Miscellaneous
