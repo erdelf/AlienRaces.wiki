@@ -149,6 +149,24 @@ Supports [[Extension Graphics|Extension-Graphics]].
 <tr><td>
 
 ```xml
+<swaddle>Alternate/Path</swaddle>
+```
+or
+```xml
+<swaddle>
+  <path>Alternate/Path</path>
+  <!-- Extension Graphics here -->
+</swaddle>
+```
+</td><td>
+Default value: <code>Things/Pawn/Humanlike/Apparel/SwaddledBaby/Swaddled_Child</code><br /><br />
+
+Overrides the swaddle texture used for babies.
+Supports [[Extension Graphics|Extension-Graphics]].
+</td></tr>
+<tr><td>
+
+```xml
 <apparel>
   <!-- Apparel override settings here -->
 </apparel>
