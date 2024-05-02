@@ -36,7 +36,7 @@ HAR-specific forcedTraitsChance and disallowedTraitsChance entries have new, upd
 ## ```BodyDef```
 The Human ```BodyDef``` has been altered:
 * Tongue coverage changed from 0 to 0.001. This is presumably to fix issues with attacks throwing errors when damaged.
-* New tags added for eyes.
+* ```visibleHediffRots``` tag added to left and right eyes, which is a list of rotations for which hediffs for those eyes should be drawn.
 * ```flipGraphic``` tag added to left eye, left ear, left shoulder, clavicle, left arm, left hand. This seems to be used by the animation system, such as for when pawns are crawling to safety.
 
 ## ```FleshTypeDef```
