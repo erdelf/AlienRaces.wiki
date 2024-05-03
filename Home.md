@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2024-05-03</strong>
+</td><td>
+<ul>
+<li>[[General Settings|General-Settings]], [[Body Addons|Body-Addons]], [[Extension Graphics|Extension-Graphics]], and [[Backstories|Backstories]] pages have been updated with new and modified syntax for RimWorld 1.5.</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2024-03-14</strong>
 </td><td>
 <ul>
