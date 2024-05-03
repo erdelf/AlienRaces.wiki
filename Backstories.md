@@ -176,13 +176,15 @@ with this backstory.
 <tr><td>
 
 ```xml
-<baseDesc>[PAWN_nameDef] was a hero to [PAWN_possessive] people.
+<description>[PAWN_nameDef] was a hero to [PAWN_possessive] people.
 [PAWN_pronoun] carried [PAWN_objective]self with dignity and
 confidence but often let [PAWN_possessive] accomplishments
-get to [PAWN_possessive] head.</baseDesc>
+get to [PAWN_possessive] head.</description>
 ```
 </td>
 <td>
+<strong>RimWorld 1.5+</strong> - In 1.5, BackstoryDef now uses the standard <code>description</code> field. In RimWorld 1.4 and earlier, you should use <code>baseDesc</code> instead.<br/><br/>
+
 Sets the full description of your backstory. Specific string tokens can be used to customize
 the description for specific pawns:
 
@@ -195,6 +197,17 @@ These strings will be automatically capitalized by the grammar resolver as neces
 </td></tr>
 <tr><td>
 
+**RimWorld 1.5+**:
+```xml
+<skillGains>
+  <Social>4</Social>
+  <Shooting>3</Shooting>
+  <Melee>2</Melee>
+  <Plants>-2</Plants>
+</skillGains>
+```
+
+**RimWorld 1.4 and earlier**:
 ```xml
 <skillGains>
   <li><key>Social</key><value>4</value></li>
@@ -205,8 +218,7 @@ These strings will be automatically capitalized by the grammar resolver as neces
 ```
 </td>
 <td>
-(Optional) Sets skill bonuses and penalties for this backstory. The <code>key</code> value
-refers to the <code>defName</code> for <code>SkillDef</code> definitions.
+(Optional) Sets skill bonuses and penalties for this backstory. Please see the [[RimWorld 1.5 Migration Guide|RimWorld-1.5-Migration]] for information on how to easily convert between the legacy syntax and the new syntax.
 </td></tr>
 <tr><td>
 
@@ -370,6 +382,24 @@ used in vanilla BackstoryDefs.
 <tbody>
 <tr><td>
 
+**RimWorld 1.5+**:
+```xml
+<forcedTraitsChance>
+  <li>
+    <defName Degree="1">NaturalMood</defName>
+    <chance>50</chance>
+  </li>
+  <li>
+    <defName Degree="2">NaturalMood</defName>
+  </li>
+  <li>
+    <defName>Nimble</defName>
+    <chance>50</chance>
+  </li>
+</forcedTraitsChance>
+```
+
+**RimWorld 1.4 and earlier**:
 ```xml
 <forcedTraitsChance>
   <li>
@@ -403,20 +433,7 @@ for backwards compatibility.
 
 ```xml
 <disallowedTraitsChance>
-  <li>
-    <defName>Beauty</defName>
-    <degree>-1</degree>
-  </li>
-  <li>
-    <defName>Beauty</defName>
-    <degree>-2</degree>
-  </li>
-  <li>
-    <defName>Wimp</defName>
-  </li>
-  <li>
-    <defName>TorturedArtist</defName>
-  </li>
+  <!-- same syntax as above -->
 </disallowedTraitsChance>
 ```
 </td>
