@@ -67,48 +67,263 @@ etc.
 
 BodyAddons support both single and dual color masks, using red (<code>#FF0000</code>) for the <code>first</code> color in the channel, green (<code>#00FF00</code>) for the <code>second</code> color in the channel, and black (<code>#000000</code>) for no color.
 
+### Rendering Conditions
+
+**RimWorld 1.5+ only** - See Legacy Optional Settings below for options prior to RimWorld 1.5.
+
+The following options should be placed inside a `<conditions>` tag inside of any body addons you wish to apply them to:
+
+```xml
+<bodyAddons>
+  <li>
+    <path>Path/To/Base/Texture</path>
+    <conditions>
+      <!-- Body Addon conditions here -->
+    </conditions>
+  </li>
+</bodyAddons>
+```
+
+<table>
+<thead>
+<tr><th align="left">Condition</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<BodyPart>
+  <bodyPart>Alien_Tail</bodyPart>
+  <drawWithoutPart>false</drawWithoutPart>
+</BodyPart>
+```
+or
+```xml
+<BodyPart>
+  <bodyPartLabel>left horn</bodyPartLabel>
+  <drawWithoutPart>false</drawWithoutPart>
+</BodyPart>
+```
+</td><td>
+Draws this addon only if the specified body part exists and is not destroyed. <code>drawWithoutPart</code> defaults to <code>false</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<RotStage>Fresh,Rotting,Dessicated</RotStage>
+```
+</td><td>
+Draws this addon only for the specified rot stages. <code>Fresh,Rotting</code> replicates the old option for <code>drawnDesiccated=false</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<Drafted>true</Drafted>
+```
+</td><td>
+Draws this addon only for the specified drafted state. By default, draws for both states.
+</td></tr>
+<tr><td>
+
+```xml
+<Job>LayDown</Job>
+```
+</td><td>
+Draws this addon only if the pawn is actively performing the specified JobDef.
+</td></tr>
+<tr><td>
+
+```xml
+<Moving>false</Moving>
+```
+</td><td>
+Draws this addon only if the pawn is in the specified movement state. Draws for both by default.
+</td></tr>
+<tr><td>
+
+```xml
+<Apparel>
+  <hiddenUnderApparelFor>
+    <li>Head</li>
+    <li>Torso</li>
+    <li>Legs</li>
+  </hiddenUnderApparelFor>
+  <hiddenUnderApparelTag>
+    <li>Warcasket</li>
+  </hiddenUnderApparelTag>
+</Apparel>
+```
+</td><td>
+Hides this body addon if apparel is being worn that covers the specified body part groups or uses the specified apparel tags.
+</td></tr>
+<tr><td>
+
+```xml
+<ApparelDef>
+  <apparel>Apparel_Tribalwear</apparel>
+  <stuff>Leather_Human</stuff>
+</ApparelDef>
+```
+</td><td>
+Draws this body addon only if the specified apparel ThingDef is being worn, optionally also using the specified <code>stuff</code> ThingDef.
+</td></tr>
+<tr><td>
+
+```xml
+<Posture>
+  <drawnStanding>false</drawnStanding>
+  <drawnLaying>false</drawnLaying>
+  <drawnInBed>false</drawnInBed>
+</Posture>
+```
+</td><td>
+Designates whether this body addon should be drawn for the specified postures. All are defaulted to <code>true</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<Damage>1.0</Damage>
+```
+</td><td>
+Draws this body addon only if the linked body part's hit points are at or below the specified threshold. <code>1.0</code> designates a healthy body part, whereas <code>0.0</code> is a destroyed body part. Only functions if a <code>BodyPart</code> is specified.
+</td></tr>
+<tr><td>
+
+```xml
+<Age>HumanlikeAdult</Age>
+```
+</td><td>
+Draws this body addon only if the pawn is at the specified LifeStageDef.
+</td></tr>
+<tr><td>
+
+```xml
+<Hediff>BionicSpine</Hediff>
+```
+of
+```xml
+<Hediff>
+  <hediff>Burn</hediff>
+  <severities>
+    <li>5</li>
+  </severities>
+</Hediff>
+```
+</td><td>
+Draws this body addon only if the specified HediffDef is present on the pawn. If one or more <code>BodyPart</code> fields are specified, then only the last one resolved will be checked for the specified Hediff.
+</td></tr>
+<tr><td>
+
+```xml
+<Backstory>AlienHulk</Backstory>
+```
+</td><td>
+Draws this body addon only if the pawn has the specified BackstoryDef.
+</td></tr>
+<tr><td>
+
+```xml
+<Gender>Female</Gender>
+```
+</td><td>
+Draws this body addon only if the pawn is of the specified gender.
+</td></tr>
+<tr><td>
+
+```xml
+<Trait>Psychopath</Trait>
+```
+</td><td>
+Draws this body addon only if the pawn has the specified TraitDef.
+</td></tr>
+<tr><td>
+
+```xml
+<BodyType>Hulk</BodyType>
+```
+</td><td>
+Draws this body addon only if the pawn has the specified BodyTypeDef.
+</td></tr>
+<tr><td>
+
+```xml
+<HeadType>Male_AverageNormal</HeadType>
+```
+</td><td>
+Draws this body addon only if the pawn has the specified HeadTypeDef.
+</td></tr>
+<tr><td>
+
+```xml
+<Gene>Robust</Gene>
+```
+</td><td>
+<strong>Biotech DLC only</strong><br/><br/>
+Draws this body addon only if the pawn has the specified GeneDef.
+</td></tr>
+<tr><td>
+
+```xml
+<Race>MyAlienRace</Race>
+```
+</td><td>
+Draws this body addon only if the pawn is of the specified race. Only functions for Universal Body Addons.
+</td></tr>
+<tr><td>
+
+```xml
+<Mutant>Shambler</Mutant>
+```
+</td><td>
+<strong>Anomaly DLC only</strong><br/><br/>
+Draws this body addon only if the pawn has the specified MutantDef.
+</td></tr>
+<tr><td>
+
+```xml
+<CreepJoinerFormKind>DarkScholar</CreepJoinerFormKind>
+```
+</td><td>
+<strong>Anomaly DLC only</strong><br/><br/>
+Draws this body addon only if the pawn has the specified CreepJoinerFormKindDef.
+</td></tr>
+</tbody>
+</table>
+
+This system can also be used to specify "and" or "or" conditions:
+
+```xml
+<conditions>
+  <BodyPart>
+    <bodyPartLabel>tail</bodyPartLabel>
+  </BodyPart>
+  <Or>
+    <ApparelDef>Apparel_PowerArmor</ApparelDef>
+    <Moving>true</Moving>
+  </Or>
+</conditions>
+```
+
 ### Optional Settings
+
+The following options should be placed directly inside the body addon <code>li</code> tag:
+
+```xml
+<bodyAddons>
+  <li>
+    <path>Path/To/Base/Texture</path>
+
+    <!-- Body Addon options here -->
+
+  </li>
+</bodyAddons>
+```
 
 <table>
 <thead>
 <tr><th align="left">Setting</th><th align="left">Default</th><th align="left">Description</th></tr>
 </thead>
 <tbody>
-<tr><td>
-
-```xml
-<bodyPart>CustomBodyPart</bodyPart>
-```
-or
-```xml
-<bodyPartLabel>left ear</bodyPartLabel>
-```
-</td><td>
-(None)
-</td><td>
-If set, then this body addon is only shown if the specified body part exists in the pawn's body and is not missing. This is typically used to link addons to specific body parts such as ears or tails and if the body part is destroyed then the body addon is hidden as well. <code>bodyPart</code> is used to reference a BodyPartDef and <code>bodyPartLabel</code> is used to reference a <code>label</code> in the BodyDef; if both are specified, then a body part that matches both the BodyPartDef and the label must exist and be non-missing in order for this BodyAddon to render.
-</td></tr>
-<tr><td>
-
-```xml
-<drawWithoutPart>true</drawWithoutPart>
-```
-</td><td>
-<code>false</code>
-</td><td>
-If set to <code>true</code>, then this body addon will render even if it is linked to a body part that is missing. This is useful if you want to show specific alt textures for the <code>MissingBodyPart</code> hediff; see [[Extension Graphics]] for more information.
-</td></tr>
-<tr><td>
-
-```xml
-<geneRequirement>CustomGene</geneRequirement>
-```
-</td><td>
-(None)
-</td><td>
-<strong>Biotech DLC only</strong><br/><br/>
-If set, shows this BodyAddon only on members of your race with the specified <code>GeneDef</code>.
-</td></tr>
 <tr><td>
 
 ```xml
@@ -245,6 +460,138 @@ If enabled, then the draw size of this BodyAddon is multiplied by your race's <c
 <tr><td>
 
 ```xml
+<colorChannel>skin</colorChannel>
+```
+</td><td>
+<code>skin</code>
+</td><td>
+Sets the color channel that should be used for this BodyAddon. See [[General Settings]] for more information about color channels.
+</td></tr>
+<tr><td>
+
+```xml
+<linkVariantIndexWithPrevious>
+  true
+</linkVariantIndexWithPrevious>
+```
+</td><td>
+<code>false</code>
+</td><td>
+If enabled and this BodyAddon has one or more variant textures, then the exact variant used will be matched to the index of the BodyAddon that directly precedes this one in the <code>bodyaddons</code> list. This can be used to match variants on paired BodyAddons such as ears or horns.
+</td></tr>
+<tr><td>
+
+```xml
+<offsets>
+  <south>
+    <layerOffset>0.25</layerOffset>
+    <offset>(0.42,-0.22)</offset>
+    <bodyTypes>
+      <Hulk>(0.48,-0.11)</Hulk>
+      <Fat>(0.36,-0.18)</Fat>
+    </bodyTypes>
+    <crownTypes>
+      <Average_Wide>(0.40,-0.21)</Average_Normal>
+    </crownTypes>
+    <portraitBodyTypes>
+      <Hulk>(0.48,-0.11)</Hulk>
+      <Fat>(0.36,-0.18)</Fat>
+    </portraitBodyTypes>
+    <portraitCrownTypes>
+      <Average_Wide>(0.40,-0.21)</Average_Normal>
+    </portraitCrownTypes>
+  </south>
+  <north>
+    <!-- same structure repeated -->
+  </north>
+  <east>
+    <!-- same structure repeated -->
+  </east>
+  <west>
+    <!-- optional, mirrors east if omitted -->
+  </west>
+</offsets>
+```
+</td><td>
+(See Desc.)
+</td><td>
+Sets the draw position offsets for this BodyAddon based on pawn facing direction.<br/><br/>
+Each individual list is optional, the base <code>offset</code> (which itself defaults to Vector2.zero (0,0)) will be used for undefined values.<br/><br/>
+<code>portraitBodyTypes</code> and <code>portraitCrownTypes</code> are optional and should only be used if the alignment on portraits is off. If omitted, the regular <code>bodyTypes</code> and <code>crownTypes</code> or their defaults will be used instead.
+</td></tr>
+<tr><td>
+
+```xml
+<femaleOffsets>
+  <!-- same options as above -->
+</femaleOffsets>
+```
+</td><td>
+(See Desc.)
+</td><td>
+(Optional) Sets the draw position offsets for female pawns of your race. 
+</td></tr>
+<tr><td>
+
+```xml
+<shaderType>Transparent</shaderType>
+```
+</td><td>
+<code>Cutout</code>
+</td><td>
+Sets the ShaderType for this BodyAddon. If a color mask is used for this BodyAddon, this value will be overridden with <code>CutoutComplex</code>.<br/><br/>
+<strong>RimWorld v1.3 and later</strong>: Due to the pawn atlas (render cache), this may not behave exactly as expected as it will determine the shader used to draw this BodyAddon to the atlas instead of to the actual world. As such, relying on it to use special ShaderTypes such as <code>TransparentPostLight</code> may not do what you want it to.
+</td></tr>
+</tbody>
+</table>
+
+### Legacy Optional Settings
+
+**RimWorld 1.4 and earlier** - The following settings are no longer available in RimWorld 1.5+
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Default</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<bodyPart>CustomBodyPart</bodyPart>
+```
+or
+```xml
+<bodyPartLabel>left ear</bodyPartLabel>
+```
+</td><td>
+(None)
+</td><td>
+If set, then this body addon is only shown if the specified body part exists in the pawn's body and is not missing. This is typically used to link addons to specific body parts such as ears or tails and if the body part is destroyed then the body addon is hidden as well. <code>bodyPart</code> is used to reference a BodyPartDef and <code>bodyPartLabel</code> is used to reference a <code>label</code> in the BodyDef; if both are specified, then a body part that matches both the BodyPartDef and the label must exist and be non-missing in order for this BodyAddon to render.
+</td></tr>
+<tr><td>
+
+```xml
+<drawWithoutPart>true</drawWithoutPart>
+```
+</td><td>
+<code>false</code>
+</td><td>
+If set to <code>true</code>, then this body addon will render even if it is linked to a body part that is missing. This is useful if you want to show specific alt textures for the <code>MissingBodyPart</code> hediff; see [[Extension Graphics]] for more information.
+</td></tr>
+<tr><td>
+
+```xml
+<geneRequirement>CustomGene</geneRequirement>
+```
+</td><td>
+(None)
+</td><td>
+<strong>Biotech DLC only</strong><br/><br/>
+If set, shows this BodyAddon only on members of your race with the specified <code>GeneDef</code>.
+</td></tr>
+<tr><td>
+
+```xml
 <drawnOnGround>false</drawnOnGround>
 ```
 </td><td>
@@ -346,28 +693,6 @@ If <code>drawUnmoving</code> is disabled (default <code>true</code>), then this 
 <tr><td>
 
 ```xml
-<colorChannel>skin</colorChannel>
-```
-</td><td>
-<code>skin</code>
-</td><td>
-Sets the color channel that should be used for this BodyAddon. See [[General Settings]] for more information about color channels.
-</td></tr>
-<tr><td>
-
-```xml
-<linkVariantIndexWithPrevious>
-  true
-</linkVariantIndexWithPrevious>
-```
-</td><td>
-<code>false</code>
-</td><td>
-If enabled and this BodyAddon has one or more variant textures, then the exact variant used will be matched to the index of the BodyAddon that directly precedes this one in the <code>bodyaddons</code> list. This can be used to match variants on paired BodyAddons such as ears or horns.
-</td></tr>
-<tr><td>
-
-```xml
 <hediffGraphics>
   <ProstheticBodyPart>
     Path/To/Texture
@@ -428,59 +753,6 @@ By default, backstory overrides have priority over hediff-based overrides. You c
 <tr><td>
 
 ```xml
-<offsets>
-  <south>
-    <layerOffset>0.25</layerOffset>
-    <offset>(0.42,-0.22)</offset>
-    <bodyTypes>
-      <Hulk>(0.48,-0.11)</Hulk>
-      <Fat>(0.36,-0.18)</Fat>
-    </bodyTypes>
-    <crownTypes>
-      <Average_Wide>(0.40,-0.21)</Average_Normal>
-    </crownTypes>
-    <portraitBodyTypes>
-      <Hulk>(0.48,-0.11)</Hulk>
-      <Fat>(0.36,-0.18)</Fat>
-    </portraitBodyTypes>
-    <portraitCrownTypes>
-      <Average_Wide>(0.40,-0.21)</Average_Normal>
-    </portraitCrownTypes>
-  </south>
-  <north>
-    <!-- same structure repeated -->
-  </north>
-  <east>
-    <!-- same structure repeated -->
-  </east>
-  <west>
-    <!-- optional, mirrors east if omitted -->
-  </west>
-</offsets>
-```
-</td><td>
-(See Desc.)
-</td><td>
-Sets the draw position offsets for this BodyAddon based on pawn facing direction.<br/><br/>
-Each individual list is optional, the base <code>offset</code> (which itself defaults to Vector2.zero (0,0)) will be used for undefined values.<br/><br/>
-<code>portraitBodyTypes</code> and <code>portraitCrownTypes</code> are optional and should only be used if the alignment on portraits is off. If omitted, the regular <code>bodyTypes</code> and <code>crownTypes</code> or their defaults will be used instead.
-</td></tr>
-<tr><td>
-
-```xml
-<femaleOffsets>
-  <!-- same options as above -->
-</femaleOffsets>
-```
-</td><td>
-(See Desc.)
-</td><td>
-<strong>Currently only available in the Dev version of HAR for Rimworld v1.4.</strong><br/><br/>
-(Optional) Sets the draw position offsets for female pawns of your race. 
-</td></tr>
-<tr><td>
-
-```xml
 <backstoryRequirement>
   CustomBackstory
 </backstoryRequirement>
@@ -489,17 +761,6 @@ Each individual list is optional, the base <code>offset</code> (which itself def
 (None)
 </td><td>
 If set, this BodyAddon will only be drawn if the pawn has the specified backstory.
-</td></tr>
-<tr><td>
-
-```xml
-<shaderType>Transparent</shaderType>
-```
-</td><td>
-<code>Cutout</code>
-</td><td>
-Sets the ShaderType for this BodyAddon. If a color mask is used for this BodyAddon, this value will be overridden with <code>CutoutComplex</code>.<br/><br/>
-<strong>RimWorld v1.3 and later</strong>: Due to the pawn atlas (render cache), this may not behave exactly as expected as it will determine the shader used to draw this BodyAddon to the atlas instead of to the actual world. As such, relying on it to use special ShaderTypes such as <code>TransparentPostLight</code> may not do what you want it to.
 </td></tr>
 <tr><td>
 
@@ -520,6 +781,6 @@ Used to hide this BodyAddon if the pawn is wearing apparel with the specified ap
 </tbody>
 </table>
 
-## Extension Graphics (1.4)
+## Extension Graphics
 
 In RimWorld 1.4 and later, [[Extension Graphics|Extension-Graphics]] can be used on Body Addons. This is an expansion of the <code>hediffGraphics</code> system.
