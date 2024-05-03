@@ -45,7 +45,54 @@ Sets the gender balance of your race. (For example, a <code>maleGenderProbabilit
 </td><td>
 Ages when a child will experience a growth moment.
 </td></tr>
+<tr><td>
 
+```xml
+<forcedRaceTraitEntries>
+  <!-- 25% chance to apply Sanguine to males, 10% chance to apply to females -->
+  <li>
+    <defName Degree="2">NaturalMood</defName>
+    <chance>50</chance>
+    <commonalityMale>50</commonalityMale>
+    <commonalityFemale>20</commonalityFemale>
+  </li>
+  <!-- 50% chance to apply Hard Worker or Industrious -->
+  <li>
+    <options>
+      <li>
+        <defName Degree="1">Industriousness</defName>
+      </li>
+      <li>
+        <defName Degree="2">Industriousness</defName>
+      </li>
+    </options>
+    <count>1</count>
+    <chance>50</chance>
+  </li>
+  <!-- flat 50% chance to apply Beautiful -->
+  <li>
+    <defName Degree="2">Beauty</defName>
+    <chance>50</chance>
+  </li>
+  <!-- flat 50% chance to apply Gay (not a spectrum trait) -->
+  <li>
+    <defName>Gay</defName>
+    <chance>50</chance>
+  </li>
+  <!-- always apply Psychopath -->
+  <li>
+    <defName>Psychopath</defName>
+  </li>
+</forcedRaceTraitEntries>
+```
+</td><td>
+(None)
+</td><td>
+<strong>RimWorld 1.5+</strong>:<br/><br/>
+Adds forced traits to your race, optionally with a specified chance and/or gender commonality. Note that gender commonality acts as a "second roll" during generation; if you have <code>chance</code> set to 50 and <code>maleCommonality</code> set to 50, then there will be a 25% chance that male members of your race get the specified trait.<br/><br/>
+Forced traits do not count towards the regular trait limit for your race.<br/><br/>
+Multiple entries belonging to the same spectrum trait will be rolled sequentially, with later entries being ignored if an earlier roll succeeds.
+</td></tr>
 <tr><td>
 
 ```xml
@@ -80,23 +127,21 @@ Ages when a child will experience a growth moment.
 </td><td>
 (None)
 </td><td>
-Adds forced traits to your race, optionally with a specified chance and/or gender commonality. Note that gender commonality acts as a "second roll" during generation; if you have <code>chance</code> set to 50 and <code>maleCommonality</code> set to 50, then there will be a 25% chance that male members of your race get the specified trait.<br/><br/>Forced traits do not count towards the regular trait limit for your race.<br/><br/>Multiple entries belonging to the same spectrum trait will be rolled sequentially, with later entries being ignored if an earlier roll succeeds. For example, if you specify <code>Industriousness</code> with a <code>degree</code> of 1 at 50 <code>chance</code> followed by <code>Industriousness</code> with a <code>degree</code> of 2 at 100 <code>chance</code>, then all members of your race will generate with either Hard Worker or Industrious at a 50/50 chance.
+<strong>RimWorld 1.4 and earlier</strong>:<br/><br/>
+HAR for RimWorld 1.4 and earlier have a more explicit notation for trait degrees and do not support count-selection.
 </td></tr>
 <tr><td>
 
 ```xml
 <disallowedTraits>
+  <!-- 50% chance to disallow Staggeringly Ugly -->
   <li>
-    <defName>Beauty</defName>
-    <degree>2</degree>
+    <defName Degree="-2">Beauty</defName>
     <chance>50</chance>
   </li>
+  <!-- disallow Pyromaniac -->
   <li>
-    <defName>Gay</defName>
-    <chance>50</chance>
-  </li>
-  <li>
-    <defName>Psychopath</defName>
+    <defName>Pyromaniac</defName>
   </li>
 </disallowedTraits>
 ```
@@ -289,7 +334,7 @@ Sets the <code>ThingCategoryDef</code> that corpses of your race should be store
 
 ### Abilities
 
-You can add vanilla-compatible <code>AbilityDef</code> entries to your race by using the following syntax:
+<strong>RimWorld 1.4+ only</strong> - You can add vanilla-compatible <code>AbilityDef</code> entries to your race by using the following syntax:
 
 ```xml
 <AlienRace.ThingDef_AlienRace>
@@ -678,23 +723,6 @@ Changes the draw position of the head for female pawns.
 
 ```xml
 <headOffsetDirectional>
-  <north>(0.0, 0.1)</north>
-  <south>(0.0, 0.1)</south>
-  <east>(-0.1, 0.1)</east>
-  <west>(0.1, 0.1)</west>
-</headOffsetDirectional>
-```
-</td><td>
-<code>(0.0, 0.0)</code>
-</td><td>
-<strong>(Obsolete)</strong> - Please use the <code>headOffsetSpecific</code> option below for
-RimWorld v1.4 and later.<br /><br />
-Changes the relative position of the head relative to the body, adjusting each direction individually. Omitting a direction will cause it to default to <code>0.0, 0.0</code>.
-</td></tr>
-<tr><td>
-
-```xml
-<headOffsetSpecific>
   <north>
     <layerOffset>0.1</layerOffset>
     <offset>(0.0, 0.1)</offset>
@@ -724,11 +752,12 @@ Changes the relative position of the head relative to the body, adjusting each d
   <west>
     <!-- same options as above -->
   </west>
-</headOffsetSpecific>
+</headOffsetDirectional>
 ```
 </td><td>
 (None)
 </td><td>
+<strong>RimWorld 1.5+</strong> - This tag was named headOffsetSpecific in 1.4, it must be renamed in 1.4<br/><br/>
 Changes the draw position of the head relative to the body.
 These offsets are added to the base <code>headOffset</code> when determining the final
 render offset.<br/><br/>
@@ -739,14 +768,30 @@ be copied from <code>&lt;east&gt;</code>.
 <tr><td>
 
 ```xml
-<headFemaleOffsetSpecific>
+<headOffsetDirectional>
+  <north>(0.0, 0.1)</north>
+  <south>(0.0, 0.1)</south>
+  <east>(-0.1, 0.1)</east>
+  <west>(0.1, 0.1)</west>
+</headOffsetDirectional>
+```
+</td><td>
+<code>(0.0, 0.0)</code>
+</td><td>
+<strong>RimWorld 1.4 and earlier</strong><br/><br/>
+Changes the relative position of the head relative to the body, adjusting each direction individually. Omitting a direction will cause it to default to <code>0.0, 0.0</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<headFemaleOffsetDirectional>
   <!-- see example above -->
-</headFemaleOffsetSpecific>
+</headFemaleOffsetDirectional>
 ```
 </td><td>
 (None)
 </td><td>
-<strong>Rimworld v1.4 and later only</strong><br/><br/>
+<strong>Rimworld v1.5+</strong> - This tag was named <code>headFemaleOffsetSpecific</code> in RimWorld 1.4<br/><br/>
 Changes the draw position of the head for female pawns. Works identically to
 <code>&lt;headOffsetSpecific&gt;</code>.
 </td></tr>
@@ -768,7 +813,7 @@ Determines the <code>BodyPartDef</code> that should be used to determine whether
 </td><td>
 <code>40</code>
 </td><td>
-<strong>(Obsolete)</strong> - Please use the <code>oldHair</code> options below for
+<strong>RimWorld 1.3 and earlier</strong> - Please use the <code>oldHair</code> options below for
 RimWorld v1.4 and later.<br /><br />
 Determines the age at which members of your race have their hair turn gray.
 </td></tr>
