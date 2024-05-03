@@ -32,26 +32,37 @@ Extension Graphics can also be used instead of simple path strings in [[Graphic 
   <alienRace>
     <graphicPaths>
       <body>
+        <path>Base/Texture/Path</path>
         <!-- Extension Graphics settings here -->
       </body>
       <bodyMasks>
+        <path>Base/Texture/Path</path>
         <!-- Extension Graphics settings here -->
       </bodyMasks>
       <head>
+        <path>Base/Texture/Path</path>
         <!-- Extension Graphics settings here -->
       </head>
       <headMasks>
+        <path>Base/Texture/Path</path>
         <!-- Extension Graphics settings here -->
       </headMasks>
       <skeleton>
+        <path>Base/Texture/Path</path>
         <!-- Extension Graphics settings here -->
       </skeleton>
       <skull>
+        <path>Base/Texture/Path</path>
         <!-- Extension Graphics settings here -->
       </skull>
       <stump>
+        <path>Base/Texture/Path</path>
         <!-- Extension Graphics settings here -->
       </stump>
+      <swaddle>
+        <path>Base/Texture/Path</path>
+        <!-- Extension Graphics settings here -->
+      </swaddle>
     </graphicPaths>
   </alienRace>
 </AlienRace.ThingDef_AlienRace>
@@ -91,7 +102,7 @@ If enabled and this node has one or more variant textures, then the exact varian
 
 For Body Addons, this is resolved in the order of the list entries. For Graphics Paths, this is resolved in the following order:<br/><br/>
 
-<code>body &gt; bodyMasks &gt; skeleton &gt; head &gt; headMasks &gt; skull &gt; stump</code>
+<code>body &gt; bodyMasks &gt; skeleton &gt; head &gt; headMasks &gt; skull &gt; stump &gt; swaddle</code>
 </td></tr>
 <tr><td>
 
@@ -112,20 +123,6 @@ Sets the draw size of this graphic in tile units.
 <code>(0.0,0.0)</code>
 </td><td>
 Sets the draw size of this graphic when used in portraits. By default or if set to (0,0), the default <code>drawSize</code> is used.
-</td></tr>
-<tr><td>
-
-```xml
-<bodyPart>CustomBodyPartDefName</bodyPart>
-```
-and/or
-```xml
-<bodyPartLabel>left ear</bodyPartLabel>
-```
-</td><td>
-(None)
-</td><td>
-If set, then only renders this graphics node if the specified body part is not destroyed. Typically used for Body Addons to link them to specific body parts such as ears or tails, and can either be the <code>def</code> or <code>label</code> node inside a race's BodyDef. If both are set, then both must be matched for this graphic to be used. If unspecified, then this node is always rendered.
 </td></tr>
 </table>
 
@@ -163,7 +160,264 @@ All Extension Graphics support both single and dual color masks, using red (<cod
 
 ## Nested Settings
 
-The following settings are all optional and can be used at any layer of nesting:
+**RimWorld 1.5+ only** - for Extension Graphics syntax in RimWorld 1.4, see Legacy Nested Settings below.
+
+The following settings are all optional and can be used either inside the <code>extendedGraphics</code> node or nested at any node under that level:
+
+```xml
+<bodyAddons>
+  <li>
+    <path>Path/To/Base/Texture</path>
+    <extendedGraphics>
+      <!-- Nested settings go here -->
+    <extendedGraphics>
+  </li>
+</bodyAddons>
+```
+or
+```xml
+<bodyAddons>
+  <li>
+    <path>Path/To/Base/Texture</path>
+    <extendedGraphics>
+      <BodyType For="Hulk">
+        <path>Path/To/Hulk/Textures</path>
+        <extendedGraphics>
+          <!-- Further nested settings go here -->
+        </extendedGraphics>
+      </BodyType>
+    <extendedGraphics>
+  </li>
+</bodyAddons>
+```
+
+<table>
+<thead>
+<tr><th align="left">Setting</th><th align="left">Description</th></tr>
+</thead>
+<tbody>
+<tr><td>
+
+```xml
+<Hediff For="BionicTail">Path/To/Texture</Hediff>
+```
+*or*
+```xml
+<Hediff For="BionicTail">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Hediff>
+```
+</td><td>
+Use this alternate graphic if the specified <code>HediffDef</code> is detected on the pawn. If a <code>bodyPart</code> is specified on the root node, then the specified Hediff must be on the linked body part for this to activate.<br/><br/>
+
+Note: If being used for a missing body part, this needs to be in the first level of nested graphics.
+</td></tr>
+<tr><td>
+
+```xml
+<Hediff For="AlcoholHigh">
+  <path>...</path>
+  <Severity For="0.5">Path/To/Alternate/Texture</Severity>
+</Hediff>
+```
+*or*
+```xml
+<Hediff For="AlcoholHigh">
+  <path>...</path>
+  <Severity For="0.5">
+    <path>Path/To/Alternate/Texture</path>
+    <!-- nested settings can go here -->
+  </Severity>
+</Hediff>
+```
+</td><td>
+Use this alternate graphic if a parent hediff is at or above the specified severity. Only works when nested inside a <code>Hediff</code> graphic.
+</td></tr>
+<tr><td>
+
+```xml
+<Gender For="Female">Path/To/Alternate/Texture</Gender>
+```
+*or*
+```xml
+<Gender For="Female">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Gender>
+```
+</td><td>
+If the pawn matches the specified Gender, then this alternate graphic will be used.
+</td></tr>
+<tr><td>
+
+```xml
+<BodyType For="Hulk">Path/To/Alternate/Texture</BodyType>
+```
+*or*
+```xml
+<BodyType For="Hulk">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</BodyType>
+```
+</td><td>
+If the pawn has the specified <strong>BodyTypeDef</strong>, then this alternate graphic will be used.
+</td></tr>
+<tr><td>
+
+```xml
+<HeadType For="Male_AverageNormal">Path/To/Alternate/Texture</HeadType>
+```
+*or*
+```xml
+<HeadType For="Male_AverageNormal">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</HeadType>
+```
+</td><td>
+If the pawn has the specified <strong>HeadTypeDef</strong>, then this alternate graphic will be used.
+</td></tr>
+<tr><td>
+
+```xml
+<Backstory For="AlienMutant">Path/To/Alternate/Texture</Backstory>
+```
+*or*
+```xml
+<Backstory For="AlienMutant">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Backstory>
+```
+</td><td>
+If the pawn has the specified <code>BackstoryDef</code>, then this alternate graphic will be used. Note that this can be any <strong>BackstoryDef</strong>, not just ones created using Alien Races.
+</td></tr>
+<tr><td>
+
+```xml
+<Trait For="Beautiful">Path/To/Alternate/Texture</Trait>
+```
+*or*
+```xml
+<Trait For="Beautiful">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Trait>
+```
+</td><td>
+If the pawn has the specified Trait, then this alternate graphic will be used. This can be the <code>defName</code> of a <code>TraitDef</code> or the label of a Trait's degreeData for spectrum traits.
+</td></tr>
+<tr><td>
+
+```xml
+<Age For="HumanlikeChild">Path/To/Alternate/Texture</Age>
+```
+*or*
+```xml
+<Age For="HumanlikeChild">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Age>
+```
+</td><td>
+If the pawn is currently at the specified <code>LifeStageDef</code>, then this alternate graphic will be used.
+</td></tr>
+<tr><td>
+
+```xml
+<Damage For="0.5">Path/To/Alternate/Texture</Damage>
+```
+</td><td>
+If the pawn's <code>bodyPart</code> is at or below the specified hit point level, then this alternate graphic will be used. This alternate requires that a <code>bodyPart</code> be set on the root tag to work, and should be in <strong>ascending</strong> order.
+</td></tr>
+<tr><td>
+
+```xml
+<Race For="MyAlienRace">Path/To/Alternate/Texture</Race>
+```
+*or*
+```xml
+<Race For="MyAlienRace">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Race>
+```
+</td><td>
+If the pawn is of the specified race, then this alternate texture will be used. Useful for Universal Body Addons.
+</td></tr>
+<tr><td>
+
+```xml
+<Gene For="Robust">Path/To/Alternate/Texture</Gene>
+```
+*or*
+```xml
+<Gene For="Robust">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Gene>
+```
+</td><td>
+<strong>Biotech DLC only</strong><br/><br/>
+If the pawn has the specified gene, then this alternate graphic will be used.
+</td></tr>
+</tbody>
+</table>
+
+Prioritization is now implied instead of explicit; all nested settings are checked in the order they are listed and the first one to resolve correctly will be used.
+
+## Example
+
+All of the above settings can be tested to create entire trees of alternate textures.
+
+For example, the following <code>BodyAddon</code> might be used for a race with chicken-like tails:
+
+```xml
+<bodyAddons>
+  <li>
+    <path>ChickenRace/Pawn/Tail/DefaultTail</path>
+    <bodyPart>Tail</bodyPart>
+
+    <Gender For="Male">
+      <path>ChickenRace/Pawn/Tail/RoosterTail</path>
+      <Body For="Hulk">
+        <path>ChickenRace/Pawn/Tail/GiantRoosterTail</path>
+        <Hediff For="ToxicBuildup">ChickenRace/Pawn/Tail/GiantIrradiatedRoosterTail</Hediff>
+        <Hediff For="GoJuice">ChickenRace/Pawn/Tail/GiantSuperRoosterTail</Hediff>
+      </Body>
+    </Gender>
+    <Gender For="Female">
+      <path>ChickenRace/Pawn/Tail/HenTail</path>
+      <Body For="Thin">ChickenRace/Pawn/Tail/SkinnyHenTail</Body>
+      <Trait For="Beautiful">ChickenRace/Pawn/Tail/GorgeousHenTail</Trait>
+    </Gender>
+  </li>
+</bodyAddons>
+```
+
+## Legacy Nested Settings
+
+**RimWorld 1.4 and earlier only** - Unlike modern settings, legacy extension graphics were placed directly inside the main tag:
+
+
+```xml
+<AlienRace.ThingDef_AlienRace>
+  <alienRace>
+    <generalSettings>
+      <alienPartGenerator>
+        <bodyAddons>
+          <li>
+            <path>Path/To/Base/Texture</path>
+            <!-- Legacy nested graphics settings here -->
+          </li>
+        </bodyAddons>
+      </alienPartGenerator>
+    </generalSettings>
+  </alienRace>
+</AlienRace.ThingDef_AlienRace>
+```
 
 <table>
 <thead>
@@ -386,6 +640,43 @@ Note: if an alternate graphic type is omitted from the list, then it will not be
 All of the above settings can be tested to create entire trees of alternate textures.
 
 For example, the following <code>BodyAddon</code> might be used for a race with chicken-like tails:
+
+```xml
+<bodyAddons>
+  <li>
+    <path>ChickenRace/Pawn/Tail/DefaultTail</path>
+    <bodyPart>Tail</bodyPart>
+
+    <genderGraphics>
+      <Male>
+        <path>ChickenRace/Pawn/Tail/RoosterTail</path>
+        <bodytypeGraphics>
+          <Hulk>
+            <path>ChickenRace/Pawn/Tail/GiantRoosterTail</path>
+            <hediffGraphics>
+              <ToxicBuildup>ChickenRace/Pawn/Tail/GiantIrradiatedRoosterTail</ToxicBuildup>
+              <GoJuice>ChickenRace/Pawn/Tail/GiantSuperRoosterTail</GoJuice>
+            </hediffGraphics>
+          </Hulk>
+        </bodytypeGraphics>
+      </Male>
+      <Female>
+        <path>ChickenRace/Pawn/Tail/HenTail</path>
+        <bodytypeGraphics>
+          <Thin>ChickenRace/Pawn/Tail/SkinnyHenTail</Thin>
+        </bodytypeGraphics>
+        <traitGraphics>
+          <Beautiful>ChickenRace/Pawn/Tail/GorgeousHenTail</Beautiful>
+        </traitGraphics>
+      </Female>
+    </genderGraphics>
+  </li>
+</bodyAddons>
+```
+
+## Legacy Example
+
+Here is an example for RimWorld 1.4:
 
 ```xml
 <bodyAddons>
