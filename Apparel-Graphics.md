@@ -82,6 +82,24 @@ Specifies fallback textures based on a number of criteria. Fallback options are 
 <tr><td>
 
 ```xml
+<overrides>
+  <li>
+    <!-- override options go here -->
+  </li>
+  <li>
+    <!-- more options go here -->
+  </li>
+  <li>
+    <!-- you can do this all day -->
+  </li>
+</overrides>
+```
+</td><td>
+Specifies override textures based on a number of criteria. Same options and logic as the fallbacks above, but checked before the original texture.
+</td></tr>
+<tr><td>
+
+```xml
 <bodyTypeFallback>Hulk</bodyTypeFallback>
 ```
 </td><td>
