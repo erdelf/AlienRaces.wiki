@@ -43,7 +43,8 @@ Sets the gender balance of your race. (For example, a <code>maleGenderProbabilit
 </td><td>
 <code>7, 10, 13</code>
 </td><td>
-Ages when a child will experience a growth moment.
+Ages when a child will experience a growth moment.<br/>
+The lifeStageWorkSettings ages need to match one of these ages, or growth will be reset at these ages too.
 </td></tr>
 <tr><td>
 
