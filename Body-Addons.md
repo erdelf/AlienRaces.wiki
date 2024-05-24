@@ -177,7 +177,7 @@ Draws this body addon only if the specified apparel ThingDef is being worn, opti
 </Posture>
 ```
 </td><td>
-Designates whether this body addon should be drawn for the specified postures. All are defaulted to <code>true</code>.
+Designates whether this body addon should be drawn for the specified postures. All are defaulted to <code>false</code>.
 </td></tr>
 <tr><td>
 
