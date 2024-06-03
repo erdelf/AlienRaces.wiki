@@ -334,6 +334,28 @@ If the pawn's <code>bodyPart</code> is at or below the specified hit point level
 </td></tr>
 <tr><td>
 
+
+```xml
+<Need>
+  <need>Food</need>
+  <level>0.5</level>
+  <percentage>true</percentage>
+</Need>
+```
+</td><td>
+If the pawn's <code>Need</code> is at or above the specified level, then this alternate graphic will be used.
+</td></tr>
+<tr><td>
+
+```xml
+<Mood>ABOUT_TO_BREAK, ON_EDGE, STRESSED, BAD, NEUTRAL, CONTENT, HAPPY</Mood>
+```
+</td><td>
+If the pawn's <code>Mood</code> is at one of the specified levels, then this alternate graphic will be used.
+The example shows all possible values. <code>BAD</code> is a shorthand for the first three.
+</td></tr>
+<tr><td>
+
 ```xml
 <Race For="MyAlienRace">Path/To/Alternate/Texture</Race>
 ```
