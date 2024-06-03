@@ -273,6 +273,24 @@ If set to <code>true</code>, copies all human surgery recipes to your race.<br/>
 </td></tr>
 <tr><td>
 
+
+```xml
+<ageSkillFactorCurve>
+  <points>
+    <li>(3, 0.2)</li>
+    <li>(18, 1)</li>
+    <li>(35, 1)</li>
+    <li>(60, 1.6)</li>
+  </points>
+</ageSkillFactorCurve>
+```
+</td><td>
+As shown
+</td><td>
+The factor curve for skills on pawn generation by age.
+</td></tr>
+<tr><td>
+
 ```xml
 <lovinIntervalHoursFromAge>
   <points>
