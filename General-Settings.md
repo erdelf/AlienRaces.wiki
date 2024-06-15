@@ -533,6 +533,19 @@ Tattoo color (vanilla palette)
 Favorite color (vanilla palette)<br/>
 The second channel contains the original color if the favorite color is changed by mods.
 </td></tr>
+<tr><td>
+<code>ideo</code>
+</td><td>
+<strong>RimWorld v1.5 and later:</strong><br/>
+Ideoligion colors<br/>
+The second channel contains the ideoligion apparel color.
+</td></tr>
+<tr><td>
+<code>mech</code>
+</td><td>
+<strong>RimWorld v1.5 and later:</strong><br/>
+Faction Mech colors<br/>
+</td></tr>
 </tbody>
 </table>
 
