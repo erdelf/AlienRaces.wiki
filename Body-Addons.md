@@ -177,7 +177,8 @@ Draws this body addon only if the specified apparel ThingDef is being worn, opti
 </Posture>
 ```
 </td><td>
-Designates whether this body addon should be drawn for the specified postures. All are defaulted to <code>false</code>.
+Designates whether this body addon should be drawn for the specified postures. All are defaulted to <code>false</code> if this tag is used.<br/><br/>
+NOTE: Without a `Posture` tag, any body addon with `alignWithHead` set to true will be drawn in bed, and all other addons will not not be drawn in bed. All addons will be drawn standing and laying. `Posture` should only be used if you need to change the normal behavior.
 </td></tr>
 <tr><td>
 
