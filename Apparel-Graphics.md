@@ -196,10 +196,10 @@ All path nodes also support [[Extension Graphics|Extension-Graphics]]. For examp
 
     <pathPrefix>
       <path>MyRace/</path>
-      <genderGraphics>
-        <Male>MyRace/Male/</Male>
-        <Female>MyRace/Female/</Female>
-      </genderGraphics>
+      <extendedGraphics>
+        <Gender For="Male">MyRace/Male/</Gender>
+        <Gender For="Female">MyRace/Female/</Gender>
+      </extendedGraphics>
     </pathPrefix>
 
   </apparel>
