@@ -214,10 +214,10 @@ Note that if you use Extension Graphics for `<individualPaths>` or `<fallbacks>`
 
     <fallback>
       <li>
-        <genderGraphics>
-          <Male>MyRace/Apparel/CustomOutfit_Male</Male>
-          <Female>MyRace/Apparel/CustomOutfit_Female</Female>
-        </genderGraphics>
+        <extendedGraphics>
+          <Gender For="Male">MyRace/Apparel/CustomOutfit_Male</Gender>
+          <Gender For="Female">MyRace/Apparel/CustomOutfit_Female</Gender>
+        </extendedGraphics>
       </li>
     </pathPrefix>
 
