@@ -13,10 +13,10 @@ The first milestone in making a custom race is creating a race Def using HAR's `
 
 ## `AlienRace.ThingDef_AlienRace`
 
-This is the class that represents the base stats and configuration for your alien race. For the purpose of this example we are going to inherit from `HumanRace`, as that will allow our race to inherit all of its base stats from the normal human Def.
+This is the class that represents the base stats and configuration for your alien race. For the purpose of this example we are going to inherit from `Human`, as that will allow our race to inherit all of its base stats from the normal human Def.
 
 ```xml
-<AlienRace.ThingDef_AlienRace ParentName="HumanRace">
+<AlienRace.ThingDef_AlienRace ParentName="Human">
     <defName>ExampleAlien</defName>
     <label>example alien</label>
     <description>This is an example alien race that was created for the wiki tutorial.</description>
