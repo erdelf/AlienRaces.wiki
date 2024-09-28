@@ -508,6 +508,15 @@ at its default <code>initialSeverity</code>.
 </td></tr>
 <tr><td>
 
+**RimWorld 1.5+**:
+```xml
+<passions>
+  <Shooting>2</Shooting>
+  <Melee>1</Melee>
+</passions>
+```
+
+**RimWorld 1.4 and earlier**:
 ```xml
 <passions>
   <li><skill>Shooting</skill><xp>2</xp></li>
