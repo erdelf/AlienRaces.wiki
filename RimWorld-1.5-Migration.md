@@ -214,12 +214,8 @@ Conditions for rendering BodyAddons has a new mandatory, nestable syntax. All ex
   <!-- Draw only if the specified hediff is present -->
   <!-- Hediffs will only be checked on the last resolved BodyPart -->
   <Hediff>BionicSpine</Hediff>
-  <Hediff>
-    <hediff>Burn</hediff>
-    <severities>
-      <li>5</li>
-    </severities>
-  </Hediff>
+  <Hediff>Burn</Hediff>
+  <Severity>0.5</Severity>
 
   <!-- Draw only if the pawn has the specified BackstoryDef -->
   <Backstory>AlienHulk</Backstory>
