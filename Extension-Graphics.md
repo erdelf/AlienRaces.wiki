@@ -216,23 +216,17 @@ Note: If being used for a missing body part, this needs to be in the first level
 <tr><td>
 
 ```xml
-<Hediff For="AlcoholHigh">
-  <path>...</path>
-  <Severity For="0.5">Path/To/Alternate/Texture</Severity>
-</Hediff>
+<Severity For="0.5">Path/To/Alternate/Texture</Severity>
 ```
 *or*
 ```xml
-<Hediff For="AlcoholHigh">
-  <path>...</path>
-  <Severity For="0.5">
-    <path>Path/To/Alternate/Texture</path>
-    <!-- nested settings can go here -->
-  </Severity>
-</Hediff>
+<Severity For="0.5">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Severity>
 ```
 </td><td>
-Use this alternate graphic if a parent hediff is at or above the specified severity. Only works when nested inside a <code>Hediff</code> graphic.
+Use this alternate graphic if a parent hediff is at or above the specified severity. Only works when a Hediff is specified before in the hierarchy.
 </td></tr>
 <tr><td>
 
