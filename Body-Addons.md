@@ -305,6 +305,16 @@ This system can also be used to specify "and" or "or" conditions:
 </conditions>
 ```
 
+Alternatively you can also negate an entry.
+
+```xml
+<conditions>
+  <Not>
+    <Hediff>Cataract</Hediff>
+  </Not>
+</conditions>
+```
+
 ### Optional Settings
 
 The following options should be placed directly inside the body addon <code>li</code> tag:
