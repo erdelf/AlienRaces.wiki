@@ -1408,5 +1408,23 @@ with a father of the specified race.<br/><br/>
 <code>probability</code> is an optional weight value that can be used to adjust the chance
 of any one particular outcome if more than one <code>childKindDef</code> is possible for a given father race.
 </td></tr>
+<tr><td>
+
+```xml
+<fertilizingGender>Male</fertilizingGender>
+```
+</td><td>
+Set which gender(s) of your race perform fertilization in reproduction. Options are <code>Male</code>, <code>Female</code>, or<code>Either</code>.<br/><br/>
+Defaults to <code>Male</code>.
+</td></tr>
+<tr><td>
+
+```xml
+<gestatingGender>Femle</gestatingGender>
+```
+</td><td>
+Set which gender(s) of your race perform gestation in reproduction. Options are <code>Male</code>, <code>Female</code>, or<code>Either</code>.<br/><br/>
+Defaults to <code>Female</code>.
+</td></tr>
 </tbody>
 </table>
