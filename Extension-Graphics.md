@@ -379,6 +379,38 @@ If the pawn is of the specified race, then this alternate texture will be used. 
 <strong>Biotech DLC only</strong><br/><br/>
 If the pawn has the specified gene, then this alternate graphic will be used.
 </td></tr>
+<tr><td>
+
+```xml
+<Mutant For="Shambler">Path/To/Alternate/Texture</Mutant>
+```
+*or*
+```xml
+<Mutant For="Shambler">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</Mutant>
+```
+</td><td>
+<strong>Anomaly DLC only</strong><br/><br/>
+If the pawn is the specified MutantDef (such as a ghoul, shambler, or awoken corpse), then this alternate graphic will be used.
+</td></tr>
+<tr><td>
+
+```xml
+<CreepForm For="LeatheryStranger">Path/To/Alternate/Texture</CreepForm>
+```
+*or*
+```xml
+<CreepFormFor="LeatheryStranger">
+  <path>Path/To/Alternate/Texture</path>
+  <!-- nested settings can go here -->
+</CreepForm>
+```
+</td><td>
+<strong>Anomaly DLC only</strong><br/><br/>
+If the pawn is the specified CreepJoinerFormKind, then this alternate graphic will be used.
+</td></tr>
 </tbody>
 </table>
 
