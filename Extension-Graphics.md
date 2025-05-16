@@ -402,7 +402,7 @@ If the pawn is the specified MutantDef (such as a ghoul, shambler, or awoken cor
 ```
 *or*
 ```xml
-<CreepFormFor="LeatheryStranger">
+<CreepForm For="LeatheryStranger">
   <path>Path/To/Alternate/Texture</path>
   <!-- nested settings can go here -->
 </CreepForm>
