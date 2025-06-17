@@ -26,3 +26,6 @@ As with all DLC-locked StatDefs, if you use these without requiring Odyssey as a
 * GravshipRange - Most likely not a Pawn stat
 * SubstructureSupport - Most likely not a Pawn stat
 
+## FactionDefs
+
+* There is a new `<arrivalLayerWhitelist>` entry that appears to only be on the vanilla Mechanoids faction, which explicitly lists the vanilla `Surface` layer as well as the Odyssey `Orbit` layer under a MayRequire. This potentially restricts which factions can raid which planet layers.
