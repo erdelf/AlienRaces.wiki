@@ -38,6 +38,13 @@ If you are interested in creating your own alien race mods for RimWorld or want 
 </thead>
 <tbody>
 <tr><td>
+<strong>2025-06-17</strong>
+</td><td>
+<ul>
+<li>[[RimWorld 1.6 Migration Guide|RimWorld-1.6-Migration]] created.</li>
+</ul>
+</td></tr>
+<tr><td>
 <strong>2024-05-03</strong>
 </td><td>
 <ul>
