@@ -1,6 +1,6 @@
 This a guide to vanilla RimWorld changes and compatibility updates for Humanoid Alien Races for RimWorld 1.6 and the upcoming Odyssey DLC. This is a work in progress and will be updated as new information is available; please join the **[Alien Races Discord](http://discord.gg/XMCRj46)** for the latest information!
 
-This document is primarily focused on game changes specific to Humanoid Alien Races; for a broader record of game changes as well as links to the official change log and modder primer, please also check out the [RimWorld 1.5 Mod Updates](https://rimworldwiki.com/wiki/Modding_Tutorials/RimWorld_1.6_Mod_Updates) page on the main RimWorld Wiki.
+This document is primarily focused on game changes specific to Humanoid Alien Races; for a broader record of game changes as well as links to the official change log and modder primer, please also check out the [RimWorld 1.6 Mod Updates](https://rimworldwiki.com/wiki/Modding_Tutorials/RimWorld_1.6_Mod_Updates) page on the main RimWorld Wiki.
 
 You can get the current development version of Humanoid Alien Races by downloading the Dev branch from GitHub or by using the Steam Workshop item here: **[Humanoid Alien Races - Dev](https://steamcommunity.com/sharedfiles/filedetails/?id=2640710953)** Note that since it has a different packageId from the live version of HAR, mods may throw an error about missing dependencies. This is normal and can safely be ignored; loading both at the same time will break your game.
 
