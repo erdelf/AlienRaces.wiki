@@ -501,16 +501,16 @@ If enabled and this BodyAddon has one or more variant textures, then the exact v
       <Hulk>(0.48,-0.11)</Hulk>
       <Fat>(0.36,-0.18)</Fat>
     </bodyTypes>
-    <crownTypes>
-      <Average_Wide>(0.40,-0.21)</Average_Normal>
-    </crownTypes>
+    <headTypes>
+      <Average_Normal>(0.40,-0.21)</Average_Normal>
+    </headTypes>
     <portraitBodyTypes>
       <Hulk>(0.48,-0.11)</Hulk>
       <Fat>(0.36,-0.18)</Fat>
     </portraitBodyTypes>
-    <portraitCrownTypes>
-      <Average_Wide>(0.40,-0.21)</Average_Normal>
-    </portraitCrownTypes>
+    <portraitHeadTypes>
+      <Average_Normal>(0.40,-0.21)</Average_Normal>
+    </portraitHeadTypes>
   </south>
   <north>
     <!-- same structure repeated -->
@@ -528,7 +528,8 @@ If enabled and this BodyAddon has one or more variant textures, then the exact v
 </td><td>
 Sets the draw position offsets for this BodyAddon based on pawn facing direction.<br/><br/>
 Each individual list is optional, the base <code>offset</code> (which itself defaults to Vector2.zero (0,0)) will be used for undefined values.<br/><br/>
-<code>portraitBodyTypes</code> and <code>portraitCrownTypes</code> are optional and should only be used if the alignment on portraits is off. If omitted, the regular <code>bodyTypes</code> and <code>crownTypes</code> or their defaults will be used instead.
+<code>portraitBodyTypes</code> and <code>portraitHeadTypes</code> are optional and should only be used if the alignment on portraits is off. If omitted, the regular <code>bodyTypes</code> and <code>headTypes</code> or their defaults will be used instead.<br/><br/>
+In RimWorld 1.3 and prior, <code>crownTypes</code> and <code>portraitCrownTypes</code> was used instead of <code>headTypes</code> and <code>portraitHeadTypes</code>
 </td></tr>
 <tr><td>
 
