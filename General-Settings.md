@@ -1003,11 +1003,11 @@ Unless otherwise specified, all of the following settings are optional.
 <raceGenes>
   <li>
     <defName>Hair_LightTeal</defName>
-    <femaleCommonality>0</femaleCommonality>
+    <commonalityFemale>0</commonalityFemale>
   </li>
   <li>
     <defName>Hair_Pink</defName>
-    <maleCommonality>0</maleCommonality>
+    <commonalityMale>0</commonalityMale>
   </li>
   <li>
     <defName>WoundHealing_Fast</defName>
