@@ -1420,7 +1420,7 @@ Defaults to <code>Male</code>.
 <tr><td>
 
 ```xml
-<gestatingGender>Femle</gestatingGender>
+<gestatingGender>Female</gestatingGender>
 ```
 </td><td>
 Set which gender(s) of your race perform gestation in reproduction. Options are <code>Male</code>, <code>Female</code>, or<code>Either</code>.<br/><br/>
