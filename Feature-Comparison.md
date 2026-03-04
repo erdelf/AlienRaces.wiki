@@ -21,7 +21,7 @@ The following is a short list of features that Humanoid Alien Races can do out o
 * Altering the basic melee tools for a race
 * Altering the life expectancy curve for a race
 * Unique meat, leather, or other butchering products
-* Skin and hair coloration without using genes
+* Fine control over skin and hair coloration, including dual-channel support and greater variation independent of skin and hair color genes
 * Blocking or replacing thoughts
 * Custom body types for custom apparel, with multiple apparel texture fallbacks for compatibility
 * Without framework support, vanilla subraces such as creepjoiners cannot ever romance or be romanced by regular humans
@@ -33,6 +33,6 @@ Furthermore, since xenotypes and genes are a completely separate system layered 
 
 Also to be considered:
 
-* As every gene is a ticking context, xenotypes with a significant number of genes have much higher performance overhead than a custom race
+* As every gene is a ticking context, xenotypes with a significant number of custom features may incur more performance overhead than a race using more efficient code hooks such as ThingComps
 * While many races have been migrated to Biotech xenotypes, those races have often had to have custom code or other libraries pulled in order to reinvent features that come out of the box with Humanoid Alien Races
 * Humanoid Alien Races generally offer a much more cohesive experience when attempting to implement a faction with a specific culture and appearance, whereas in order to fully emulate many features that Humanoid Alien Races provides would require both Ideology and Biotech, which is a significant paywall for many players.
