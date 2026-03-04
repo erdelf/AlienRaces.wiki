@@ -24,6 +24,7 @@ The following is a short list of features that Humanoid Alien Races can do out o
 * Skin and hair coloration without using genes
 * Blocking or replacing thoughts
 * Custom body types for custom apparel, with multiple apparel texture fallbacks for compatibility
+* Without framework support, vanilla subraces such as creepjoiners cannot ever romance or be romanced by regular humans
 
 Furthermore, since xenotypes and genes are a completely separate system layered on top of the race system, the combination of both Humanoid Alien Races and Biotech can accomplish:
 
