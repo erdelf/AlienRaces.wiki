@@ -26,6 +26,8 @@ If you ever thought that the racial diversity in rimworld is... not that diverse
 * Modifiable relation chances
 * Race restricted clothing, weapons, research projects, buildings, bills and plants.
 
+For further information, there is also a [[Feature Comparison]] showing what Humanoid Alien Races can do vs the Biotech DLC.
+
 ## Discord
 
 If you are interested in creating your own alien race mods for RimWorld or want to discover or discuss alien race modding, please feel free to join us on our [Discord server](http://discord.gg/XMCRj46)!
