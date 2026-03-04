@@ -1,6 +1,7 @@
 ### Contents
 
 1. [[Home|Home]]
+   - [[Feature Comparison]]
 2. [[Getting Started|Getting Started]]
 3. [[General Settings|General-Settings]]
    - [[Body Addons|Body-Addons]]
