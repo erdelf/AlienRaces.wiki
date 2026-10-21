@@ -650,7 +650,7 @@ Can be used for races that can only crossbreed with other races.
 </onlyReproduceWithRestrictedRaces>
 ```
 </td><td>
-If set to false, then your race can only reproduce with races in your <code>reproductionList</code>
+If set to true, then your race can only reproduce with races in your <code>reproductionList</code>
 or <code>whiteReproductionList</code>.<br/><br/>
 By default, all humanlike races can crossbreed.
 </td></tr>
