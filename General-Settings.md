@@ -675,6 +675,17 @@ As with crown types, if you inherited your race from <code>HumanRace</code>, the
 <tr><td>
 
 ```xml
+<defaultMaleBodyType>Male</defaultMaleBodyType>
+<defaultFemaleBodyType>Female</defaultFemaleBodyType>
+```
+</td><td>
+(As Shown)
+</td><td>
+Sets the default body type for male and female members of the race. Specifically, the specified body type is removed from the list of options for pawns of that gender. Genderless pawns are not affected by either option.
+</td></tr>
+<tr><td>
+
+```xml
 <useGenderedHeads>false</useGenderedHeads>
 ```
 </td><td>
